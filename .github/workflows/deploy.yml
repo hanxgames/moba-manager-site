@@ -1,7 +1,7 @@
 # Build the site and publish it to GitHub Pages.
 #
-# `site` and `base` come from what GitHub Pages reports for this repository (actions/configure-pages), so the same
-# workflow serves https://<user>.github.io/<repo>/ today and the custom domain later without any code change.
+# The site is served at https://mobamanager.tr (custom domain and "Enforce HTTPS" are set in Settings > Pages; DNS is
+# at Bilhost, see README "Domain and DNS"). The build origin is fixed below; it is not read from GitHub Pages.
 name: Deploy to GitHub Pages
 
 on:
