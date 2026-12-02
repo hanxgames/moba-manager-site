@@ -1,0 +1,143 @@
+---
+/**
+ * FAQ: questions grouped by topic, every answer visible in the HTML (no accordion), one anchor per question.
+ * Copy: src/i18n/<lang>/faq.json. Adds FAQPage JSON-LD built from the same strings.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/content/PageHero.astro';
+import Toc from '~/components/content/Toc.astro';
+import RichText from '~/components/content/RichText.astro';
+import NextLinks from '~/components/content/NextLinks.astro';
+import { plainText } from '~/components/content/rich';
+import { faqPageNode } from '~/components/content/faqSchema';
+import Icon from '~/components/ui/Icon.astro';
+import '~/components/content/content.css';
+import { strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+
+export const getStaticPaths = () => langStaticPaths('faq');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'faq');
+const c = strings(lang, 'common');
+const url = pageAbsoluteUrl('faq', lang);
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url },
+];
+
+const toc = t.groups.map((g) => ({ id: g.id, label: g.title }));
+const jsonLd = [
+  faqPageNode(
+    t.groups.flatMap((g) => g.items.map((item) => ({ q: plainText(item.q), a: item.a.map((p) => plainText(p)).join(' ') }))),
+    url,
+    lang,
+  ),
+];
+---
+
+<BaseLayout lang={lang} page="faq" title={plainText(t.meta.title)} description={plainText(t.meta.description)} breadcrumbs={crumbs} jsonLd={jsonLd}>
+  <PageHero lang={lang} crumbs={crumbs} eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} bg="twilight" />
+
+  <div class="c-body">
+    <div class="container c-layout">
+      <aside class="c-aside">
+        <Toc label={t.toc.label} items={toc} />
+      </aside>
+
+      <div class="c-article">
+        <Toc label={t.toc.label} items={toc} variant="chips" class="c-toc-inline" />
+
+        {
+          t.groups.map((group) => (
+            <section id={group.id} class="c-section" aria-labelledby={`${group.id}-title`}>
+              <h2 id={`${group.id}-title`} class="display c-h2">{group.title}</h2>
+              <div class="qa-list">
+                {group.items.map((item) => (
+                  <article id={item.id} class="qa" aria-labelledby={`${item.id}-q`}>
+                    <h3 id={`${item.id}-q`} class="q">
+                      <span>{plainText(item.q)}</span>
+                      <a class="c-anchor" href={`#${item.id}`} aria-label={t.anchorLabel}>
+                        <Icon name="link" size={18} />
+                      </a>
+                    </h3>
+                    <div class="a">
+                      {item.a.map((p) => (
+                        <RichText text={p} lang={lang} placement="faq" />
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          ))
+        }
+
+        <NextLinks
+          lang={lang}
+          title={t.more.title}
+          text={t.more.text}
+          links={[
+            { href: pageUrl('guide', lang), label: c.nav.guide },
+            { href: pageUrl('news', lang), label: c.nav.news },
+          ]}
+        />
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .qa-list {
+    display: grid;
+    gap: 12px;
+  }
+
+  .qa {
+    padding: 18px 18px 20px;
+    border: 1px solid rgb(255 201 74 / 0.32);
+    border-radius: var(--radius-m);
+    background: linear-gradient(180deg, rgb(24 38 92 / 0.85), rgb(11 19 52 / 0.9));
+    scroll-margin-top: calc(var(--header-h) + 16px);
+    transition: border-color 0.2s;
+  }
+
+  .qa:target {
+    border-color: var(--gold-300);
+    box-shadow: 0 0 0 3px rgb(255 201 74 / 0.18);
+  }
+
+  .q {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--text);
+  }
+
+  .q .c-anchor {
+    flex: none;
+    margin: -4px -6px 0 0;
+  }
+
+  .a {
+    display: grid;
+    gap: 10px;
+    margin-top: 8px;
+    max-width: 72ch;
+  }
+
+  .a :global(p) {
+    color: var(--text-muted);
+  }
+
+  @media (min-width: 720px) {
+    .qa {
+      padding: 20px 24px 22px;
+    }
+  }
+</style>

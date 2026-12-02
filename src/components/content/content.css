@@ -1,0 +1,293 @@
+/*
+ * Shared styles of the long-form pages (guide, FAQ, genre, press kit, news). Imported by those pages only.
+ * Class names start with "c-" so they never meet the home sections' or another page's scoped names.
+ */
+
+.c-body {
+  padding-block: clamp(36px, 6vw, 72px) var(--section-pad);
+  background:
+    radial-gradient(60% 40% at 100% 0%, rgb(41 64 138 / 0.22), transparent 70%),
+    linear-gradient(180deg, var(--navy-950), var(--navy-900) 60%, var(--navy-950));
+}
+
+/* Article with a sticky table of contents beside it on wide screens. */
+.c-layout {
+  display: grid;
+  gap: 32px;
+}
+
+.c-aside {
+  display: none;
+}
+
+@media (min-width: 1040px) {
+  .c-layout {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 56px;
+    align-items: start;
+  }
+
+  .c-aside {
+    display: block;
+    position: sticky;
+    top: calc(var(--header-h) + 28px);
+  }
+
+  .c-toc-inline {
+    display: none;
+  }
+}
+
+.c-article {
+  display: grid;
+  gap: clamp(48px, 7vw, 80px);
+  min-width: 0;
+}
+
+.c-section {
+  display: grid;
+  gap: 18px;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.c-h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  font-size: clamp(1.9rem, 5.4vw, 2.9rem);
+}
+
+.c-h2 .c-num {
+  flex: none;
+  font-size: 0.62em;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+.c-h3 {
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1.45rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+.c-prose {
+  display: grid;
+  gap: 14px;
+  max-width: 72ch;
+}
+
+.c-prose p,
+.c-prose li {
+  color: var(--text-muted);
+  font-size: 1.04rem;
+}
+
+.c-prose strong {
+  color: var(--text);
+}
+
+/* Bullet list with gold diamond markers. */
+.c-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-list > li {
+  position: relative;
+  padding-left: 26px;
+  color: var(--text-muted);
+}
+
+.c-list > li::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 0.62em;
+  width: 9px;
+  height: 9px;
+  background: var(--gold-gradient);
+  transform: rotate(45deg);
+  border-radius: 2px;
+  box-shadow: 0 0 0 2px rgb(11 7 32 / 0.6);
+}
+
+/* Numbered steps. */
+.c-steps {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.c-steps > li {
+  position: relative;
+  min-height: 40px;
+  padding: 12px 16px 12px 62px;
+  border: 1px solid rgb(255 201 74 / 0.28);
+  border-radius: var(--radius-m);
+  background: linear-gradient(180deg, rgb(24 38 92 / 0.72), rgb(11 19 52 / 0.78));
+  color: var(--text-muted);
+  counter-increment: step;
+}
+
+.c-steps > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 14px;
+  top: 12px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--gold-gradient);
+  color: var(--ink);
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1.15rem;
+  box-shadow: 0 2px 0 var(--gold-700);
+}
+
+/* A card grid that falls to one column on phones. */
+.c-cards {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 720px) {
+  .c-cards--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .c-cards--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1040px) {
+  .c-cards--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 720px) and (max-width: 1039px) {
+  .c-cards--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.c-card {
+  padding: 18px;
+}
+
+/* Plain data table (comparison tables). Scrolls inside itself on narrow screens. */
+.c-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-m);
+  background: var(--panel-bg);
+  box-shadow: var(--shadow-deep);
+}
+
+.c-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.c-table caption {
+  padding: 14px 16px 4px;
+  text-align: left;
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+.c-table th,
+.c-table td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.c-table thead th {
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  border-bottom: 1px solid rgb(255 201 74 / 0.4);
+}
+
+.c-table tbody tr + tr th,
+.c-table tbody tr + tr td {
+  border-top: 1px solid rgb(255 201 74 / 0.16);
+}
+
+.c-table tbody th {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.c-table td {
+  color: var(--text-muted);
+}
+
+/* Yes / No verdict badge. */
+.c-verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 8px;
+  padding: 2px 10px 2px 6px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.c-verdict--yes {
+  background: rgb(95 224 138 / 0.14);
+  color: var(--green);
+  box-shadow: inset 0 0 0 1px rgb(95 224 138 / 0.45);
+}
+
+.c-verdict--no {
+  background: rgb(255 77 94 / 0.12);
+  color: #ff8a96;
+  box-shadow: inset 0 0 0 1px rgb(255 77 94 / 0.45);
+}
+
+/* Inline anchor link icon next to a heading. */
+.c-anchor {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--text-dim);
+  text-decoration: none;
+}
+
+.c-anchor:hover {
+  color: var(--gold-300);
+  background: rgb(255 201 74 / 0.1);
+}

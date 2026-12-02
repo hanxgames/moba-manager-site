@@ -1,0 +1,106 @@
+---
+/**
+ * The game's wordmark (real art from the game) with a light sweep across it.
+ * The sweep is masked by the same image, so it only lights the letters. Falls back to text if the art is missing.
+ */
+import { getImage } from 'astro:assets';
+import { GAME } from '~/config/site';
+import { gameImage } from '~/lib/game';
+
+interface Props {
+  /** Display height in px; the file is rendered at 2x. */
+  height?: number;
+  alt: string;
+  eager?: boolean;
+  class?: string;
+}
+
+const { height = 48, alt, eager = false, class: className } = Astro.props;
+const src = gameImage('brand/wordmark.png');
+const img = src ? await getImage({ src, height: height * 2, format: 'webp' }) : undefined;
+const width = src ? Math.round((src.width / src.height) * height) : undefined;
+---
+
+{
+  img ? (
+    <span class:list={['wordmark', className]} style={`--wm-h:${height}px;--wm-w:${width}px;--wm-mask:url("${img.src}")`}>
+      <img
+        src={img.src}
+        alt={alt}
+        width={width}
+        height={height}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+      <span class="sweep" aria-hidden="true" />
+    </span>
+  ) : (
+    <span class:list={['wordmark wordmark--text', className]}>{GAME.name}</span>
+  )
+}
+
+<style>
+  .wordmark {
+    position: relative;
+    display: inline-block;
+    width: var(--wm-w);
+    height: var(--wm-h);
+    max-width: 100%;
+  }
+
+  .wordmark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .sweep {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    -webkit-mask: var(--wm-mask) center / contain no-repeat;
+    mask: var(--wm-mask) center / contain no-repeat;
+  }
+
+  .sweep::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    bottom: -20%;
+    left: 0;
+    width: 45%;
+    background: linear-gradient(100deg, transparent 0%, rgb(255 255 255 / 0.85) 50%, transparent 100%);
+    transform: translateX(-120%) skewX(-18deg);
+    animation: wm-sweep 7s var(--ease-out) 1.2s infinite;
+    mix-blend-mode: soft-light;
+  }
+
+  @keyframes wm-sweep {
+    0% {
+      transform: translateX(-120%) skewX(-18deg);
+    }
+    28%,
+    100% {
+      transform: translateX(330%) skewX(-18deg);
+    }
+  }
+
+  .wordmark--text {
+    width: auto;
+    height: auto;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sweep::before {
+      animation: none;
+      opacity: 0;
+    }
+  }
+</style>

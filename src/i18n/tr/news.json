@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Moba Manager Güncellemeleri ve Sürüm Notları",
+    "description": "Moba Manager: Espor Menajeri'nin her güncellemesini tarihi, Android ve iOS sürüm numaraları ve tam sürüm notlarıyla, en yeniden başlayarak listeliyoruz.",
+    "heading": "Haberler"
+  },
+  "hero": {
+    "eyebrow": "Güncellemeler",
+    "title": "{game} güncellemeleri ve sürüm notları",
+    "intro": [
+      "{gameFull} için çıkan her güncelleme, sürüm notlarıyla birlikte, en yeniden eskiye doğru. Oyun ilk kez {android} tarihinde Android'de, {ios} tarihinde iOS'ta yayımlandı."
+    ]
+  },
+  "how": {
+    "title": "Güncellemeler sana nasıl ulaşır",
+    "items": [
+      "Güncellemeler App Store ve Google Play üzerinden gelir. Android ve iOS sürümlerinin kendi sürüm numaraları vardır; bu yüzden aşağıdaki her kayıtta ikisi de listelenir.",
+      "Yeni bir sürüm çıktığında oyun, mağazayı açan bir düğme içeren bir pencere gösterir. Sürümün çok eskiyse oyun, devam etmeden önce güncellemeni ister.",
+      "Bazı güncellemelerden sonra Karargâh'taki Yenilikler kartları seni doğrudan yeni özelliklere götürür."
+    ]
+  },
+  "latest": "En yeni",
+  "updateTitle": "Güncelleme {version}",
+  "released": "Yayın tarihi",
+  "platforms": "Sürümler",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "Bu güncellemenin notları yalnızca İngilizce olarak mevcut.",
+  "listLabel": "Tüm güncellemeler",
+  "permalink": "Bu güncellemenin bağlantısı"
+}

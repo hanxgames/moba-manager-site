@@ -1,0 +1,140 @@
+---
+/**
+ * The download block (#download): final call to action with both store badges. Rendered by BaseLayout on every
+ * page, so the PLAY FREE fallback link always has a target.
+ */
+import { Image } from 'astro:assets';
+import { fmt, strings, type Lang } from '~/i18n';
+import { cutout, sky } from '~/lib/game';
+import StoreBadges from './StoreBadges.astro';
+import PlaybookLines from './PlaybookLines.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'common');
+const bg = sky('night');
+const hero = cutout('coach');
+---
+
+<section id="download" class="download" aria-labelledby="download-title">
+  {bg && <Image class="bg" src={bg} alt="" widths={[768, 1280, 1536]} sizes="100vw" loading="lazy" decoding="async" />}
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="container inner">
+    {
+      hero && (
+        <Image
+          class="cut"
+          src={hero}
+          alt=""
+          widths={[280, 420, 560]}
+          sizes="(min-width: 900px) 420px, 280px"
+          loading="lazy"
+          decoding="async"
+        />
+      )
+    }
+    <div class="panel card">
+      <PlaybookLines variant="corner" class="lines" />
+      <p class="eyebrow">{t.download.eyebrow}</p>
+      <h2 id="download-title" class="display title">{t.download.title}</h2>
+      <p class="text">{fmt(t.download.text)}</p>
+      <StoreBadges lang={lang} placement="download" size="lg" class="badges" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .download {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(64px, 10vw, 120px);
+    isolation: isolate;
+  }
+
+  .bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, var(--navy-950) 0%, rgb(5 9 25 / 0.35) 30%, rgb(5 9 25 / 0.45) 70%, var(--navy-950) 100%),
+      radial-gradient(60% 70% at 50% 60%, rgb(10 18 48 / 0.5), transparent 70%);
+  }
+
+  .inner {
+    position: relative;
+    display: grid;
+    justify-items: center;
+  }
+
+  .card {
+    position: relative;
+    max-width: 640px;
+    padding: 32px 22px 30px;
+    text-align: center;
+    border-radius: var(--radius-l);
+  }
+
+  .card :global(.lines) {
+    position: absolute;
+    inset: -1px;
+    pointer-events: none;
+  }
+
+  .title {
+    margin-top: 6px;
+    font-size: clamp(2.3rem, 9vw, 4rem);
+  }
+
+  .text {
+    max-width: 44ch;
+    margin: 14px auto 0;
+    color: var(--text-muted);
+    font-size: 1.05rem;
+  }
+
+  .card :global(.badges) {
+    justify-content: center;
+    margin-top: 24px;
+  }
+
+  .cut {
+    width: 220px;
+    height: auto;
+    margin-bottom: -46px;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.55));
+  }
+
+  @media (min-width: 900px) {
+    .inner {
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: end;
+    }
+
+    .card {
+      grid-column: 2;
+      padding: 44px 48px 40px;
+    }
+
+    .cut {
+      grid-column: 1;
+      grid-row: 1;
+      justify-self: end;
+      width: 360px;
+      margin: 0 -80px -20px 0;
+    }
+  }
+</style>

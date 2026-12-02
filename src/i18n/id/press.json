@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Press Kit Moba Manager: Fakta, Logo, Screenshot, dan Art",
+    "description": "Press kit Moba Manager: Manajer Esports dari HanX Games: lembar fakta, tanggal rilis, deskripsi pendek dan panjang, fitur, logo, screenshot, dan key art.",
+    "heading": "Press kit",
+    "genre": ["Manajer esports", "Manajemen olahraga", "Strategi", "Simulasi"]
+  },
+  "hero": {
+    "eyebrow": "Pers dan kreator",
+    "title": "Press kit {game}",
+    "intro": [
+      "Semua yang kamu butuhkan untuk menulis atau membuat video tentang {gameFull}: fakta utama, deskripsi siap pakai, daftar fitur, serta logo, screenshot, dan art untuk diunduh."
+    ]
+  },
+  "toc": {
+    "label": "Isi kit ini"
+  },
+  "facts": {
+    "title": "Lembar fakta",
+    "rows": {
+      "name": { "label": "Nama", "value": "{gameFull}" },
+      "developer": { "label": "Developer", "value": "{developer}" },
+      "genre": { "label": "Genre", "value": "Game manajer esports: manajemen tim MOBA, strategi, dan simulasi" },
+      "platforms": { "label": "Platform", "value": "iOS (App Store) dan Android (Google Play), dimainkan secara landscape" },
+      "released": { "label": "Tanggal rilis", "value": "Android: {android} · iOS: {ios}" },
+      "version": { "label": "Versi saat ini", "value": "Android {android} · iOS {ios} ({date})" },
+      "price": { "label": "Model harga", "value": "Gratis dengan iklan. Pembelian PRO sekali bayar yang opsional menghapus iklan. Tanpa gacha, tanpa loot box." },
+      "languages": { "label": "Bahasa", "value": "{languages}: Inggris, Turki, Indonesia, Portugis (Brasil), Spanyol, Vietnam, Jerman, dan Prancis. Komentar laga disuarakan dalam bahasa Inggris dan Turki." },
+      "modes": { "label": "Mode", "value": "Karier (bisa dimainkan offline), Liga Online, dan Skenario" },
+      "stores": { "label": "Tautan toko", "appStore": "App Store (ID app {appleId})", "googlePlay": "Google Play (package {androidPackage})" },
+      "website": { "label": "Situs web" },
+      "contact": { "label": "Kontak pers" }
+    }
+  },
+  "descriptions": {
+    "title": "Deskripsi",
+    "intro": "Pakai salah satu teks apa adanya. Keduanya boleh dipersingkat, tetapi mohon pertahankan nama lengkap pada penyebutan pertama.",
+    "shortLabel": "Deskripsi pendek (sekitar 50 kata)",
+    "short": "{gameFull} adalah game manajer esports untuk iOS dan Android dari {developer}. Kamu melatih tim MOBA profesional: susun skuad, menangkan draft pick dan ban, dan ambil keputusan, lalu tonton setiap laga 5v5 berlangsung dalam 3D seperti siaran langsung. Gratis dimainkan.",
+    "longLabel": "Deskripsi panjang (sekitar 150 kata)",
+    "long": [
+      "{gameFull} adalah game manajer esports untuk iOS dan Android dari {developer}. Kamu adalah pelatih tim MOBA profesional: kamu menyusun skuad, menjalankan draft pick dan ban, menentukan game plan, dan mengambil keputusan selama laga dengan kartu taktik, sikap, dan arahan timeout. Setiap laga 5v5 lalu berlangsung dalam 3D seperti siaran langsung. Kamu tidak pernah mengendalikan champion.",
+      "Satu tahun berisi {seasonsPerYear} musim, dari Split Musim Dingin sampai Zenith Championship, di dunia berisi {clubs} klub di {regions} region. Draft dari {champions} champion, negosiasikan transfer, latih pemainmu, kembangkan akademi, dan jaga manajemen tetap di pihakmu. Di Liga Online yang terpisah, kamu melatih melawan manajer lain. Seluruh kariernya bisa dimainkan offline. {game} gratis dimainkan dengan iklan, pembelian PRO sekali bayar yang opsional menghapusnya, dan tidak ada gacha maupun loot box."
+    ]
+  },
+  "features": {
+    "title": "Fitur utama",
+    "items": [
+      "{champions} champion, {championsPerRole} untuk masing-masing dari {roles} role; {flexChampions} champion flex bisa memainkan dua role.",
+      "Draft pick dan ban sebelum setiap laga: {bansDefault} ban per tim, atau {bansOption} sebagai opsi, dengan counter dan combo yang ditampilkan di kartu champion.",
+      "Sebelum laga: empat game plan, gaya main, instruksi pemain, dan Prioritas Lane.",
+      "Selama laga: kartu taktik dengan cooldown, sikap, target fokus, dan satu arahan timeout.",
+      "Laga 3D yang ditampilkan seperti siaran, dengan kamera siaran, slow motion, komentar, bar peluang menang, dan minimap langsung.",
+      "{viewingModes} cara menonton: Laga Penuh, Sorotan Panjang, Momen Penting, atau Hasil Instan.",
+      "Satu tahun berisi {seasonsPerYear} musim: Split Musim Dingin, Continental Cup, Split Musim Panas, dan Zenith Championship 16 tim.",
+      "{clubs} klub di {regions} region, dengan promosi, degradasi, dan playoff.",
+      "Transfer dengan negosiasi, klausul pelepasan, bagian penjualan, pra-kontrak, dan hari terakhir bursa; scouting ke luar negeri; akademi untuk pemain muda.",
+      "Target dari manajemen, konferensi pers, aplikasi media sosial dalam game, dan Malam Penghargaan di akhir tahun.",
+      "Liga Online: buat liga bareng teman atau ikut Liga Resmi harian; laga dimainkan di server setiap malam.",
+      "Tingkat kesulitan, Mulai dari Nol, dan {scenarios} Skenario dengan awal permainan yang sudah disiapkan.",
+      "Karier offline, simpanan cloud, dan antarmuka dalam {languages} bahasa."
+    ]
+  },
+  "downloads": {
+    "title": "Logo, screenshot, dan art",
+    "intro": "Pilih sebuah gambar untuk mengunduh file ukuran penuhnya.",
+    "download": "Unduh",
+    "logos": {
+      "title": "Logo",
+      "wordmark": "Logo game",
+      "wordmarkAlt": "Logo {gameFull}",
+      "icon": "Ikon app",
+      "iconAlt": "Ikon app {game}",
+      "hanxWhite": "Logo {developer}, putih",
+      "hanxWhiteAlt": "Logo {developer} berwarna putih",
+      "hanxBlack": "Logo {developer}, hitam",
+      "hanxBlackAlt": "Logo {developer} berwarna hitam",
+      "transparent": "transparan"
+    },
+    "screens": {
+      "title": "Screenshot",
+      "labels": {
+        "fight": "Laga",
+        "drawer": "Keputusan manajer",
+        "draft": "Draft",
+        "plan": "Game plan",
+        "hub": "Markas klub",
+        "social": "Media sosial",
+        "trophy": "Trofi",
+        "moment": "Momen penting"
+      },
+      "items": {
+        "fight": "Laga 5v5 3D dengan bar skor, bar peluang menang, minimap langsung, dan kalimat caster",
+        "drawer": "Keputusan manajer selama laga: sikap, delapan kartu taktik, dan timeout",
+        "draft": "Draft pick dan ban: kedua tim per role, grid champion dengan bintang mastery, dan ban",
+        "plan": "Langkah Plan sebelum laga: empat game plan, gaya main, dan instruksi pemain",
+        "hub": "Markas klub di antara laga: jadwal berikutnya, klasemen, kepercayaan manajemen, moral tim, dan anggaran",
+        "social": "Aplikasi media sosial dalam game: denyut fans, unggahan pelatih rival, dan pilihan balasan manajer",
+        "trophy": "Perayaan trofi setelah memenangkan Apex League",
+        "moment": "Laga dalam mode Momen Penting: banner ON FIRE, papan skor, dan minimap langsung"
+      }
+    },
+    "art": {
+      "title": "Key art",
+      "alt": "{name}, {title}: key art champion dari {game}"
+    }
+  },
+  "usage": {
+    "title": "Memakai materi ini",
+    "text": [
+      "Pers dan kreator konten boleh memakai deskripsi, logo, screenshot, dan art di halaman ini untuk meliput {game}: dalam artikel, ulasan, video, dan streaming.",
+      "Butuh sesuatu yang tidak ada di sini, seperti screenshot tambahan, art dalam bahasa lain, atau wawancara? Tulis ke [{email}](email)."
+    ]
+  },
+  "contact": {
+    "title": "Kontak",
+    "text": "Pers, kreator, dan mitra: [{email}](email).",
+    "follow": "Ikuti {developer}"
+  }
+}

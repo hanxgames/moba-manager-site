@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Moba Manager SSS: Fiyat, İnternetsiz Oyun, Kayıt ve Destek",
+    "description": "Moba Manager: Espor Menajeri için reklamlar, PRO, internetsiz oyun, bulut kaydı, Online Lig, geri bildirim ve hesap silme sorularını yanıtlıyoruz.",
+    "heading": "SSS"
+  },
+  "hero": {
+    "eyebrow": "Yardım",
+    "title": "Sık sorulan sorular",
+    "intro": [
+      "iOS ve Android için {developer} tarafından yapılan e-spor menajerlik oyunu {gameFull} hakkında net yanıtlar. Sorunu bulamadın mı? [{email}](email) adresine yaz."
+    ]
+  },
+  "toc": {
+    "label": "Konular"
+  },
+  "anchorLabel": "Bu yanıtın bağlantısı",
+  "groups": [
+    {
+      "id": "game",
+      "title": "Oyun",
+      "items": [
+        {
+          "id": "what-is-moba-manager",
+          "q": "Moba Manager nedir?",
+          "a": [
+            "{gameFull}, {developer} tarafından yapılan, iPhone, iPad ve Android için bir e-spor menajerlik oyunudur. Profesyonel bir MOBA takımının koçusun: kadroyu kurar, draftı kazanır, taktikleri belirler ve maç sırasında kararları verirsin. Ardından her 5v5 maç 3D olarak canlı yayın gibi oynanır.",
+            "Kariyerin yanında, diğer menajerlere karşı koçluk yaptığın bir Online Lig ve hazır başlangıçlar sunan bir dizi Senaryo da var."
+          ]
+        },
+        {
+          "id": "do-i-control-champions",
+          "q": "Şampiyonları ben mi oynuyorum?",
+          "a": [
+            "Hayır. Şampiyonları asla kendin oynamazsın; nişan alma ya da refleks oyunu yok. Oyuncuları, şampiyonları ve oyun planını seçersin; maç sırasında duruşu ayarlar, taktik kartlarını oynar ve bir mola istersin. On şampiyon da maçı kendi başına oynar; sonucu oyuncularının nitelikleri ve senin kararların belirler. Her kararı [yeni başlayanlar rehberi](page:guide) anlatıyor."
+          ]
+        },
+        {
+          "id": "how-many-champions",
+          "q": "Moba Manager'da kaç şampiyon var?",
+          "a": [
+            "{champions} şampiyon var; {roles} rolün her birinde {championsPerRole} tane (Üst, Orman, Orta, Nişancı ve Destek). Bunlardan {flexChampions} tanesi iki rolde oynayabilen esnek şampiyon. Her şampiyonun bir pasifi ve dört yeteneği var. Hepsini [şampiyonlar sayfasında](page:champions) gör."
+          ]
+        },
+        {
+          "id": "languages",
+          "q": "Moba Manager hangi dillerde?",
+          "a": [
+            "Oyun {languages} dilde: Türkçe, İngilizce, Endonezce, Brezilya Portekizcesi, İspanyolca, Vietnamca, Almanca ve Fransızca. Dili istediğin zaman Ayarlar'dan değiştirebilirsin. Maç spikerinin sesi Türkçe ve İngilizcedir."
+          ]
+        },
+        {
+          "id": "same-as-other-moba-manager",
+          "q": "Bu oyun Steam'deki, mobamanager.gg'deki ya da mobamanager.net'teki MOBA Manager ile aynı mı?",
+          "a": [
+            "Hayır. {gameFull}, {developer} tarafından yapılan mobil oyundur; [App Store](appStore) ve [Google Play](googlePlay) üzerinden indirilebilir. Benzer adlı ürünler, örneğin Steam'deki oyunlar, mobamanager.gg adresindeki bir tarayıcı oyunu ve mobamanager.net adresindeki bir Windows betası, başkalarının yaptığı ilgisiz ürünlerdir. Bunlarla {developer} arasında hiçbir bağlantı yoktur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Fiyat ve satın alımlar",
+      "items": [
+        {
+          "id": "is-it-free",
+          "q": "Moba Manager ücretsiz mi? Reklam var mı?",
+          "a": [
+            "Evet, ücretsiz indirilir ve reklamlarla ücretsiz oynanır. Ödüllü reklamlar senin seçimin: ikiye katlanan galibiyet bonusu ya da ücretsiz gözlem gibi ödülünü istediğinde bir tane izlersin. Bir maçtan sonra Karargâh'a dönerken ya da bir serinin oyunları arasında tam ekran reklam çıkabilir, ama ilk maçından sonra çıkmaz.",
+            "Banner reklam yok; hiçbir reklam maçı, draftı ya da imza ve kupa törenlerini bölmez. Reklamların bulunmadığı bölgelerde ödüller reklam olmadan verilir."
+          ]
+        },
+        {
+          "id": "what-is-pro",
+          "q": "Moba Manager PRO neleri içeriyor?",
+          "a": [
+            "PRO isteğe bağlı, tek seferlik bir satın alımdır; abonelik değildir. Reklamları kaldırır, ödülleri reklam izlemeden verir, her maçta koçunun senin yerine draft yapmasını sağlar (PRO olmadan günde bir kez), bir yerine üç kariyer yuvası verir, kendi adı, kısaltması ve arması olan kendi kulübünü kurmanı sağlar ve bir PRO rozeti ekler."
+          ]
+        },
+        {
+          "id": "gacha-loot-boxes",
+          "q": "Moba Manager'da gacha ya da kasa açma var mı?",
+          "a": [
+            "Hayır. Gacha yok, kasa açma yok. Her satın alım isteğe bağlıdır: PRO; ek Senaryolar (Büyük Kaçış ücretsiz, diğer dördü isteğe bağlı, tek seferlik satın alımlar); akademin için gelecek vadeden bir yıldız ve kuruluş bütçesi veren, sınırlı süreli Kurucu Paketi; yalnızca bir teşekkür rozeti ekleyen Destekçi paketi ve Online Lig için jeton paketleri.",
+            "PRO, Online Lig'de avantaj sağlamaz. Hesabını bağlarsan ilk Online Ligin ücretsizdir ve her gün ücretsiz jeton kazanabilirsin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "Platformlar ve kayıtlar",
+      "items": [
+        {
+          "id": "platforms",
+          "q": "Moba Manager hangi cihazlarda oynanır?",
+          "a": [
+            "{game}, iPhone ve iPad'de [App Store](appStore) üzerinden, Android'de [Google Play](googlePlay) üzerinden bulunur. Yatay modda oynanır."
+          ]
+        },
+        {
+          "id": "offline",
+          "q": "Moba Manager'ı internetsiz oynayabilir miyim?",
+          "a": [
+            "Evet. İlk sözleşmenden Zenith Championship'e kadar tüm kariyer internet bağlantısı olmadan oynanabilir. Online Lig, bulut kaydı, reklamlar ve satın alımlar için bağlantı gerekir."
+          ]
+        },
+        {
+          "id": "new-phone",
+          "q": "Telefon değiştirince kariyerimi nasıl taşırım?",
+          "a": [
+            "Bulut kaydını kullan. Android'de kariyerin Google Play Games hesabına yedeklenir; iPhone ve iPad'de Game Center ve iCloud kullanılır. Yeni telefonunda aynı hesapla giriş yap ve kariyerine kaldığın yerden devam et. Bulut kaydı için internet bağlantısı gerekir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Kariyer",
+      "items": [
+        {
+          "id": "season",
+          "q": "Bir sezon nasıl işliyor?",
+          "a": [
+            "Bir yıl {seasonsPerYear} mevsimden oluşur: Kış Dönemi, Continental Cup, Yaz Dönemi ve 16 takımlı dünya şampiyonası Zenith Championship. Dünyada {regions} bölgede {clubs} kulüp var. Apex League ile Rising League arasındaki yükselme ve küme düşme yılda bir kez belirlenir. Ayrıntılar rehberdeki [sezon takviminde](page:guide#calendar)."
+          ]
+        },
+        {
+          "id": "difficulty",
+          "q": "Zorluk seviyesini seçebilir miyim?",
+          "a": [
+            "Evet. Kariyere başlarken Kariyer Kuralları penceresinde Standart, Zorlu ya da Acımasız'ı seçersin; pencere her farkı sayılarıyla listeler. Zorluğu bir sonraki yıl için Ayarlar > Kariyer'den değiştirebilirsin. Bir Rising League kulübüyle ayrıca Sıfırdan Başla seçeneğini seçebilirsin: altı genç oyunculu bir kadro, az para ve 1. seviyede her tesis."
+          ]
+        },
+        {
+          "id": "scenarios",
+          "q": "Senaryolar nedir?",
+          "a": [
+            "Senaryolar hazır başlangıçlardır: belirli bir durum, net bir hedef ve kazanılacak madalyalar. {scenarios} senaryo var: Büyük Kaçış ücretsiz; Çöküşten Zirveye, Akademi Devrimi, Düşen Dev ve Taç Savunması isteğe bağlı, tek seferlik satın alımlardır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Online Lig",
+      "items": [
+        {
+          "id": "online-league",
+          "q": "Online Lig nasıl işliyor?",
+          "a": [
+            "Online Lig kariyerinden ayrıdır. Davet koduyla arkadaşlarınla bir lig kur ya da her gün açılan Resmî Lig'e katıl. Bir lig 8 ya da 10 kulüpten oluşur ve yarı final ile finalle biter.",
+            "Maçlar her akşam sunucuda oynanır. Her maçtan önce talimatlarını verirsin, sonrasında maçın analizini okursun. Telefonunda hatırlatma ve sonuç almak için maç bildirimlerini açabilirsin. Sohbet yok; diğer menajerleri şikâyet edebilir ya da engelleyebilirsin. Daha fazlası [Online Lig sayfasında](page:onlineLeague)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Destek",
+      "items": [
+        {
+          "id": "feedback",
+          "q": "Geri bildirimi ya da hata bildirimini nasıl gönderirim?",
+          "a": [
+            "Oyundaki Geri Bildirim formunu kullan: Ayarlar'dan ya da Oyun Kılavuzu'ndan aç, hata bildirimini, önerini ya da fikrini gönder ve geliştiricinin yanıtını oyunda oku. Form Android'de 2.1.1, iOS'ta 1.1.1 sürümünden itibaren var. Ayrıca [{email}](email) adresine e-posta atabilir ya da Reddit'teki [r/MobaManager](reddit) topluluğunda yazabilirsin."
+          ]
+        },
+        {
+          "id": "delete-account",
+          "q": "Hesabımı ve verilerimi nasıl silerim?",
+          "a": [
+            "[Gizlilik politikasındaki](deleteAccount) hesap ve veri silme bölümünü izle. Silme talebinin oyunda ya da [{email}](email) adresine e-postayla nasıl yapılacağını, nelerin silindiğini ve nelerin saklandığını anlatır."
+          ]
+        },
+        {
+          "id": "news",
+          "q": "Güncellemeleri ve haberleri nereden takip edebilirim?",
+          "a": [
+            "Her güncelleme notlarıyla birlikte [haberler sayfasında](page:news) listelenir. {developer} ayrıca [Instagram](instagram) ve [TikTok](tiktok) üzerinden paylaşım yapar, oyuncular da Reddit'teki [r/MobaManager](reddit) topluluğunda buluşur."
+          ]
+        }
+      ]
+    }
+  ],
+  "more": {
+    "title": "Aklında başka bir soru mu var?",
+    "text": "[{email}](email) adresine yaz ya da oyunun Ayarlar'ındaki Geri Bildirim formundan gönder. Oyunun her bölümünün nasıl çalıştığı için [yeni başlayanlar rehberini](page:guide) oku."
+  }
+}

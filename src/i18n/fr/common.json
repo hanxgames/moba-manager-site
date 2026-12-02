@@ -1,0 +1,58 @@
+{
+  "skipLink": "Aller au contenu",
+  "nav": {
+    "label": "Principal",
+    "menu": "Menu",
+    "home": "Accueil",
+    "features": "Fonctionnalités",
+    "champions": "Champions",
+    "onlineLeague": "Ligue en ligne",
+    "guide": "Guide",
+    "news": "Actus",
+    "faq": "FAQ",
+    "compare": "Jeux de manager esport",
+    "press": "Kit presse"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "Accueil de {game}",
+  "playFree": "Jouer gratuitement",
+  "language": {
+    "label": "Langue",
+    "choose": "Choisir une langue"
+  },
+  "stores": {
+    "label": "Télécharger {game}",
+    "appStore": "Télécharger dans l'App Store",
+    "googlePlay": "Disponible sur Google Play"
+  },
+  "download": {
+    "eyebrow": "Gratuit sur iOS et Android",
+    "title": "Prends la place du coach",
+    "text": "Télécharge {gameFull}, signe ton premier contrat et monte une équipe qui gagne la draft. Toute la carrière se joue hors ligne."
+  },
+  "footer": {
+    "about": "{gameFull} est un jeu de manager esport MOBA pour iOS et Android, créé par {developer}.",
+    "game": "Jeu",
+    "learn": "Apprendre",
+    "studio": "Studio",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "follow": "Suivre",
+    "languages": "Langues",
+    "madeBy": "Créé par",
+    "copyright": "© {year} {developer}. Tous droits réservés."
+  },
+  "breadcrumb": {
+    "label": "Fil d'Ariane",
+    "home": "Accueil"
+  },
+  "notFound": {
+    "title": "Page introuvable | {game}",
+    "description": "Cette page n'existe pas. Retourne à la page d'accueil de {gameFull}.",
+    "eyebrow": "404",
+    "heading": "Cette page n'est pas sur la carte",
+    "text": "L'adresse a peut-être changé, ou la page n'a jamais existé. Repars de la page d'accueil.",
+    "home": "Retour à la page d'accueil",
+    "otherLanguages": "Page d'accueil dans d'autres langues"
+  }
+}

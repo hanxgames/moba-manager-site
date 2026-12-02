@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Giải Online: huấn luyện đối đầu quản lý thật | {game}",
+    "description": "Giải Online của {gameFull} cho bạn lập giải cùng bạn bè hoặc tham gia Giải chính thức mỗi ngày, ra chỉ đạo và đọc báo cáo trận đấu.",
+    "heading": "Giải Online"
+  },
+  "hero": {
+    "eyebrow": "Chế độ online",
+    "title": "Giải Online",
+    "intro": [
+      "Giải Online là chế độ online của {gameFull}. Bạn điều hành một CLB đối đầu các quản lý thật trong một giải 8 hoặc 10 CLB. Các trận được chơi trên máy chủ vào mỗi buổi tối: bạn chuẩn bị đội, ra chỉ đạo và đọc báo cáo trận đấu.",
+      "Chế độ này tách biệt với sự nghiệp của bạn. Mỗi giải bạn có một CLB mới, và không có gì từ sự nghiệp, kể cả PRO, được mang sang."
+    ],
+    "chips": ["Miễn phí tham gia", "8 hoặc 10 CLB", "Thi đấu mỗi buổi tối", "Không chat"],
+    "imageAlt": "Hình ảnh trong game về đấu trường Zenith, sáng đèn cho một trận đấu"
+  },
+  "how": {
+    "title": "Một giải diễn ra thế nào",
+    "steps": [
+      {
+        "title": "Lập giải hoặc tham gia một giải",
+        "text": [
+          "Lập giải cùng bạn bè: đặt tên giải, luật chơi và giờ đấu, rồi chia sẻ mã mời sáu ký tự. Bạn bè vào giải bằng mã, và AI điều hành các CLB còn trống, nên giải có thể bắt đầu khi chưa đủ người.",
+          "Hoặc tham gia Giải chính thức. Ở mỗi khu vực trong ba khu vực (châu Âu, châu Á và châu Mỹ), một giải mới bắt đầu mỗi buổi tối, vào giờ mà game hiển thị theo múi giờ của bạn: miễn phí, mở cho mọi người, 8 CLB trong 9 ngày."
+        ]
+      },
+      {
+        "title": "Chọn thể thức",
+        "text": [
+          "Giải của bạn bè có 8 hoặc 10 CLB và đấu vòng tròn một lượt hoặc hai lượt. Bốn đội dẫn đầu vào bán kết, rồi đến chung kết. Giờ đấu được hiển thị theo múi giờ của từng quản lý."
+        ]
+      },
+      {
+        "title": "Ra chỉ đạo",
+        "text": [
+          "Trước mỗi ngày đấu, bạn đặt chỉ đạo qua năm bước: nghiên cứu đối thủ, chọn đội hình chính, điền danh sách cấm và danh sách chọn cho phần cấm chọn, chọn lối chơi và, nếu muốn, cử đội đi Bootcamp.",
+          "Có thể đổi chỉ đạo đến 10 phút trước trận. Nếu bạn không ra chỉ đạo mới, chỉ đạo gần nhất của bạn sẽ được dùng; nếu chưa từng ra chỉ đạo nào, HLV của bạn sẽ chuẩn bị như AI."
+        ]
+      },
+      {
+        "title": "Máy chủ chơi trận đấu",
+        "text": [
+          "Vào giờ đấu của giải, máy chủ chơi mọi trận đấu, dù bạn có online hay không. Phần cấm chọn diễn ra từng bước theo chỉ đạo của cả hai quản lý, còn kết quả đến từ sức mạnh đội hình, độ thông thạo tướng, khắc chế và combo trong cấm chọn, lối chơi và độ ăn ý của đội."
+        ]
+      },
+      {
+        "title": "Đọc báo cáo trận đấu",
+        "text": [
+          "Lần tới khi bạn mở game, báo cáo sẽ hiển thị kết quả, tỉ lệ thắng trước trận của bạn và mỗi yếu tố đã cộng bao nhiêu điểm: phần cấm chọn, đội hình theo từng đường, độ thông thạo, lối chơi và độ ăn ý."
+        ]
+      },
+      {
+        "title": "Giữa các ngày đấu",
+        "text": [
+          "Luyện tập tuyển thủ, đấu scrim với các CLB trong giải của bạn (các trận này không tính vào bảng xếp hạng), nâng cấp nhân sự, và mua bán tuyển thủ với các quản lý khác. Chợ chuyển nhượng đóng cửa 10 phút trước mỗi trận. Nhà vô địch giải đặt một chiếc cúp vào tủ danh hiệu của mình."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Độ dài của giải",
+    "caption": "Một giải của bạn bè kéo dài bao nhiêu ngày, đã tính cả bán kết và chung kết",
+    "clubs": "CLB",
+    "single": "Đấu vòng tròn một lượt",
+    "double": "Đấu vòng tròn hai lượt",
+    "days": "{n} ngày",
+    "official": "Giải chính thức luôn có 8 CLB và đấu vòng tròn một lượt: 9 ngày."
+  },
+  "coins": {
+    "title": "Xu hoạt động thế nào",
+    "intro": "Xu là đơn vị tiền tệ riêng của Giải Online. Xu nằm trong tài khoản online của bạn; sự nghiệp và PRO không ảnh hưởng đến xu.",
+    "items": [
+      {
+        "title": "Khởi đầu",
+        "text": "Liên kết tài khoản và bạn nhận một món quà khởi đầu bằng xu, mỗi tài khoản một lần. Giải đầu tiên của bạn miễn phí khi đã liên kết tài khoản, Giải chính thức luôn miễn phí, còn lập thêm giải sẽ tốn xu."
+      },
+      {
+        "title": "Kiếm xu",
+        "text": "Mời bạn bè: khi một người bạn liên kết tài khoản và ra chỉ đạo trong ba ngày khác nhau, cả hai bạn đều nhận xu. Bạn cũng có thể xem một quảng cáo tùy chọn để nhận xu vài lần mỗi ngày, và ra chỉ đạo ít nhất hai ngày khác nhau của một Giải chính thức để nhận thưởng thứ hạng."
+      },
+      {
+        "title": "Tiêu xu",
+        "text": "Xu dùng để trả phí chuyển nhượng và các món hỗ trợ tùy chọn: Bootcamp giúp đội mạnh hơn trong một trận, Đấu kín để nhà phân tích của đối thủ không đọc được lối chơi của bạn trong ngày hôm đó, thêm scrim và bỏ qua thời gian luyện tập. Bootcamp và Đấu kín có giới hạn cho mỗi giải."
+      },
+      {
+        "title": "Giải đấu công bằng",
+        "text": "Khi lập giải, bạn có thể tắt bất kỳ món hỗ trợ nào cho tất cả mọi người trong giải. Thiết lập này bị khóa khi giải bắt đầu."
+      },
+      {
+        "title": "Mua xu",
+        "text": "Các gói xu được bán trong cửa hàng của game. Việc mua là tùy chọn."
+      }
+    ]
+  },
+  "safety": {
+    "title": "An toàn",
+    "items": [
+      { "title": "Không chat", "text": "Giải Online không có chat, nên các quản lý không thể nhắn tin cho nhau." },
+      { "title": "Bộ lọc tên", "text": "Một bộ lọc chặn các tên không phù hợp." },
+      { "title": "Báo cáo", "text": "Báo cáo một quản lý hoặc một giải ngay trong game. Các báo cáo đều được xem xét." },
+      { "title": "Chặn", "text": "Chặn bất kỳ quản lý nào. Tên của họ và tên các giải họ lập sẽ bị ẩn trên thiết bị của bạn; bỏ chặn tại Hồ sơ > Đã chặn." }
+    ]
+  },
+  "needs": {
+    "title": "Bạn cần gì",
+    "items": [
+      "Kết nối internet. Sự nghiệp chơi được offline; Giải Online thì không.",
+      "Phiên bản game mới nhất.",
+      "Một hồ sơ online với tên quản lý mà các đối thủ sẽ thấy.",
+      "Nên làm: liên kết game với Google Play Games trên Android hoặc Game Center trên iOS. Liên kết mang lại quà khởi đầu và giữ lại các giải cùng xu của bạn khi đổi điện thoại hoặc cài lại game.",
+      "Tùy chọn: thông báo trận đấu nhắc bạn ra chỉ đạo trước trận và báo kết quả cũng như các đề nghị chuyển nhượng. Bạn có thể tắt chúng trong Cài đặt bất cứ lúc nào."
+    ]
+  },
+  "cta": {
+    "title": "Bắt đầu giải đầu tiên của bạn",
+    "text": "{game} miễn phí trên iOS và Android. Lập giải cùng bạn bè hoặc tham gia Giải chính thức tối nay."
+  },
+  "more": {
+    "features": "Tất cả tính năng",
+    "champions": "{champions} tướng"
+  }
+}

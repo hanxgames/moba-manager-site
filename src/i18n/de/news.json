@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Moba Manager Updates und Patch-Notes",
+    "description": "Jedes Update von Moba Manager: Esport-Coach mit Datum, Versionsnummern für Android und iOS und den vollständigen Patch-Notes, das neueste zuerst.",
+    "heading": "News"
+  },
+  "hero": {
+    "eyebrow": "Updates",
+    "title": "{game} Updates und Patch-Notes",
+    "intro": [
+      "Jedes Update von {gameFull} mit seinen Patch-Notes, das neueste zuerst. Das Spiel wurde am {android} auf Android und am {ios} auf iOS erstmals veröffentlicht."
+    ]
+  },
+  "how": {
+    "title": "So kommen Updates zu dir",
+    "items": [
+      "Updates kommen über den App Store und Google Play. Android- und iOS-Builds haben eigene Versionsnummern, deshalb nennt jeder Eintrag unten beide.",
+      "Wenn eine neue Version erscheint, zeigt das Spiel ein Fenster mit einem Button, der den Store öffnet. Ist deine Version zu alt, bittet das Spiel dich zu aktualisieren, bevor du weiterspielst.",
+      "Nach manchen Updates führen dich Neuheiten-Karten in der Zentrale direkt zu den neuen Features."
+    ]
+  },
+  "latest": "Neueste",
+  "updateTitle": "Update {version}",
+  "released": "Veröffentlicht",
+  "platforms": "Versionen",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "Die Notizen zu diesem Update gibt es nur auf Englisch.",
+  "listLabel": "Alle Updates",
+  "permalink": "Link zu diesem Update"
+}

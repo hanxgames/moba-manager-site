@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Tất cả {champions} tướng theo vị trí | Hướng dẫn tướng {game}",
+    "description": "Tất cả {champions} tướng trong {gameFull}, xếp theo vị trí, kèm nhóm tướng, biểu đồ lực, nội tại và bốn kỹ năng. Bạn cấm chọn; tuyển thủ thi đấu.",
+    "heading": "Tướng"
+  },
+  "index": {
+    "eyebrow": "Hướng dẫn tướng",
+    "title": "Tất cả {champions} tướng",
+    "intro": [
+      "Trong {gameFull}, tướng được cấm chọn chứ không phải điều khiển. Bạn là HLV: trước mỗi trận, bạn cấm những mối đe dọa và chọn năm tướng cho năm tuyển thủ, rồi các tuyển thủ đưa họ vào một trận 5v5 3D. Bạn không bao giờ trực tiếp điều khiển tướng.",
+      "Có {champions} tướng, mỗi vị trí trong {roles} vị trí có {championsPerRole} tướng: Đường trên, Đi rừng, Đường giữa, Xạ thủ (ADC) và Hỗ trợ. Mỗi tướng thuộc một nhóm, có một biểu đồ lực (mạnh nhất đầu game, cân bằng, hoặc mạnh nhất cuối game) và bộ kỹ năng gồm một nội tại và bốn kỹ năng, trong đó kỹ năng cuối là chiêu cuối.",
+      "Trong số đó có {flexChampions} tướng đa năng. Tướng đa năng có thể được chọn cho một trong hai vị trí, và trong trận sẽ đảm nhận vị trí của tuyển thủ mà bạn chọn họ cho. Tướng đa năng được xếp ở vị trí chính và được nhắc lại ở vị trí thứ hai."
+    ],
+    "filterLabel": "Xem tướng theo vị trí",
+    "allRoles": "Mọi vị trí",
+    "count": "{count} tướng",
+    "alsoPlays": "Tướng đa năng cũng có thể đánh vị trí {role}:",
+    "flex": "Đa năng",
+    "flexTitle": "Đa năng: {role} và {role2}",
+    "showing": "Đang hiển thị các tướng vị trí {role}",
+    "showingAll": "Đang hiển thị cả {champions} tướng",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | Hướng dẫn tướng {game}",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Tướng",
+    "artAlt": "Hình minh họa chính của {name}, {title}",
+    "facts": "Thông tin tướng",
+    "role": "Vị trí",
+    "roles": "Vị trí",
+    "class": "Nhóm tướng",
+    "curve": "Biểu đồ lực",
+    "flex": "Đa năng",
+    "melee": "Cận chiến",
+    "ranged": "Tầm xa",
+    "attack": "Kiểu đánh",
+    "abilitiesTitle": "Kỹ năng",
+    "abilitiesIntro": "{name} có một nội tại và bốn kỹ năng. Thời gian hồi chiêu là số hiển thị trên thẻ tướng trong game.",
+    "passive": "Nội tại",
+    "ultimate": "Chiêu cuối",
+    "keyLabel": "Phím",
+    "cooldown": "Hồi chiêu",
+    "seconds": "{n} giây",
+    "secondsLong": "{n} giây",
+    "iconAlt": "Biểu tượng {ability}",
+    "draftTitle": "{name} trong phần cấm chọn",
+    "draft": {
+      "single": {
+        "melee": "{name} là tướng cận chiến thuộc nhóm {class}, đánh ở vị trí {role}.",
+        "ranged": "{name} là tướng tầm xa thuộc nhóm {class}, đánh ở vị trí {role}."
+      },
+      "flex": {
+        "melee": "{name} là tướng đa năng: một tướng cận chiến thuộc nhóm {class}, có thể được chọn cho vị trí {role} hoặc {role2}. Trong trận, {name} đảm nhận vị trí của tuyển thủ mà bạn chọn họ cho.",
+        "ranged": "{name} là tướng đa năng: một tướng tầm xa thuộc nhóm {class}, có thể được chọn cho vị trí {role} hoặc {role2}. Trong trận, {name} đảm nhận vị trí của tuyển thủ mà bạn chọn họ cho."
+      },
+      "curve": {
+        "early": "{name} mạnh nhất ở đầu trận. Lối chơi Áp lực sớm có lợi cho các tướng đầu game như {name}; Mạnh dần về cuối game thì bất lợi cho họ.",
+        "mid": "{name} có biểu đồ lực cân bằng. Lối chơi Kiểm soát mục tiêu có lợi cho các tướng cân bằng như {name}.",
+        "late": "{name} càng về sau trận càng mạnh. Lối chơi Mạnh dần về cuối game có lợi cho các tướng cuối game như {name}; Áp lực sớm thì bất lợi cho họ."
+      },
+      "botLane": {
+        "adc": "Với lối chơi Tập trung đường dưới, hãy ghép {name} với một tướng hỗ trợ có cùng biểu đồ lực: {curve}, hoặc với một tướng hỗ trợ cân bằng.",
+        "adcBalanced": "Với lối chơi Tập trung đường dưới, hãy ghép {name} với một tướng hỗ trợ cân bằng.",
+        "support": "Với lối chơi Tập trung đường dưới, hãy ghép {name} với một xạ thủ có cùng biểu đồ lực: {curve}.",
+        "supportBalanced": "Với lối chơi Tập trung đường dưới, một tướng hỗ trợ cân bằng như {name} hợp với mọi xạ thủ."
+      },
+      "practice": "Trong game, hãy mở {name} ở trang Tướng rồi bấm XEM để thấy trực tiếp kỹ năng, khắc chế và combo ở Sân tập."
+    },
+    "sameRole": "Các tướng {role} khác",
+    "sameRoleFlex": "đa năng",
+    "pager": "Các tướng khác",
+    "prev": "Trước",
+    "next": "Tiếp",
+    "all": "Tất cả {champions} tướng",
+    "cta": {
+      "title": "Cấm chọn {name} trong {game}",
+      "text": "Miễn phí trên iOS và Android. Chọn {name}, đặt lối chơi và xem trận đấu diễn ra bằng đồ họa 3D."
+    },
+    "model": {
+      "open": "Xem mô hình 3D",
+      "note": "Sẽ tải một mô hình 3D tương tác.",
+      "loading": "Đang tải mô hình 3D…",
+      "error": "Không tải được mô hình 3D. Hãy kiểm tra kết nối và thử lại.",
+      "close": "Đóng khung xem 3D",
+      "label": "Mô hình 3D của {name}",
+      "alt": "Mô hình 3D của {name}, {title}. Kéo để xoay, cuộn hoặc chụm hai ngón để thu phóng.",
+      "hint": "Kéo để xoay · cuộn hoặc chụm hai ngón để thu phóng",
+      "ultimate": "Xem chiêu cuối",
+      "rotate": "Tự động xoay"
+    }
+  }
+}

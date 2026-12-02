@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Cara Main Moba Manager: Panduan Pemula",
+    "description": "Musim pertamamu di Moba Manager: Manajer Esports. Mulai karier, atur skuad, menangkan draft, ambil keputusan di hari laga, dan rencanakan setahun.",
+    "heading": "Panduan pemula"
+  },
+  "hero": {
+    "eyebrow": "Panduan pemula",
+    "title": "Cara main {game}: panduan pemula",
+    "intro": [
+      "Panduan ini menemanimu melewati musim pertama di {gameFull}, sesuai urutan yang kamu temui di game: menandatangani kontrak pertama, mengenal skuad, menyiapkan laga, draft, hari laga, pekan-pekan di antara laga, dan bentuk satu tahun.",
+      "Kamu tidak pernah mengendalikan champion. Kamu adalah pelatih: kamu memilih pemain, champion, dan game plan, dan kamu mengambil keputusan selagi laga berlangsung dalam 3D. Semua yang ada di bawah ini membahas keputusan-keputusan itu."
+    ]
+  },
+  "toc": {
+    "label": "Di panduan ini"
+  },
+  "tipLabel": "Saran pelatih",
+  "sections": {
+    "start": {
+      "title": "Mulai kariermu",
+      "paragraphs": [
+        "Karier baru dibuka dengan Perjalanan Manajer, lima langkah yang berakhir di konferensi pers pertamamu."
+      ],
+      "steps": [
+        "Buat manajermu: nama, potret, latar belakang seperti Mantan Pro atau Analis Data yang menentukan reputasi awalmu, dan filosofi kepelatihan. Setiap filosofi cocok dengan satu game plan, dan memainkan game plan-mu sendiri memberi timmu +1% performa.",
+        "Lihat klub mana yang tertarik padamu. Tergantung reputasimu, tiap klub diberi tanda Ada Tawaran, Terbuka, atau Wawancara Sulit.",
+        "Lewati wawancara dengan manajemen. Presiden klub mengajukan tiga pertanyaan (empat di klub yang sulit) dan meter kepuasan harus mencapai ambang batas klub. Target yang kamu janjikan menjadi target musimmu jika lebih ambisius daripada target manajemen.",
+        "Sepakati kontraknya. Manajemen menawarkan tiga paket: dana langsung untuk rekrutan, manajemen yang sabar dan memberimu waktu, atau investasi di fasilitas.",
+        "Teken kontrak di upacara penandatanganan, lalu hadapi pers untuk pertama kalinya."
+      ],
+      "more": [
+        "Kamu bisa mengambil alih klub di Apex League, divisi teratas, atau di Rising League, divisi kedua, di mana anggarannya kecil dan tujuannya promosi. Dengan PRO kamu juga bisa membuat klub sendiri dengan nama, singkatan, dan lambang sendiri.",
+        "Saat memulai, jendela Aturan Karier menentukan tingkat kesulitan: Standar, Sulit, atau Brutal. Setiap perbedaan dicantumkan di sana beserta angkanya, dan kamu bisa mengubah tingkat kesulitan untuk tahun berikutnya di Pengaturan > Karier. Dengan klub Rising League kamu juga bisa memilih Mulai dari Nol: skuad dibangun ulang dari enam pemain muda, kas terbatas, setiap fasilitas mulai dari level 1, dan tahun pertama tanpa target."
+      ],
+      "tip": "Di karier baru, strip asisten pelatih di halaman Beranda memandumu melewati pekan pertama dalam empat langkah: pilih sponsor, atur fokus latihan, pilih game plan, dan kenali skuad."
+    },
+    "squad": {
+      "title": "Skuad dan lima role-nya",
+      "paragraphs": [
+        "Satu tim bermain dengan lima pemain, satu di tiap role: Top, Jungle, Mid, ADC (marksman di bot lane), dan Support. Atur starting five-mu di halaman Skuad. Pemain yang dipakai di luar role-nya kehilangan 3 poin di setiap atribut, jadi isi tiap role dengan spesialis."
+      ],
+      "list": [
+        "Rating adalah level pemain saat ini; potensi adalah batas atas yang bisa dicapainya. Pemain muda tumbuh menuju potensinya. Seiring usia, mekanik mulai menurun, dan setelah 30 tahun pemain bisa pensiun.",
+        "Ada enam atribut: Mekanik, Keputusan, Teamwork, Ketenangan, Agresivitas, dan Map Awareness. Agresivitas adalah gaya main, jadi lebih tinggi belum tentu lebih baik.",
+        "Moral naik karena kemenangan dan waktu bermain, dan turun karena kekalahan dan waktu di bangku cadangan. Pemain bermoral rendah bermain lebih buruk.",
+        "Laga dan latihan menguras energi. Di bawah 40 energi, pemain jadi lebih lemah dan lebih rentan cedera; istirahat dan Gaming House memulihkannya.",
+        "Chemistry bertambah selama lima pemain yang sama bermain bersama. Sering mengganti susunan menurunkannya, dan rekrutan baru mulai dengan chemistry rendah.",
+        "Setiap pemain punya level mastery 1 sampai 5 bintang di setiap champion untuk role-nya, dan mastery berpengaruh di laga.",
+        "Maksimal 2 pemain dari region asing bisa masuk starting five-mu."
+      ],
+      "tip": "Pertahankan starting five yang stabil selama chemistry terbentuk, dan rotasi hanya saat energi atau cedera memaksa."
+    },
+    "prepare": {
+      "title": "Siapkan laga",
+      "paragraphs": [
+        "Ketuk SIAPKAN LAGA di halaman Beranda saat skuad, taktik, dan latihanmu sudah siap. Satu hari laga punya empat langkah: Lawan, Draft, Plan, dan Tonton.",
+        "Lawan menampilkan catatan scouting tentang lawan. Dengan Ruang Analisis di level 3, kamu juga melihat game plan lawan sebelum laga. Masuklah dengan counter plan yang disarankan analismu dan timmu mendapat +3% performa.",
+        "Di langkah Plan kamu memilih satu dari empat game plan dan satu gaya main:"
+      ],
+      "list": [
+        "**Tekanan Awal**: jungle melakukan invade dan sering gank. Bangun keunggulan awal dan akhiri game dengan cepat.",
+        "**Kontrol Objektif**: Aurora dan Vesper jadi prioritas. Berkumpul sebelum objektif dan kuasai area.",
+        "**Scaling Late Game**: farm dengan aman, hindari fight yang tidak perlu, dan kuatkan diri untuk late game.",
+        "**Fokus Bot Lane**: jungler dan mid menyuplai bot lane, dan ADC menjadi carry."
+      ],
+      "more": [
+        "Gaya main berjalan dari Hati-hati lewat Seimbang sampai Agresif. Kecocokan Plan menunjukkan seberapa cocok champion-mu dengan game plan: champion early game bersinar dengan Tekanan Awal, champion late game dengan Scaling Late Game.",
+        "Kamu juga bisa memberi tiap pemain satu instruksi (Bebas, Agresif, Hati-hati, Push Lane, atau Roam), memilih summoner spell kedua mereka, dan mengatur Prioritas Lane untuk mengirim bantuan tim ke top, mid, atau bot lane. Prioritas Lane bisa diubah selama laga juga."
+      ],
+      "imageAlt": "Langkah Plan sebelum laga: empat game plan, gaya main dari Hati-hati sampai Agresif, kecocokan plan, dan instruksi pemain"
+    },
+    "draft": {
+      "title": "Menangkan draft",
+      "paragraphs": [
+        "Setiap laga dimulai dengan draft pick dan ban. Tim mem-ban lebih dulu, lalu pick bergiliran, dan setiap tim mengambil satu champion untuk tiap role. {game} punya {champions} champion, {championsPerRole} untuk tiap role."
+      ],
+      "list": [
+        "**Ban**: tiap tim mem-ban {bansDefault} champion secara default. Pilih {bansOption} ban (3 + 2) di Pengaturan > Laga dan tiap tim mem-ban dua lagi setelah enam pick pertama.",
+        "Ban champion terkuat rival dan pick champion yang sudah dikuasai pemainmu: bintang di kartu champion menunjukkan mastery mereka.",
+        "**Flex pick**: {flexChampions} champion bisa memainkan dua role. Kamu yang memilih role-nya, kamu bisa menukar slot mereka sampai draft berakhir, dan rival tidak bisa yakin lane mana yang akan mereka mainkan.",
+        "**Combo dan counter**: penanda di draft menunjukkan pick yang cocok dipasangkan dan alat untuk mematahkan kekuatan rival. Ketuk penandanya untuk melihat alasannya.",
+        "Manajer rival men-draft sebagai respons atas pick-mu.",
+        "**Meta**: patch datang di awal setiap split dan membuat sebagian champion lebih kuat dan sebagian lebih lemah. Halaman Champion menampilkan catatan patch dan peringkat meta."
+      ],
+      "tip": "Belum tahu fungsi sebuah champion? Ketuk champion itu di halaman Champion, lalu TONTON: Arena Latihan menampilkan skill-nya secara langsung.",
+      "imageAlt": "Draft di Moba Manager: pemain kedua tim per role, grid champion dengan bintang mastery dan panah meta, dan tiga ban per tim"
+    },
+    "matchDay": {
+      "title": "Hari laga: ambil keputusan",
+      "paragraphs": [
+        "Pilih seberapa banyak laga yang ingin kamu tonton. Kamu bisa berpindah saat laga berjalan, dan mengatur defaultnya di Pengaturan:"
+      ],
+      "list": [
+        "**Laga Penuh**: seluruh laga sebagai siaran, sekitar 11 sampai 13 menit.",
+        "**Sorotan Panjang**: bagian-bagian penting, sekitar 6 menit.",
+        "**Momen Penting**: hanya momen terbesar, sekitar 4 menit.",
+        "**Hasil Instan**: hasilnya dalam sekitar 20 detik. Asisten pelatihmu memainkan kartu untukmu."
+      ],
+      "more": [
+        "Selama laga, buka tombol MANAJER. Di sana kamu mengatur sikap (Hati-hati, Seimbang, atau Agresif) dan memainkan kartu taktik, masing-masing dengan cooldown sendiri: Incar Aurora, Buru Vesper, Siege, Serangan Total, Bertahan & Tunggu, Kembali ke Base, Invade, dan Tukar Objektif. Aurora, Phoenix Fajar, memberi kekuatan yang bertahan lama; Vesper, Ular Senja, memberi buff sementara. Saat sebuah kartu berakhir, game memberitahumu apakah kartu itu berhasil.",
+        "Ketuk kartu pemain untuk mengubah instruksinya, atau ketuk kartu lawan untuk menentukan target fokus: timmu mengincar champion itu lebih dulu di fight. Saat pelatih punya saran, SARAN biru menyala di tombol MANAJER; ketuk, dan kartunya siap.",
+        "Kamu mendapat satu timeout per laga, dengan tiga arahan yang bisa dipilih:"
+      ],
+      "timeouts": [
+        "**Tenang**: tilt hilang, moral +15; para pemain bermain lebih hati-hati.",
+        "**Beri Tekanan**: moral +10, dan lebih berani untuk fight dan trade.",
+        "**Fokus**: moral +10 dan +4% performa selama 60 detik."
+      ],
+      "after": [
+        "Jika kamu tidak memainkan kartu, timmu cukup mengikuti game plan-mu, tetapi manajer rival memainkan kartu. Setelah laga kamu melihat MVP, statistik, dan laporan keputusan manajermu, dan setelah beberapa laga kamu menghadapi konferensi pers.",
+        "Laga liga hanya satu game. Laga piala, Zenith, dan playoff umumnya berupa seri Bo3 atau Bo5. Dengan format Pro di Pengaturan > Laga, laga liga menjadi Bo3 dan laga terbesar sampai Bo7."
+      ],
+      "tip": "Saat game menandai salah satu pemainmu TILT, timeout Tenang menghilangkannya.",
+      "imageAlt": "Keputusan manajer selama laga: sikap dari Hati-hati sampai Agresif, delapan kartu taktik, dan tombol timeout"
+    },
+    "between": {
+      "title": "Di antara laga",
+      "paragraphs": [
+        "Pekan-pekan di antara laga adalah tempat musim dimenangkan. Sebelum setiap hari laga, atur skuad, taktik, dan latihanmu. Kotak Masuk mengumpulkan tawaran, permintaan pemain, dan kabar dari sponsor dan manajemen; sebagian membutuhkan keputusanmu."
+      ],
+      "groups": [
+        {
+          "title": "Latihan",
+          "items": [
+            "Pilih fokus pekan ini: satu atribut, Champion Mastery, atau Istirahat. Pemain berkembang di bidang itu; Istirahat tidak memberi perkembangan tetapi memulihkan energi dan moral.",
+            "Atur intensitas ke Ringan, Normal, atau Berat. Latihan yang lebih berat berarti perkembangan lebih cepat dan energi terkuras lebih banyak, dan menurunkan moral pemain yang tidak profesional.",
+            "Mainkan satu scrim per pekan dari halaman Latihan. Hasilnya instan; scrim bisa membangun chemistry dan mastery, tetapi menguras energi."
+          ]
+        },
+        {
+          "title": "Transfer dan scouting",
+          "items": [
+            "Perekrutan terjadi di dua bursa. Kesepakatan yang dicapai di luar bursa menjadi pra-kontrak, dan pemain bergabung saat bursa dibuka.",
+            "Sebuah tawaran membuka meja negosiasi: ajukan tawaranmu, atau ketuk BUJUK dan hentikan jarumnya di zona hijau. Jika kesabaran di meja habis, pihak lain pergi.",
+            "Manajemen menetapkan anggaran gaji mingguan setiap tahun, dan rekrutan serta perpanjangan kontrak tidak boleh melampauinya. Klausul pelepasan menurunkan permintaan gaji pemain; saat menjual, kamu bisa menukar sebagian biaya dengan bagian dari penjualan berikutnya.",
+            "Kirim scout dari Transfer > SCOUTING; penyisiran region pertama gratis. Merekrut pemain dari luar negeri membutuhkan laporan scouting lengkap.",
+            "Pemain yang kontraknya habis pergi di akhir tahun. Pertahankan pemain yang kamu inginkan dengan PERPANJANG KONTRAK di kartunya.",
+            "Klub rival mengawasi pemainmu yang sedang bagus: pertama datang rumor di aplikasi media sosial dalam game, lalu tawaran selama bursa."
+          ]
+        },
+        {
+          "title": "Akademi dan klub",
+          "items": [
+            "Akademi menghadirkan pemain muda di akhir setiap tahun; makin tinggi levelnya, makin banyak dan makin bagus mereka. PROMOSIKAN yang sudah siap ke tim utama dari halaman Skuad.",
+            "Tingkatkan Fasilitas Latihan, Ruang Analisis, Gaming House, dan Akademi dari halaman Klub. Setiap level juga menaikkan biaya perawatan.",
+            "Di awal setiap tahun dua sponsor menghubungimu: Sponsor aman membayar jumlah tetap tiap pekan, Sponsor performa membayar lebih sedikit tetapi menambah bonus untuk setiap kemenangan.",
+            "Pemain bisa cedera di laga. ISTIRAHATKAN pemain yang cedera ringan atau MAINKAN dia dengan rating lebih rendah; Tim Medis di Gaming House menurunkan risikonya.",
+            "Hasil laga menaikkan atau menurunkan kepercayaan manajemen. Jika tetap di bawah batas pemecatan yang ditampilkan di halaman Klub, kamu dipecat di akhir tahun, meski klub yang lebih kecil bisa datang dengan tawaran."
+          ]
+        }
+      ],
+      "tip": "Kamu tidak bisa merekrut siapa pun selama kas klub berwarna merah, jadi pantau arus mingguan di Klub > Keuangan sebelum hari terakhir bursa.",
+      "imageAlt": "Markas klub di antara laga: jadwal berikutnya, klasemen, kepercayaan manajemen, moral tim, anggaran, dan menu klub"
+    },
+    "calendar": {
+      "title": "Kalender musim",
+      "paragraphs": [
+        "Satu tahun di {game} berisi {seasonsPerYear} musim, dengan hingga 26 hari laga untuk klubmu. Dunianya berisi {clubs} klub di {regions} region: region asalmu punya Apex League dan Rising League dengan masing-masing 8 klub, dan setiap dari empat region asing menjalankan liganya sendiri."
+      ],
+      "seasons": [
+        {
+          "name": "Split Musim Dingin",
+          "text": "Liga 7 ronde di mana setiap klub bertemu klub lain sekali. Pemuncak klasemen setelah ronde 7 adalah juara Musim Dingin. Bursa transfer pertama berjalan dari jeda musim sampai beberapa ronde pertama Musim Dingin."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "Di musim semi, piala babak gugur 16 tim yang berisi klub-klub Apex League dan dua teratas dari liga tiap region asing. Bursa transfer kedua dibuka."
+        },
+        {
+          "name": "Split Musim Panas",
+          "text": "Tujuh ronde lagi, lalu playoff untuk empat besar: semifinal dan final. Pemenang playoff adalah juara tahun ini. Bursa ditutup setelah beberapa ronde pertama Musim Panas."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "Di musim gugur, kejuaraan dunia: 16 tim dari kelima region dalam empat grup berisi empat tim, lalu perempat final (Bo3), semifinal, dan final (Bo5)."
+        }
+      ],
+      "more": [
+        "Promosi dan degradasi ditentukan setahun sekali dari klasemen gabungan kedua split. Di Apex League, peringkat ke-8 degradasi dan peringkat ke-7 main di playoff degradasi; di Rising League, juara naik dan peringkat ke-2 main di playoff. Tiga tim Apex League (empat jika salah satunya juara Continental Cup) lolos ke Zenith Championship.",
+        "Di akhir tahun, Malam Penghargaan menobatkan MVP Musim Ini, Rookie Terbaik, Pelatih Terbaik, dan Tim Terbaik Musim. Lalu datang jeda musim: perpanjang kontrak, lakukan transfer, investasikan di fasilitas, dan ketuk MULAI MUSIM BARU. Setelah Musim Dingin dan di akhir tahun, klub lain bisa menawarimu pekerjaan.",
+        "Menangkan Zenith Championship dan dunia bereaksi: dengan Tekanan Puncak aktif, pelatih rival menyiapkan diri menghadapi game plan yang paling sering kamu pakai dan klub besar mengejar bintangmu. Setelah gelar Zenith pertamamu, kamu juga bisa memulai karier baru dengan sumpah. Target Legenda terus berlanjut setelah trofi, dan Warisan Manajer menyimpan lencana dan gelarmu lintas karier."
+      ],
+      "trophyAlt": {
+        "split": "Trofi Apex League",
+        "cup": "Trofi Continental Cup",
+        "zenith": "Trofi Zenith Championship",
+        "awards": "Trofi Malam Penghargaan"
+      }
+    }
+  },
+  "next": {
+    "title": "Lanjutkan",
+    "text": "Game ini juga punya Panduan Game sendiri: ketuk tombol \"?\" di kanan atas Markas untuk catatan singkat tentang setiap sistem.",
+    "links": {
+      "faq": "Pertanyaan yang sering diajukan",
+      "champions": "Kenali para champion",
+      "features": "Semua fitur",
+      "onlineLeague": "Cara kerja Liga Online"
+    }
+  }
+}

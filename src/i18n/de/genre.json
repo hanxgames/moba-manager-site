@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Was ist ein Esport-Managerspiel? So funktioniert das Genre",
+    "description": "Erfahre, was ein Esport-Managerspiel ist, wie es sich vom MOBA unterscheidet, was es mit Sport-Managern teilt, für wen es passt und wo Moba Manager steht.",
+    "heading": "Esport-Managerspiele"
+  },
+  "hero": {
+    "eyebrow": "Das Genre",
+    "title": "Was ist ein Esport-Managerspiel?",
+    "intro": [
+      "Ein Esport-Managerspiel ist ein Strategie- und Simulationsspiel, in dem du ein professionelles Esport-Team führst, statt die Matches selbst zu spielen. Du wählst die Spieler, bereitest dich auf jeden Gegner vor und triffst die Entscheidungen; das Spiel spielt die Matches aus und zeigt dir, wozu deine Entscheidungen geführt haben."
+    ]
+  },
+  "toc": {
+    "label": "Auf dieser Seite"
+  },
+  "sections": {
+    "difference": {
+      "title": "Ein Team managen ist nicht, ein MOBA zu spielen",
+      "paragraphs": [
+        "In einem MOBA steuerst du in Echtzeit einen Champion, und der Sieg hängt von deiner eigenen Mechanik ab: Zielen, Reflexe und schnelle Reaktionen. In einem Esport-Managerspiel steuerst du gar keinen Champion. Deine Spieler haben Attribute, die entscheiden, wie gut sie den Plan umsetzen, und deine Aufgabe ist alles rund um das Match."
+      ],
+      "compare": {
+        "playing": "Ein MOBA spielen",
+        "managing": "Ein MOBA-Team managen",
+        "rows": [
+          { "playing": "Du steuerst einen Champion", "managing": "Du coachst fünf Spieler und steuerst keinen" },
+          { "playing": "Skill heißt Zielen, Timing und Reflexe", "managing": "Skill heißt Entscheidungen: Kader, Draft, Plan und Calls" },
+          { "playing": "Ein Match nach dem anderen", "managing": "Eine ganze Saison voller Matches, Transfers und Training" },
+          { "playing": "Du pickst deinen eigenen Champion", "managing": "Du leitest den Draft für das ganze Team, Picks und Bans" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "Was es mit Sport-Managerspielen gemeinsam hat",
+      "paragraphs": [
+        "Wenn du schon Fußball-Managerspiele gespielt hast, wird dir vieles vom Job vertraut vorkommen. Das nimmst du mit:"
+      ],
+      "carries": [
+        "Einen Kader aufbauen: Spielerstärke, Potenzial, Form, Moral und Verträge.",
+        "Transfers und Scouting: verhandeln, verpflichten und verkaufen innerhalb eines Budgets.",
+        "Training und Nachwuchsförderung sowie Einrichtungen, die beides verbessern.",
+        "Eine Taktik, die vor dem Match festgelegt und während des Spiels angepasst wird.",
+        "Saisons mit Ligen, Pokalen, Auf- und Abstieg und einem Vorstand, der Ziele setzt."
+      ],
+      "differentIntro": "Was anders ist:",
+      "different": [
+        "Der Draft. Vor jedem Match bannen beide Teams Champions und picken dann einen pro Rolle. Ein guter Draft kann ein Match entscheiden, bevor es beginnt.",
+        "Die Meta. Balance-Patches machen einige Champions stärker und andere schwächer, sodass sich die besten Picks im Lauf einer Saison ändern.",
+        "Serienformate. Große Matches sind oft Best-of-3-, Best-of-5- oder noch längere Serien, in denen sich der Draft von Spiel zu Spiel anpassen muss.",
+        "Feste Rollen. Ein MOBA-Team hat fünf feste Rollen, und jeder Spieler ist Spezialist für eine davon."
+      ]
+    },
+    "who": {
+      "title": "Für wen es passt",
+      "list": [
+        "MOBA-Fans, denen die Strategie eines Matches, der Draft und das Makrospiel mehr Spaß machen als die Mechanik.",
+        "Spieler, die gern planen, Zahlen lesen und über viele Saisons ein Team aufbauen.",
+        "Manager-Spieler, die neugierig auf Esport sind.",
+        "Menschen, die ein Match als Zuschauer und Coach verfolgen wollen, statt es mit den Händen zu spielen."
+      ]
+    },
+    "fit": {
+      "title": "Wo Moba Manager einzuordnen ist",
+      "paragraphs": [
+        "{gameFull} ist ein Esport-Managerspiel für iOS und Android von {developer}. Du coachst ein professionelles MOBA-Team durch eine komplette Karriere mit {seasonsPerYear} Jahreszeiten pro Jahr, in einer Welt mit {clubs} Vereinen in {regions} Regionen und {champions} Champions zum Draften. Jedes 5v5-Match wird simuliert und in 3D wie eine Übertragung gezeigt. Das kann das Spiel und das kann es nicht:"
+      ],
+      "imageAlt": "Ein 3D-Match in Moba Manager: Champions kämpfen neben Aurora, dem Morgenphönix, unter der Ergebnisleiste, dem Siegchance-Balken und der Live-Minimap",
+      "tableCaption": "Was Moba Manager kann und was nicht",
+      "colFeature": "Merkmal",
+      "colAnswer": "In Moba Manager",
+      "yes": "Ja",
+      "no": "Nein",
+      "rows": [
+        { "feature": "Du steuerst Champions während der Matches", "answer": "no", "note": "Du coachst. Die Matches laufen aus deinem Draft, deinem Plan und deinen Entscheidungen von allein ab." },
+        { "feature": "Jedes Match wird simuliert und in 3D gezeigt", "answer": "yes", "note": "Sieh dir ein ganzes Match, Highlights, Schlüsselmomente oder nur das Ergebnis an." },
+        { "feature": "Ein Pick-and-Ban-Draft vor jedem Match", "answer": "yes", "note": "Standardmäßig {bansDefault} Bans pro Team, {bansOption} als Option, und {flexChampions} Flex-Champions, die zwei Rollen spielen." },
+        { "feature": "Entscheidungen während des Matches", "answer": "yes", "note": "Haltung, Taktikkarten mit Cooldowns, ein Fokusziel und eine Ansprache in der Auszeit." },
+        { "feature": "Transfers, Scouting, Training und eine Akademie", "answer": "yes", "note": "Verhandlungen, Ausstiegsklauseln, Transferfenster und ein Gehaltsbudget." },
+        { "feature": "Eine komplette Karriere mit Ligen und Pokalen", "answer": "yes", "note": "Auf- und Abstieg, Playoffs, der Continental Cup und die Zenith Championship." },
+        { "feature": "Die ganze Karriere lässt sich offline spielen", "answer": "yes", "note": "Die Online-Liga, das Cloud-Backup, Werbung und Käufe brauchen eine Verbindung." },
+        { "feature": "Gegen andere Manager spielen", "answer": "yes", "note": "In der Online-Liga, getrennt von deiner Karriere. Die Matches werden jeden Abend auf dem Server gespielt." },
+        { "feature": "Chat mit anderen Spielern", "answer": "no", "note": "Die Online-Liga hat keinen Chat. Du kannst Manager melden oder blockieren." },
+        { "feature": "Gacha oder Lootboxen", "answer": "no", "note": "Kostenlos mit Werbung. PRO ist ein optionaler, einmaliger Kauf, der sie entfernt." },
+        { "feature": "Ein Abo", "answer": "no", "note": "Kein Kauf im Spiel ist ein Abo." }
+      ]
+    }
+  },
+  "next": {
+    "title": "Überzeug dich selbst",
+    "text": "Lies im [Einsteiger-Guide](page:guide), wie eine erste Saison abläuft, oder finde schnelle Antworten in den [FAQ](page:faq)."
+  }
+}

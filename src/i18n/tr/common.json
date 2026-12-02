@@ -1,0 +1,58 @@
+{
+  "skipLink": "İçeriğe geç",
+  "nav": {
+    "label": "Ana menü",
+    "menu": "Menü",
+    "home": "Ana sayfa",
+    "features": "Özellikler",
+    "champions": "Şampiyonlar",
+    "onlineLeague": "Online Lig",
+    "guide": "Rehber",
+    "news": "Haberler",
+    "faq": "SSS",
+    "compare": "E-spor menajerlik oyunları",
+    "press": "Basın kiti"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "{game} ana sayfa",
+  "playFree": "Ücretsiz oyna",
+  "language": {
+    "label": "Dil",
+    "choose": "Bir dil seç"
+  },
+  "stores": {
+    "label": "{game} indir",
+    "appStore": "App Store'dan indir",
+    "googlePlay": "Google Play'den edin"
+  },
+  "download": {
+    "eyebrow": "iOS ve Android'de ücretsiz",
+    "title": "Koçluk koltuğuna otur",
+    "text": "{gameFull} oyununu indir, ilk sözleşmeni imzala ve draftı kazanan bir takım kur. Tüm kariyer internetsiz oynanır."
+  },
+  "footer": {
+    "about": "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir MOBA e-spor menajerlik oyunudur.",
+    "game": "Oyun",
+    "learn": "Öğren",
+    "studio": "Stüdyo",
+    "contact": "İletişim",
+    "privacy": "Gizlilik politikası",
+    "follow": "Takip et",
+    "languages": "Diller",
+    "madeBy": "Geliştirici",
+    "copyright": "© {year} {developer}. Tüm hakları saklıdır."
+  },
+  "breadcrumb": {
+    "label": "Sayfa yolu",
+    "home": "Ana sayfa"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı | {game}",
+    "description": "Bu sayfa mevcut değil. {gameFull} ana sayfasına geri dön.",
+    "eyebrow": "404",
+    "heading": "Bu sayfa haritada yok",
+    "text": "Adres değişmiş olabilir ya da sayfa hiç burada olmamış olabilir. Ana sayfadan yeniden başla.",
+    "home": "Ana sayfaya dön",
+    "otherLanguages": "Diğer dillerdeki ana sayfa"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Moba Manager: Manajer Esports | Game Manajer Esport Android & iOS",
+    "description": "Moba Manager adalah game manajer esports gratis untuk Android dan iOS dari HanX Games. Bangun tim MOBA, menangkan draft, tonton laga 5v5 dalam 3D.",
+    "gameDescription": "{gameFull} adalah game manajer esports MOBA. Kamu melatih tim profesional: menyusun skuad, menang di draft, dan mengambil keputusan, lalu menonton setiap laga 5v5 berlangsung dalam 3D seperti siaran langsung. Kamu tidak pernah mengendalikan champion.",
+    "genre": ["Manajer esports", "Manajemen olahraga", "Strategi", "Simulasi"]
+  },
+  "hero": {
+    "eyebrow": "Game manajer esports MOBA",
+    "titleStart": "Kelola",
+    "titleAccent": "tim esports MOBA milikmu sendiri",
+    "sentence": "Susun skuad, menangkan draft, dan ambil keputusan, lalu tonton setiap laga 5v5 berlangsung dalam 3D seperti siaran langsung.",
+    "chips": {
+      "free": "Gratis dimainkan",
+      "platforms": "iOS dan Android",
+      "modes": "Karier dan Liga Online",
+      "languages": "{languages} bahasa"
+    },
+    "phoneLabel": "Layar dari game",
+    "screens": {
+      "fight": "Laga 5v5 3D di Moba Manager, lengkap dengan bar skor, bar peluang menang, dan minimap langsung",
+      "draft": "Layar draft pick dan ban, dengan pick dan ban kedua tim",
+      "hub": "Markas klub di antara laga, dengan jadwal berikutnya dan menu klub",
+      "plan": "Layar taktik sebelum laga, tempat kamu memilih game plan dan sikap"
+    },
+    "cards": {
+      "morale": "Moral tim",
+      "moraleValue": "Tinggi",
+      "winChance": "Peluang menang",
+      "winChanceValue": "64%",
+      "yourPick": "Pilihanmu"
+    }
+  },
+  "ticker": {
+    "label": "Terkini",
+    "items": [
+      "Liga Online sudah dibuka: buat liga bareng teman atau ikut Liga Resmi harian",
+      "The Masquerade menghadirkan lima champion flex dan Draft 2.0",
+      "Kini ada {champions} champion, {championsPerRole} untuk tiap role",
+      "Prioritas Lane: arahkan timmu ke top, mid, atau bot lane",
+      "Arena Latihan: tonton skill, counter, dan combo champion mana pun secara langsung",
+      "Baru di 2.1.1: kirim masukan ke developer dari Pengaturan dan baca balasannya di dalam game",
+      "Aturan Karier: main di Standar, Sulit, atau Brutal, atau Mulai dari Nol di Rising League",
+      "Tekanan Puncak: menangkan Apex League atau Zenith, dan pelatih rival mulai menyiapkan diri menghadapi game plan andalanmu"
+    ]
+  },
+  "about": {
+    "title": "Apa itu Moba Manager?",
+    "paragraphs": [
+      "{gameFull} adalah game manajer esports untuk iOS dan Android, dibuat oleh {developer}. Kamu adalah pelatih tim MOBA profesional: kamu menyusun skuad, menjalankan draft, menentukan taktik, dan mengambil keputusan selama laga. Setiap laga 5v5 lalu berlangsung dalam 3D seperti siaran langsung.",
+      "Kamu tidak pernah mengendalikan champion. Tidak ada bidikan dan tidak ada adu refleks: hasilnya datang dari keputusanmu sebelum dan selama laga, seperti di game manajer sepak bola. Satu tahun berisi {seasonsPerYear} musim, dari Split Musim Dingin sampai Zenith Championship. Dunianya berisi {clubs} klub di {regions} region, dan seluruh kariernya bisa dimainkan offline.",
+      "{game} cocok untuk penggemar MOBA yang lebih suka strategi dan manajemen tim daripada mekanik. Game ini gratis dengan iklan, dan pembelian PRO sekali bayar yang opsional menghapus iklannya. Tidak ada gacha dan tidak ada loot box."
+    ],
+    "factsTitle": "Fakta game",
+    "facts": {
+      "genre": { "label": "Genre", "value": "Game manajer esports: manajemen tim MOBA, strategi, dan simulasi" },
+      "platforms": { "label": "Platform", "value": "iOS (App Store) dan Android (Google Play), dimainkan secara landscape" },
+      "price": { "label": "Harga", "value": "Gratis dengan iklan; pembelian PRO sekali bayar yang opsional menghapus iklan" },
+      "modes": { "label": "Mode", "value": "Karier, Liga Online, dan Skenario" },
+      "languages": { "label": "Bahasa", "value": "{languages}: Inggris, Turki, Indonesia, Portugis (Brasil), Spanyol, Vietnam, Jerman, dan Prancis" },
+      "developer": { "label": "Developer", "value": "{developer}" },
+      "released": { "label": "Rilis pertama", "value": "Android: {android} · iOS: {ios}" },
+      "offline": { "label": "Main offline", "value": "Bisa, untuk seluruh kariernya. Liga Online, simpanan cloud, iklan, dan pembelian butuh koneksi internet." }
+    }
+  },
+  "features": {
+    "eyebrow": "Cara mainnya",
+    "title": "Game manajer esports di mana setiap keputusan ada di tanganmu",
+    "intro": "Lima bagian pekerjaan, dari draft sampai Liga Online. Kamu melatih; para pemain yang bermain.",
+    "more": "Selengkapnya",
+    "rows": {
+      "draft": {
+        "title": "Draft dengan ban",
+        "text": [
+          "Setiap laga dimulai dengan draft pick dan ban. Tiap tim mem-ban {bansDefault} champion secara default, atau {bansOption} jika kamu mengaktifkannya di Pengaturan.",
+          "Di Draft 2.0, champion flex bisa memainkan dua role, kartu champion menunjukkan counter dan combo, dan manajer rival men-draft sebagai respons atas pick-mu."
+        ],
+        "imageAlt": "Layar draft di Moba Manager: pick, ban, dan pool champion",
+        "cards": {
+          "bans": "Ban",
+          "banned": "Di-ban",
+          "counter": "Counter pick",
+          "counterValue": "Kuat melawan mid mereka"
+        }
+      },
+      "tactics": {
+        "title": "Tentukan taktik",
+        "text": [
+          "Sebelum laga, kamu memilih game plan (Tekanan Awal, Kontrol Objektif, Scaling Late Game, atau Fokus Bot Lane) dan mengatur sikap dari Hati-hati sampai Agresif.",
+          "Selama laga, kamu memainkan kartu taktik seperti Incar Aurora, Buru Vesper, atau Serangan Total, menentukan target fokus, memakai Prioritas Lane, dan memberi satu arahan saat timeout."
+        ],
+        "imageAlt": "Keputusan manajer selama laga Moba Manager: kartu taktik seperti Aurora, Vesper, dan Siege, sikap, dan timeout",
+        "cards": {
+          "plan": "Game plan",
+          "plans": ["Tekanan Awal", "Kontrol Objektif", "Scaling Late Game", "Fokus Bot Lane"],
+          "stance": "Sikap",
+          "stances": ["Hati-hati", "Seimbang", "Agresif"]
+        }
+      },
+      "broadcast": {
+        "title": "Tonton seperti siaran langsung",
+        "text": [
+          "Laga berlangsung dalam 3D dengan kamera siaran, slow motion, caster berbahasa Inggris atau Turki, bar peluang menang, dan minimap langsung.",
+          "Pilih seberapa banyak yang ingin kamu tonton: Laga Penuh, Sorotan Panjang, Momen Penting, atau Hasil Instan."
+        ],
+        "imageAlt": "Laga Moba Manager yang sedang berlangsung: champion bertarung dalam 3D dengan tampilan siaran",
+        "cards": {
+          "winChance": "Peluang menang",
+          "dawn": "Fajar",
+          "night": "Malam",
+          "mode": "Mode tonton",
+          "modes": ["Laga Penuh", "Sorotan Panjang", "Momen Penting", "Hasil Instan"]
+        }
+      },
+      "transfers": {
+        "title": "Kuasai bursa transfer",
+        "text": [
+          "Negosiasikan gaji, klausul pelepasan, dan bagian penjualan, sepakati pra-kontrak, dan kejar tenggat di setiap bursa transfer, semuanya dalam batas anggaran gaji.",
+          "Cari talenta di luar negeri lewat scouting, bina pemain muda di Akademi, dan awasi klub rival yang mengincar bintangmu."
+        ],
+        "imageAlt": "Markas klub di Moba Manager: laga berikutnya, klasemen, kepercayaan manajemen, moral tim, anggaran, dan menu Transfer",
+        "cards": {
+          "window": "Bursa transfer",
+          "deadline": "Hari terakhir",
+          "precontract": "Pra-kontrak",
+          "foreign": "Pemain asing di starting five",
+          "foreignValue": "Maksimal 2"
+        }
+      },
+      "online": {
+        "title": "Naik peringkat di Liga Online",
+        "text": [
+          "Liga Online berjalan terpisah dari kariermu. Buat liga bareng teman dengan kode undangan, atau ikut Liga Resmi yang dibuka setiap hari.",
+          "Satu liga berisi 8 atau 10 klub dan berakhir dengan semifinal dan final. Laga dimainkan di server setiap malam: kamu memberi instruksi sebelumnya dan membaca analisisnya sesudahnya."
+        ],
+        "imageAlt": "Arena turnamen, ilustrasi dalam game Moba Manager",
+        "cards": {
+          "invite": "Kode undangan",
+          "inviteValue": "Bagikan ke teman",
+          "tonight": "Hari laga berikutnya",
+          "tonightValue": "Main malam ini"
+        }
+      }
+    }
+  },
+  "watch": {
+    "eyebrow": "Hari laga",
+    "title": "Tonton sebuah laga",
+    "intro": "Enam momen dari satu laga Moba Manager, berurutan. Laga dimainkan oleh engine 3D game berdasarkan draft dan keputusanmu.",
+    "live": "Langsung",
+    "dawn": "Fajar",
+    "night": "Malam",
+    "frameAlt": "Momen {n} dari 6 dalam laga Moba Manager",
+    "caster": "Caster",
+    "casterLines": [
+      "Kedua tim sudah keluar dari base. Draft sudah selesai; sekarang rencananya harus berjalan.",
+      "Skirmish pertama di river. Tidak ada yang mau melepas keunggulan awal.",
+      "Jungler bergerak ke mid lane. Ini gank yang diminta pelatih.",
+      "Aurora sudah muncul. Siapa pun yang merebut Phoenix Fajar mendapat keunggulan yang bertahan lama.",
+      "Teamfight di tower. Bar peluang menang berayun di setiap cooldown.",
+      "Core terbuka. Satu push terakhir menentukan laga."
+    ],
+    "play": "Putar trailer",
+    "playLabel": "Putar trailer {game} di YouTube",
+    "consent": "Diputar dari YouTube. Memuat video akan menghubungkanmu ke YouTube."
+  },
+  "career": {
+    "eyebrow": "Kariermu",
+    "title": "Dari kontrak pertama sampai trofi",
+    "intro": "Satu tahun di {game} berisi {seasonsPerYear} musim: Split Musim Dingin, Continental Cup, Split Musim Panas, dan Zenith Championship.",
+    "steps": [
+      { "title": "Teken kontrakmu", "text": "Ambil alih klub di Apex League, atau Mulai dari Nol di Rising League dan kejar promosi. Manajemen menetapkan target tahunanmu." },
+      { "title": "Draft lima champion", "text": "Pilih lima champion untuk lima role, ban ancaman terbesar, dan baca rencana manajer rival." },
+      { "title": "Hari laga", "text": "Atur game plan, mainkan kartu taktikmu di saat yang tepat, dan tonton laga berlangsung dalam 3D." },
+      { "title": "Bursa transfer", "text": "Negosiasikan, rekrut, dan jual sebelum tenggat. Klub rival mengincar bintangmu, dan klub lain mungkin menawarimu pekerjaan." },
+      { "title": "Liga Online", "text": "Bawa kepelatihanmu ke online: buat liga bareng teman atau ikut Liga Resmi, dengan laga setiap malam." },
+      { "title": "Angkat trofinya", "text": "Menangkan Zenith Championship, lalu lihat siapa yang meraih MVP dan Pelatih Terbaik." }
+    ]
+  },
+  "champions": {
+    "eyebrow": "Champion",
+    "title": "Kenali para champion",
+    "intro": "{champions} champion di {roles} role, {championsPerRole} untuk masing-masing role. {flexChampions} di antaranya champion flex yang bisa memainkan dua role. Setiap champion punya satu pasif dan empat skill.",
+    "all": "Lihat semua {champions} champion",
+    "portraitAlt": "{name}, {title}"
+  },
+  "numbers": {
+    "title": "Moba Manager dalam angka",
+    "items": {
+      "champions": "Champion",
+      "clubs": "Klub",
+      "regions": "Region",
+      "seasons": "Musim per tahun",
+      "languages": "Bahasa"
+    }
+  },
+  "faq": {
+    "title": "Pertanyaan yang sering diajukan",
+    "items": [
+      {
+        "q": "Apa itu Moba Manager?",
+        "a": "{gameFull} adalah game manajer esports MOBA untuk iOS dan Android dari {developer}. Kamu melatih tim profesional: menyusun skuad, men-draft champion, menentukan taktik, dan mengambil keputusan, lalu setiap laga 5v5 berlangsung dalam 3D seperti siaran. Kamu tidak pernah mengendalikan champion sendiri."
+      },
+      {
+        "q": "Apakah Moba Manager gratis?",
+        "a": "Ya. {game} gratis diunduh dan gratis dimainkan, dengan iklan. Pembelian PRO sekali bayar yang opsional menghapus iklan dan menambah ekstra seperti tiga slot karier dan membuat klub sendiri. PRO bukan langganan."
+      },
+      {
+        "q": "Moba Manager ada di platform apa saja?",
+        "a": "{game} tersedia di iPhone dan iPad lewat App Store, dan di Android lewat Google Play. Ini game mobile yang dimainkan secara landscape."
+      },
+      {
+        "q": "Apakah Moba Manager bisa dimainkan offline?",
+        "a": "Bisa. Seluruh karier, dari kontrak pertamamu sampai Zenith Championship, bisa dimainkan tanpa koneksi internet. Kamu butuh koneksi untuk Liga Online, simpanan cloud, iklan, dan pembelian."
+      },
+      {
+        "q": "Apakah Moba Manager pay to win? Ada gacha atau loot box?",
+        "a": "Tidak ada gacha dan tidak ada loot box. Pembelian bersifat opsional: termasuk PRO yang menghapus iklan, skenario tambahan, dan paket koin untuk Liga Online. Liga Online pertamamu gratis dengan akun yang tertaut, kamu bisa mendapat koin gratis setiap hari, dan PRO tidak memberi keuntungan di Liga Online."
+      },
+      {
+        "q": "Moba Manager tersedia dalam bahasa apa saja?",
+        "a": "Game ini tersedia dalam {languages} bahasa: Inggris, Turki, Indonesia, Portugis (Brasil), Spanyol, Vietnam, Jerman, dan Prancis. Komentar laga disuarakan dalam bahasa Inggris atau Turki."
+      },
+      {
+        "q": "Bagaimana cara kerja Liga Online di Moba Manager?",
+        "a": "Liga Online terpisah dari kariermu. Kamu membuat liga bareng teman dengan kode undangan, atau ikut Liga Resmi yang dibuka setiap hari. Satu liga berisi 8 atau 10 klub dan berakhir dengan semifinal dan final. Laga dimainkan di server setiap malam; sebelum tiap laga kamu memberi instruksi, dan sesudahnya kamu bisa membaca analisis laganya. Tidak ada chat, dan kamu bisa melaporkan atau memblokir manajer lain."
+      },
+      {
+        "q": "Apakah ini game yang sama dengan game lain bernama Moba Manager?",
+        "a": "Bukan. {gameFull} adalah game mobile dari {developer}, yang hanya tersedia di App Store dan Google Play. Produk lain memakai nama yang mirip. Produk itu tidak dibuat oleh {developer} dan tidak berhubungan dengan game ini."
+      }
+    ]
+  }
+}

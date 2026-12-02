@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Les {champions} champions par rôle | Guide des champions {game}",
+    "description": "Les {champions} champions de {gameFull} par rôle : classe, courbe de force, passif et quatre compétences. Tu les draftes ; tes joueurs les jouent.",
+    "heading": "Champions"
+  },
+  "index": {
+    "eyebrow": "Guide des champions",
+    "title": "Les {champions} champions",
+    "intro": [
+      "Dans {gameFull}, les champions se draftent, ils ne se jouent pas. Tu es le coach : avant chaque match, tu bannis les menaces et tu choisis cinq champions pour tes cinq joueurs, qui les emmènent dans un match 5v5 en 3D. Tu ne contrôles jamais un champion toi-même.",
+      "Il y a {champions} champions, {championsPerRole} pour chacun des {roles} rôles : top, jungle, mid, ADC (le tireur) et support. Chacun a une classe, une courbe de force (plus fort en début de partie, équilibré, ou plus fort en fin de partie) et un kit composé d'un passif et de quatre compétences, dont la dernière est l'ultime.",
+      "{flexChampions} d'entre eux sont des champions flex. Un champion flex peut être drafté pour l'un de ses deux rôles et, pendant le match, il joue le rôle du joueur pour qui tu le choisis. Les champions flex sont listés sous leur rôle principal et cités de nouveau sous leur second rôle."
+    ],
+    "filterLabel": "Afficher les champions par rôle",
+    "allRoles": "Tous les rôles",
+    "count": "{count} champions",
+    "alsoPlays": "Champions flex qui peuvent aussi jouer {role} :",
+    "flex": "Flex",
+    "flexTitle": "Flex : {role} et {role2}",
+    "showing": "Affichage des champions {role}",
+    "showingAll": "Affichage des {champions} champions",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | Guide des champions {game}",
+    "description": "{name}, {title} : {identity}",
+    "eyebrow": "Champion",
+    "artAlt": "Illustration : {name}, {title}",
+    "facts": "Fiche du champion",
+    "role": "Rôle",
+    "roles": "Rôles",
+    "class": "Classe",
+    "curve": "Courbe de force",
+    "flex": "Flex",
+    "melee": "Mêlée",
+    "ranged": "Distance",
+    "attack": "Attaque",
+    "abilitiesTitle": "Compétences",
+    "abilitiesIntro": "{name} a un passif et quatre compétences. Les délais de récupération sont ceux affichés sur la carte du champion dans le jeu.",
+    "passive": "Passif",
+    "ultimate": "Ultime",
+    "keyLabel": "Touche",
+    "cooldown": "Délai de récupération",
+    "seconds": "{n} s",
+    "secondsLong": "{n} secondes",
+    "iconAlt": "Icône : {ability}",
+    "draftTitle": "{name} à la draft",
+    "draft": {
+      "single": {
+        "melee": "{name} est un {class} de mêlée pour le rôle {role}.",
+        "ranged": "{name} est un {class} à distance pour le rôle {role}."
+      },
+      "flex": {
+        "melee": "{name} est un champion flex : un {class} de mêlée qui peut être drafté pour le rôle {role} ou {role2}. Pendant le match, {name} joue le rôle du joueur pour qui tu le choisis.",
+        "ranged": "{name} est un champion flex : un {class} à distance qui peut être drafté pour le rôle {role} ou {role2}. Pendant le match, {name} joue le rôle du joueur pour qui tu le choisis."
+      },
+      "curve": {
+        "early": "{name} est plus fort en début de match. Le plan de jeu Pression early récompense les champions de début de partie comme {name} ; le plan Scaling fin de partie joue contre eux.",
+        "mid": "{name} a une courbe de force équilibrée. Le plan de jeu Contrôle des objectifs récompense les champions équilibrés comme {name}.",
+        "late": "{name} gagne en puissance au fil du match. Le plan de jeu Scaling fin de partie récompense les champions de fin de partie comme {name} ; le plan Pression early joue contre eux."
+      },
+      "botLane": {
+        "adc": "Avec le plan Focus bot lane, associe {name} à un support dont la courbe de force est aussi {curve}, ou à un support équilibré.",
+        "adcBalanced": "Avec le plan Focus bot lane, associe {name} à un support équilibré.",
+        "support": "Avec le plan Focus bot lane, associe {name} à un ADC dont la courbe de force est aussi {curve}.",
+        "supportBalanced": "Avec le plan Focus bot lane, un support équilibré comme {name} convient à n'importe quel ADC."
+      },
+      "practice": "Dans le jeu, ouvre {name} sur la page Champions et appuie sur REGARDER pour voir en direct les compétences, les contres et les combos dans l'Arène d'entraînement."
+    },
+    "sameRole": "Autres champions {role}",
+    "sameRoleFlex": "flex",
+    "pager": "Plus de champions",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "all": "Les {champions} champions",
+    "cta": {
+      "title": "Drafte {name} dans {game}",
+      "text": "Gratuit sur iOS et Android. Choisis {name}, fixe le plan et regarde le match se dérouler en 3D."
+    },
+    "model": {
+      "open": "Voir en 3D",
+      "note": "Charge un modèle 3D interactif.",
+      "loading": "Chargement du modèle 3D…",
+      "error": "Impossible de charger le modèle 3D. Vérifie ta connexion et réessaie.",
+      "close": "Fermer la vue 3D",
+      "label": "Modèle 3D : {name}",
+      "alt": "Modèle 3D : {name}, {title}. Fais-le glisser pour le tourner, utilise la molette ou pince l'écran pour zoomer.",
+      "hint": "Glisse pour tourner · molette ou pincement pour zoomer",
+      "ultimate": "Lancer l'ultime",
+      "rotate": "Rotation auto"
+    }
+  }
+}

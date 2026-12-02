@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Recursos: draft, táticas, partidas 3D e carreira | {game}",
+    "description": "No {gameFull} você faz draft com bans, define táticas ao vivo, vê partidas 3D e negocia transferências em {clubs} clubes. Grátis, sem gacha.",
+    "heading": "Recursos"
+  },
+  "hero": {
+    "eyebrow": "Como o {game} se joga",
+    "title": "Recursos do {game}",
+    "intro": "{gameFull} é um jogo de manager de esports de MOBA para iOS e Android, da {developer}. Você é o técnico de um time profissional e nunca controla um campeão. Esta página percorre o trabalho inteiro, do draft à Noite de Gala, com telas e artes do jogo.",
+    "toc": "Nesta página"
+  },
+  "figureLabel": "Do jogo",
+  "sections": {
+    "draft": {
+      "nav": "Draft",
+      "title": "O draft: bans, picks flex, counters e combos",
+      "text": [
+        "Toda partida começa com um draft de pick e ban contra o técnico rival. Cada time bane {bansDefault} campeões por padrão. Ative a opção de {bansOption} bans nas Configurações e os bans passam a ter duas rodadas: três antes dos picks e dois depois dos seis primeiros picks.",
+        "O Draft 2.0 traz os campeões flex, que podem ser escolhidos para uma de duas funções, e dicas de counters e combos nas cartas de campeão. Os campeões podem fazer combo com o controle de grupo de um aliado, e os técnicos rivais fazem o draft em torno das suas escolhas.",
+        "Seus jogadores pesam tanto quanto as escolhas: a maestria de um jogador com um campeão vai até cinco estrelas e faz diferença nas partidas."
+      ],
+      "points": [
+        "{champions} campeões, {championsPerRole} por função, {flexChampions} deles flex",
+        "{bansDefault} bans por time, ou {bansOption} em duas rodadas",
+        "Dicas de counters e combos em cada carta de campeão",
+        "Os técnicos rivais fazem o draft em torno das suas escolhas"
+      ],
+      "imageAlt": "A tela de draft do Moba Manager: os jogadores dos dois times, o pool de campeões, os bans e o cronômetro de escolha",
+      "link": "Ver todos os {champions} campeões"
+    },
+    "tactics": {
+      "nav": "Táticas",
+      "title": "Táticas e decisões ao vivo",
+      "text": [
+        "Antes da partida, você estuda o adversário, escolhe um dos quatro planos de jogo (Pressão Inicial, Controle de Objetivos, Scaling de Late Game ou Foco na Bot Lane), define o estilo de jogo de Cauteloso a Agressivo, passando por Balanceado, e dá a cada jogador as suas instruções e feitiços. Um plano que combina com as curvas de poder dos seus campeões soma até 5% de desempenho.",
+        "Durante a partida, você joga cartas táticas, cada uma com a sua recarga: Ir na Aurora, Caçar Vesper, Cerco, Ataque Total, Defender e Esperar, Voltar à Base, Invadir Selva e Troca de Objetivos. Você também pode definir um alvo de foco, aceitar a dica do técnico e fazer uma conversa na pausa técnica por partida.",
+        "A Prioridade de Rota manda o time para a rota superior, a do meio ou a inferior, e o relatório pós-partida mostra os ganks e as torres por rota."
+      ],
+      "imageAlt": "A tela de plano antes da partida: quatro planos de jogo, o estilo de jogo e as instruções e feitiços de cada jogador",
+      "image2Alt": "Decisões do manager durante a partida: cartas táticas de Aurora, Vesper, Cerco, Ataque, Defender, Reagrupar, Invadir e Troca, o estilo de jogo e a pausa técnica"
+    },
+    "matches": {
+      "nav": "Partidas",
+      "title": "Partidas em transmissão 3D, quatro jeitos de assistir",
+      "text": [
+        "As partidas são jogadas pelo motor 3D do jogo, a partir do seu draft e das suas decisões. Você as assiste como numa transmissão ao vivo, com câmera de transmissão, câmera lenta, narrador em inglês ou turco, barra de chance de vitória e minimapa ao vivo.",
+        "O mapa é o Vale do Crepúsculo, uma ilha flutuante que um rio divide nos lados Alvorada e Noite: três rotas, quatro áreas de selva e, para cada time, onze torres, três selos e um núcleo. Dois monstros lendários mudam as lutas: Aurora, a Fênix da Alvorada, dá um acúmulo de poder duradouro, e Vesper, a Serpente do Crepúsculo, dá um bônus de 90 segundos.",
+        "Sem tempo? Escolha um modo de exibição: Partida completa (cerca de 11 a 13 minutos), Melhores momentos (cerca de 6), Momentos-chave (cerca de 4) ou Placar rápido (cerca de 20 segundos)."
+      ],
+      "points": ["Partida completa", "Melhores momentos", "Momentos-chave", "Placar rápido"],
+      "pointsLabel": "Modos de exibição",
+      "imageAlt": "Uma partida 5v5 em 3D no Moba Manager: a barra de placar, os jogadores dos dois times, Aurora, a Fênix da Alvorada, na luta e o minimapa ao vivo"
+    },
+    "career": {
+      "nav": "Carreira",
+      "title": "A carreira e o mundo",
+      "text": [
+        "O mundo tem {clubs} clubes em {regions} regiões. Na sua região de origem, a Apex League e a Rising League têm oito clubes cada; as quatro regiões estrangeiras têm, cada uma, uma liga própria de seis clubes.",
+        "Um ano tem {seasonsPerYear} estações: o Split Inverno, uma liga de sete rodadas; a Continental Cup na primavera, um mata-mata com 16 times; o Split Verão, mais sete rodadas e depois um playoff dos quatro primeiros, com semifinais e final; e o Zenith Championship no outono.",
+        "Acesso e rebaixamento são decididos uma vez por ano, somando os dois splits. O último clube da Apex League cai e o sétimo joga a repescagem; o campeão da Rising League sobe e o vice joga a repescagem.",
+        "O Zenith Championship reúne 16 times: três de cada região, mais um para a região que venceu a Continental Cup. Quatro grupos de quatro jogam partidas únicas; depois, o mata-mata é em séries: melhor de três (MD3) nas quartas de final e melhor de cinco (MD5) nas semifinais e na final. Um formato Profissional opcional deixa as séries mais longas, até melhor de sete (MD7)."
+      ],
+      "imageAlt": "A cerimônia de troféu no Moba Manager: o Azure Wolves é campeão da Apex League",
+      "trophies": {
+        "label": "Os troféus de um ano",
+        "apex": "Troféu da Apex League",
+        "continental": "Troféu da Continental Cup",
+        "zenith": "Troféu do Zenith Championship"
+      }
+    },
+    "transfers": {
+      "nav": "Transferências",
+      "title": "Transferências, olheiros e contratos",
+      "text": [
+        "Contrate jogadores nas janelas de transferências e negocie salários, multas rescisórias e parte na revenda. Feche pré-contratos e vença o relógio no último dia da janela. Toda contratação precisa caber no orçamento salarial que a diretoria define no início de cada ano.",
+        "Encontre talentos na sua região e no exterior com seus olheiros. No máximo dois jogadores estrangeiros podem estar entre os seus cinco titulares.",
+        "Clubes rivais vão atrás das suas estrelas, com rumores e pedidos de transferência para você resolver. Toda região tem estrelas com nota 90+ e novos talentos jovens a cada ano, e as estrelas já não se juntam com facilidade a clubes pequenos."
+      ],
+      "imageAlt": "O QG do clube entre as partidas: próxima partida, classificação, confiança da diretoria, moral do time, orçamento e o menu Transferências"
+    },
+    "academy": {
+      "nav": "Academia",
+      "title": "Academia, instalações e lesões",
+      "text": [
+        "Revele promessas na sua Academia e planeje o treino ao longo da temporada: a cada semana você escolhe um foco, como um atributo, Maestria de Campeão ou Descanso. Os scrims constroem entrosamento e maestria, mas custam energia.",
+        "Evolua quatro instalações: o Centro de Treinamento, a Sala de Análise, a Gaming House e a Academia, além de uma Equipe Médica.",
+        "Cada jogador tem função, forma, moral e energia, e a maioria tem traços. Controle a carga de jogos e as lesões e deixe um reserva pronto: a profundidade do elenco conta ao longo de um ano inteiro."
+      ],
+      "imageAlt": "Arte do jogo de uma sala de treino: jogadores diante das telas, em frente a um quadro de táticas"
+    },
+    "board": {
+      "nav": "Diretoria e imprensa",
+      "title": "A diretoria, a imprensa e a rede social",
+      "text": [
+        "A diretoria define metas a cada ano. Não bateu a meta? Você pode perder o cargo. Bateu? Podem chegar propostas de emprego de outros clubes.",
+        "Encare a imprensa nas coletivas, troque farpas com técnicos rivais e acompanhe a reação da torcida e da imprensa no app de rede social do jogo. O pulso da torcida sobe e desce com vitórias, títulos e palavras ousadas."
+      ],
+      "imageAlt": "O app de rede social do jogo: o medidor do pulso da torcida, um post de um técnico rival com opções de resposta e as hashtags em alta",
+      "image2Alt": "Arte do jogo da sala de coletiva de imprensa"
+    },
+    "awards": {
+      "nav": "Noite de Gala",
+      "title": "Noite de Gala",
+      "text": [
+        "Todo ano termina com uma gala. São anunciados o MVP da Temporada, a Revelação do Ano, o Técnico do Ano e o Time da Temporada, e o valor e o pedido salarial de quem vence sobem.",
+        "Se você mesmo vencer como Técnico do Ano, sua reputação e a confiança da diretoria sobem junto."
+      ],
+      "imageAlt": "Arte do jogo do palco da Noite de Gala"
+    },
+    "scenarios": {
+      "nav": "Cenários",
+      "title": "Cenários",
+      "text": [
+        "Um cenário começa a partir de uma situação já montada, com limite de tempo e metas de medalha de bronze, prata e ouro. Quando ele termina, a carreira continua em jogo livre.",
+        "São {scenarios} cenários. A Grande Fuga é grátis; os outros quatro são compras únicas opcionais."
+      ],
+      "seasons": "{n} ano",
+      "seasonsPlural": "{n} anos",
+      "free": "Grátis",
+      "list": {
+        "greatEscape": {
+          "name": "A Grande Fuga",
+          "text": "O elenco mais fraco da Apex League, o caixa vazio e a torcida temendo o rebaixamento. Fique na liga.",
+          "imageAlt": "Arte do cenário A Grande Fuga"
+        },
+        "rockBottom": {
+          "name": "Do Fundo do Poço ao Topo",
+          "text": "Lanterna da Rising League, com um elenco fraco e um orçamento minúsculo. Leve o clube ao topo em quatro anos.",
+          "imageAlt": "Arte do cenário Do Fundo do Poço ao Topo"
+        },
+        "academy": {
+          "name": "Revolução na Base",
+          "text": "A diretoria vendeu todas as estrelas. Você tem jovens talentos e uma academia de alto nível. Vença com eles.",
+          "imageAlt": "Arte do cenário Revolução na Base"
+        },
+        "fallenGiant": {
+          "name": "Rei Caído",
+          "text": "O maior clube da liga está afundado em dívidas e a diretoria está perdendo a paciência. Quite as dívidas e vença.",
+          "imageAlt": "Arte do cenário Rei Caído"
+        },
+        "crown": {
+          "name": "Defendendo a Coroa",
+          "text": "Você é o campeão, mas seus dois melhores jogadores saíram para os rivais. A diretoria espera mais um troféu.",
+          "imageAlt": "Arte do cenário Defendendo a Coroa"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Regras da Carreira",
+      "title": "Regras da Carreira e dificuldade",
+      "text": [
+        "Escolha Padrão, Difícil ou Brutal quando uma carreira começa. As Regras da Carreira listam cada diferença com seus números, e você pode mudar a dificuldade do próximo ano nas Configurações. Ou Comece do Zero com um clube da Rising League.",
+        "Depois do seu primeiro troféu do Zenith, o New Game+ libera juramentos para uma nova carreira: o Juramento da Academia (só jogadores da academia), o Juramento Custo Zero (sem taxas de transferência) ou o Juramento Nacional (sem jogadores de regiões estrangeiras). Os troféus conquistados sob juramento e em dificuldades mais altas viram insígnias do Legado do Manager.",
+        "Vença a Apex League ou o Zenith e começa a Pressão do Topo: os técnicos rivais se preparam para o seu plano principal e miram os seus campeões no draft (Time Visado), os grandes clubes vão atrás das suas estrelas e os jogadores pedem aumento. Metas Lendárias como Volta ao Mundo, Coroa Pesada e Do Zero ao Topo dão à carreira objetivos de longo prazo.",
+        "Ser demitido não precisa acabar com a carreira: no Difícil e no Brutal, um manager demitido sempre recebe pelo menos uma proposta de emprego."
+      ],
+      "imageAlt": "Arte do jogo de um troféu de temporada sob uma chuva de confete"
+    },
+    "practice": {
+      "nav": "Campo de Treino",
+      "title": "Campo de Treino",
+      "text": [
+        "Toque em ASSISTIR na carta de um campeão na página Campeões para ver ao vivo as habilidades, as contrajogadas e os combos desse campeão no Campo de Treino. É o jeito mais rápido de entender o que um campeão faz antes de escolhê-lo no draft."
+      ],
+      "imageAlt": "Arte de {name}, {title}",
+      "link": "Ver os campeões"
+    },
+    "online": {
+      "nav": "Liga Online",
+      "title": "Liga Online",
+      "text": [
+        "A Liga Online roda separada da sua carreira. Crie uma liga com amigos usando um código de convite ou entre na Liga Oficial, que começa toda noite. As partidas são jogadas no servidor toda noite: você dá as instruções e lê o relatório da partida."
+      ],
+      "imageAlt": "Arte do jogo da arena do Zenith",
+      "link": "Como funciona a Liga Online"
+    },
+    "cloud": {
+      "nav": "Save na nuvem",
+      "title": "Save na nuvem e jogo offline",
+      "text": [
+        "A carreira inteira roda offline, do primeiro contrato ao Zenith Championship. A Liga Online, o save na nuvem, os anúncios e as compras precisam de conexão.",
+        "O save na nuvem guarda a sua carreira e deixa você continuá-la em um celular novo: pelo Google Play Games no Android e pelo Game Center e iCloud no iOS."
+      ],
+      "extrasTitle": "Também no jogo",
+      "extras": [
+        "Um Guia do Jogo que explica cada sistema, aba por aba",
+        "Feedback nas Configurações: envie bugs e ideias ao desenvolvedor e leia a resposta no jogo",
+        "Uma opção de tamanho da interface",
+        "{languages} idiomas, com narração das partidas em inglês ou turco"
+      ]
+    },
+    "pricing": {
+      "nav": "Preço",
+      "title": "Como o jogo se paga",
+      "text": [
+        "O {game} é grátis para baixar e jogar, com anúncios. Os anúncios premiados são uma escolha sua: assista a um por um bônus, algumas vezes por dia. Nas regiões onde não há anúncios, a recompensa vem sem assistir a nenhum. Um anúncio pode aparecer quando você volta ao QG depois de uma partida ou entre os jogos de uma série. Não há anúncios de banner, e nenhum anúncio interrompe uma partida, o draft ou as cerimônias de contratação e de troféu.",
+        "O PRO é uma compra única opcional, não uma assinatura. Ele remove os anúncios, dá as recompensas sem precisar assistir, deixa você usar o draft do técnico em todas as partidas (uma vez por dia sem o PRO), abre três vagas de carreira em vez de uma e permite criar seu próprio clube. O PRO não dá nenhuma vantagem na Liga Online.",
+        "As outras compras opcionais são os quatro cenários extras e os pacotes de fichas da Liga Online. Não há gacha nem loot box."
+      ],
+      "points": ["Grátis para jogar", "PRO de compra única, sem assinatura", "Sem gacha, sem loot box"]
+    }
+  }
+}

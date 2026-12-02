@@ -1,0 +1,58 @@
+{
+  "skipLink": "Zum Inhalt springen",
+  "nav": {
+    "label": "Hauptnavigation",
+    "menu": "Menü",
+    "home": "Start",
+    "features": "Features",
+    "champions": "Champions",
+    "onlineLeague": "Online-Liga",
+    "guide": "Guide",
+    "news": "News",
+    "faq": "FAQ",
+    "compare": "Esport-Managerspiele",
+    "press": "Pressekit"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "Startseite von {game}",
+  "playFree": "Kostenlos spielen",
+  "language": {
+    "label": "Sprache",
+    "choose": "Sprache wählen"
+  },
+  "stores": {
+    "label": "{game} herunterladen",
+    "appStore": "Laden im App Store",
+    "googlePlay": "Jetzt bei Google Play"
+  },
+  "download": {
+    "eyebrow": "Kostenlos für iOS und Android",
+    "title": "Setz dich auf die Coach-Bank",
+    "text": "Lade {gameFull} herunter, unterschreibe deinen ersten Vertrag und bau ein Team, das den Draft gewinnt. Die ganze Karriere lässt sich offline spielen."
+  },
+  "footer": {
+    "about": "{gameFull} ist ein MOBA-Esport-Managerspiel für iOS und Android von {developer}.",
+    "game": "Spiel",
+    "learn": "Wissen",
+    "studio": "Studio",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzerklärung",
+    "follow": "Folgen",
+    "languages": "Sprachen",
+    "madeBy": "Entwickelt von",
+    "copyright": "© {year} {developer}. Alle Rechte vorbehalten."
+  },
+  "breadcrumb": {
+    "label": "Navigationspfad",
+    "home": "Start"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden | {game}",
+    "description": "Diese Seite gibt es nicht. Geh zurück zur Startseite von {gameFull}.",
+    "eyebrow": "404",
+    "heading": "Diese Seite ist nicht auf der Karte",
+    "text": "Vielleicht hat sich die Adresse geändert, oder die Seite war nie hier. Fang einfach bei der Startseite neu an.",
+    "home": "Zurück zur Startseite",
+    "otherLanguages": "Startseite in anderen Sprachen"
+  }
+}

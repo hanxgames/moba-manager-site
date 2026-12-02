@@ -1,0 +1,416 @@
+---
+/**
+ * "Watch a match": a broadcast-framed player. Scoreboard bar on top, the six frames of one match crossfading,
+ * caster line below. When MEDIA.trailerYouTubeId (src/config/site.ts) is set, a play button turns the frame into a
+ * click-to-load YouTube embed (nothing is requested from YouTube before the click).
+ */
+import { Image } from 'astro:assets';
+import { MEDIA } from '~/config/site';
+import { fmt, strings, type Lang } from '~/i18n';
+import { matchSequence } from '~/lib/game';
+import Icon from '~/components/ui/Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').watch;
+const frames = matchSequence(lang);
+const lines = t.casterLines;
+const yt = MEDIA.trailerYouTubeId;
+const SLOT = 4; // seconds per frame
+const cycle = frames.length * SLOT;
+---
+
+<section id="watch" class="watch section" aria-labelledby="watch-title">
+  <div class="container">
+    <header class="head" data-reveal>
+      <p class="eyebrow">{t.eyebrow}</p>
+      <h2 id="watch-title" class="display title">{t.title}</h2>
+      <p class="intro">{fmt(t.intro)}</p>
+    </header>
+
+    <div class="player" style={`--cycle:${cycle}s;--slot:${SLOT}s`} data-reveal>
+      <div class="scoreboard" aria-hidden="true">
+        <span class="live"><span class="pulse"></span>{t.live}</span>
+        <span class="team dawn">{t.dawn}</span>
+        <span class="vs">VS</span>
+        <span class="team night">{t.night}</span>
+        <span class="moments">
+          {frames.map((_, i) => <span class="moment" style={`--i:${i}`}>{i + 1}/{frames.length}</span>)}
+        </span>
+      </div>
+
+      <div class="stage" data-yt-stage>
+        {
+          frames.map((src, i) => (
+            <Image
+              class="frame"
+              style={`--i:${i}`}
+              src={src}
+              alt={fmt(t.frameAlt, { n: i + 1 })}
+              widths={[640, 960, 1280]}
+              sizes="(min-width: 1180px) 1100px, 94vw"
+              loading="lazy"
+              decoding="async"
+              quality={78}
+            />
+          ))
+        }
+        <span class="progress" aria-hidden="true"><span class="progress-fill"></span></span>
+        {
+          yt && (
+            <a class="yt" href={`https://www.youtube.com/watch?v=${yt}`} data-yt={yt} aria-label={fmt(t.playLabel)}>
+              <span class="yt-btn">
+                <Icon name="play" size={34} />
+              </span>
+              <span class="yt-text">{t.play}</span>
+            </a>
+          )
+        }
+      </div>
+
+      <div class="caster">
+        <span class="caster-tag"><Icon name="broadcast" size={16} />{t.caster}</span>
+        <p class="lines">
+          {
+            lines.slice(0, frames.length).map((line, i) => (
+              <span class="line" style={`--i:${i}`}>
+                {line}
+              </span>
+            ))
+          }
+        </p>
+      </div>
+    </div>
+    {yt && <p class="consent">{t.consent}</p>}
+  </div>
+</section>
+
+<style>
+  .watch {
+    background:
+      radial-gradient(80% 50% at 50% 40%, rgb(41 64 138 / 0.4), transparent 75%),
+      linear-gradient(180deg, var(--navy-900), var(--navy-950));
+  }
+
+  .head {
+    max-width: 760px;
+  }
+
+  .title {
+    margin-top: 8px;
+    font-size: clamp(2.4rem, 8vw, 4.2rem);
+  }
+
+  .intro {
+    margin-top: 14px;
+    color: var(--text-muted);
+    font-size: 1.06rem;
+    max-width: 60ch;
+  }
+
+  .player {
+    position: relative;
+    max-width: 1100px;
+    margin: 36px auto 0;
+    padding: 5px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fff1bf, #e6a12a 30%, #8a520c 55%, #ffd56b 85%);
+    box-shadow: var(--shadow-deep), 0 0 60px rgb(255 201 74 / 0.14);
+  }
+
+  .scoreboard {
+    display: grid;
+    grid-template-columns: auto 1fr auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(180deg, #16265e, #0b1336);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  .live {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--red);
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+  }
+
+  .pulse {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #fff;
+    animation: pulse 1.4s ease-in-out infinite;
+  }
+
+  .team {
+    font-size: clamp(1rem, 3.4vw, 1.5rem);
+    letter-spacing: 0.04em;
+  }
+
+  .dawn {
+    justify-self: end;
+    color: var(--dawn);
+  }
+
+  .night {
+    color: var(--night);
+  }
+
+  .vs {
+    padding: 2px 10px;
+    border: 1px solid var(--gold-400);
+    border-radius: 6px;
+    color: var(--gold-300);
+    font-size: 0.95rem;
+  }
+
+  .moments {
+    position: relative;
+    display: inline-grid;
+    min-width: 3ch;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .moment {
+    grid-area: 1 / 1;
+    opacity: 0;
+  }
+
+  .moment:first-child {
+    opacity: 1;
+  }
+
+  .stage {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    background: var(--navy-900);
+  }
+
+  .stage :global(.frame) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+  }
+
+  .stage :global(.frame:first-child) {
+    opacity: 1;
+  }
+
+  .stage :global(iframe) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: rgb(0 0 0 / 0.45);
+  }
+
+  .progress-fill {
+    display: block;
+    height: 100%;
+    background: var(--gold-gradient);
+    transform-origin: left;
+    transform: scaleX(0);
+  }
+
+  .caster {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 54px;
+    padding: 10px 12px;
+    border-radius: 0 0 12px 12px;
+    background: linear-gradient(180deg, #0b1336, #0a1230);
+  }
+
+  .caster-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: none;
+    padding: 4px 9px;
+    border-radius: 5px;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+  }
+
+  .lines {
+    position: relative;
+    display: grid;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .line {
+    grid-area: 1 / 1;
+    font-size: 0.98rem;
+    line-height: 1.35;
+    color: var(--text);
+    opacity: 0;
+  }
+
+  .line:first-child {
+    opacity: 1;
+  }
+
+  .yt {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 10px;
+    background: radial-gradient(circle, rgb(5 9 25 / 0.15), rgb(5 9 25 / 0.55));
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .yt-btn {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    padding-left: 6px;
+    border: 2px solid var(--gold-200);
+    border-radius: 50%;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+    transition: transform 0.2s var(--ease-out);
+  }
+
+  .yt:hover .yt-btn {
+    transform: scale(1.07);
+  }
+
+  .yt-text {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    text-shadow: 0 2px 6px rgb(0 0 0 / 0.7);
+  }
+
+  .consent {
+    margin-top: 10px;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .stage :global(.frame),
+    .moment,
+    .line {
+      animation: slot var(--cycle) linear infinite both;
+      animation-delay: calc(var(--i) * var(--slot) - 0.5s);
+    }
+
+    .progress-fill {
+      animation: progress var(--cycle) linear infinite;
+    }
+
+    /* Frozen once the visitor starts the video. */
+    .player.is-playing :global(.frame),
+    .player.is-playing .moment,
+    .player.is-playing .line,
+    .player.is-playing .progress-fill {
+      animation-play-state: paused;
+    }
+  }
+
+  /* One slot of six: fade in, hold, fade out. (100% / 6 = 16.67%) */
+  @keyframes slot {
+    0% {
+      opacity: 0;
+    }
+    2.5%,
+    16.67% {
+      opacity: 1;
+    }
+    19%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes progress {
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.25;
+    }
+  }
+
+  @media (min-width: 720px) {
+    .scoreboard {
+      padding: 10px 18px;
+      gap: 16px;
+    }
+
+    .caster {
+      padding: 12px 18px;
+    }
+
+    .line {
+      font-size: 1.06rem;
+    }
+  }
+</style>
+
+<script>
+  // Click-to-load YouTube: only when the section has a video id (MEDIA.trailerYouTubeId).
+  document.querySelectorAll<HTMLAnchorElement>('a[data-yt]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const id = link.dataset.yt;
+      const stage = link.closest<HTMLElement>('[data-yt-stage]');
+      if (!id || !stage) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      iframe.title = link.getAttribute('aria-label') ?? 'YouTube video';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      stage.closest('.player')?.classList.add('is-playing');
+      link.replaceWith(iframe);
+      iframe.focus();
+    });
+  });
+</script>

@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Moba Manager FAQ: Price, Offline Play, Saves and Support",
+    "description": "Moba Manager: Esports Coach by HanX Games, answered: what the game is, ads and PRO, offline play, cloud save, the Online League, feedback and account deletion.",
+    "heading": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "Help",
+    "title": "Frequently asked questions",
+    "intro": [
+      "Straight answers about {gameFull}, the esports manager game for iOS and Android by {developer}. Can't find your question? Write to [{email}](email)."
+    ]
+  },
+  "toc": {
+    "label": "Topics"
+  },
+  "anchorLabel": "Link to this answer",
+  "groups": [
+    {
+      "id": "game",
+      "title": "The game",
+      "items": [
+        {
+          "id": "what-is-moba-manager",
+          "q": "What is Moba Manager?",
+          "a": [
+            "{gameFull} is an esports manager game for iPhone, iPad and Android, made by {developer}. You are the coach of a professional MOBA team: you build the roster, win the draft, set the tactics and make the calls during the match. Every 5v5 match then plays out in 3D like a live broadcast.",
+            "Besides the career there is an Online League, where you coach against other managers, and a set of Scenarios with ready-made starts."
+          ]
+        },
+        {
+          "id": "do-i-control-champions",
+          "q": "Do I control the champions?",
+          "a": [
+            "No. You never control a champion, and there is no aiming or reflex play. You choose the players, the champions and the game plan, and during the match you set the stance, play tactic cards and call one timeout. The ten champions then play the match out on their own, driven by your players' attributes and your decisions. The [beginner's guide](page:guide) explains each decision."
+          ]
+        },
+        {
+          "id": "how-many-champions",
+          "q": "How many champions are there?",
+          "a": [
+            "There are {champions} champions, {championsPerRole} for each of the {roles} roles (Top, Jungle, Mid, ADC and Support). {flexChampions} of them are flex champions who can play two roles. Every champion has a passive and four abilities. See them all on the [champions page](page:champions)."
+          ]
+        },
+        {
+          "id": "languages",
+          "q": "Which languages is Moba Manager in?",
+          "a": [
+            "The game is in {languages} languages: English, Turkish, Indonesian, Brazilian Portuguese, Spanish, Vietnamese, German and French. You can switch language at any time in Settings. Match commentary is voiced in English and Turkish."
+          ]
+        },
+        {
+          "id": "same-as-other-moba-manager",
+          "q": "Is this the same game as MOBA Manager on Steam, mobamanager.gg or mobamanager.net?",
+          "a": [
+            "No. {gameFull} is the mobile game by {developer}, available on the [App Store](appStore) and [Google Play](googlePlay). Products with similar names, such as games on Steam, a browser game at mobamanager.gg and a Windows beta at mobamanager.net, are unrelated products made by other people. {developer} has no connection to them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Price and purchases",
+      "items": [
+        {
+          "id": "is-it-free",
+          "q": "Is Moba Manager free? Does it have ads?",
+          "a": [
+            "Yes, it is free to download and free to play, with ads. Rewarded ads are your choice: you watch one when you want its reward, such as a doubled win bonus or free scouting. A full-screen ad can appear when you go back to the HQ after a match or between the games of a series, but not after your first match.",
+            "There are no banner ads, and no ad interrupts a match, the draft or the signing and trophy ceremonies. In regions where ads are not available, rewards are given without an ad."
+          ]
+        },
+        {
+          "id": "what-is-pro",
+          "q": "What does PRO include?",
+          "a": [
+            "PRO is an optional one-time purchase, not a subscription. It removes the ads, gives you rewards without watching ads, lets your coach draft for you in every match (once a day without PRO), gives you three career slots instead of one, lets you create your own club with its own name, tag and crest, and adds a PRO badge."
+          ]
+        },
+        {
+          "id": "gacha-loot-boxes",
+          "q": "Are there gacha or loot boxes?",
+          "a": [
+            "No. There is no gacha and there are no loot boxes. Every purchase is optional: PRO; extra Scenarios (The Great Escape is free, the other four are optional one-time purchases); a limited-time Founder Pack with a future star for your academy and a founding budget; a Supporter pack that only adds a thank-you badge; and coin packs for the Online League.",
+            "PRO gives no advantage in the Online League. Your first Online League is free with a linked account, and you can earn free coins every day."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "Platforms and saves",
+      "items": [
+        {
+          "id": "platforms",
+          "q": "Which devices can I play on?",
+          "a": [
+            "{game} is on iPhone and iPad through the [App Store](appStore) and on Android through [Google Play](googlePlay). It is played in landscape."
+          ]
+        },
+        {
+          "id": "offline",
+          "q": "Can I play Moba Manager offline?",
+          "a": [
+            "Yes. The whole career, from your first contract to the Zenith Championship, can be played without an internet connection. You need a connection for the Online League, cloud save, ads and purchases."
+          ]
+        },
+        {
+          "id": "new-phone",
+          "q": "How do I keep my career when I change phones?",
+          "a": [
+            "Use cloud save. On Android your career is backed up to your Google Play Games account; on iPhone and iPad it uses Game Center and iCloud. On your new phone, sign in to the same account and continue your career where you left off. Cloud save needs an internet connection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Career",
+      "items": [
+        {
+          "id": "season",
+          "q": "How does a season work?",
+          "a": [
+            "A year has {seasonsPerYear} seasons: the Winter Split, the Continental Cup, the Summer Split and the Zenith Championship, the world championship of 16 teams. The world has {clubs} clubs in {regions} regions. Promotion and relegation between the Apex League and the Rising League are decided once a year. The [season calendar](page:guide#calendar) in the guide has the details."
+          ]
+        },
+        {
+          "id": "difficulty",
+          "q": "Can I choose the difficulty?",
+          "a": [
+            "Yes. When you start a career, choose Standard, Hard or Brutal in the Career Rules window, which lists every difference with its numbers. You can change the difficulty for the next year in Settings > Career. With a Rising League club you can also Start from Scratch: a squad of six young players, little money and every facility at level 1."
+          ]
+        },
+        {
+          "id": "scenarios",
+          "q": "What are Scenarios?",
+          "a": [
+            "Scenarios are ready-made starts: a set situation, a clear goal and medals to earn. There are {scenarios}: The Great Escape is free, and From Rock Bottom to the Top, Academy Revolution, Fallen Giant and Defending the Crown are optional one-time purchases."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Online League",
+      "items": [
+        {
+          "id": "online-league",
+          "q": "How does the Online League work?",
+          "a": [
+            "The Online League is separate from your career. Create a league with friends using an invite code, or join the Official League, which opens every day. A league has 8 or 10 clubs and ends with a semi-final and a final.",
+            "Matches are played on the server every evening. Before each one you give your instructions, and afterwards you read an analysis of the match. You can turn on match notifications to get a reminder and the result on your phone. There is no chat, and you can report or block other managers. More on the [Online League page](page:onlineLeague)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "items": [
+        {
+          "id": "feedback",
+          "q": "How do I send feedback or report a bug?",
+          "a": [
+            "Use the Feedback form in the game: open it from Settings or from the Game Guide, send your bug report, suggestion or idea, and read the developer's reply in the game. The form is available from version 2.1.1 on Android and 1.1.1 on iOS. You can also email [{email}](email) or post in the [r/MobaManager](reddit) community on Reddit."
+          ]
+        },
+        {
+          "id": "delete-account",
+          "q": "How do I delete my account and data?",
+          "a": [
+            "Follow the section on deleting your account and data in the [privacy policy](deleteAccount). It explains how to ask for deletion, in the game or by email to [{email}](email), what is deleted and what is kept."
+          ]
+        },
+        {
+          "id": "news",
+          "q": "Where can I follow updates and news?",
+          "a": [
+            "Every update is listed with its notes on the [news page](page:news). {developer} also posts on [Instagram](instagram) and [TikTok](tiktok), and players meet in [r/MobaManager](reddit) on Reddit."
+          ]
+        }
+      ]
+    }
+  ],
+  "more": {
+    "title": "Still have a question?",
+    "text": "Write to [{email}](email) or send it from the Feedback form in the game's Settings. For how each part of the game works, read the [beginner's guide](page:guide)."
+  }
+}

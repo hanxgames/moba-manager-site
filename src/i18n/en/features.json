@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Features: draft, tactics, 3D matches and career | {game}",
+    "description": "What you do in {gameFull}: draft with bans and flex picks, call tactics live, watch 3D matches, run transfers and a {clubs}-club career. Free, no gacha.",
+    "heading": "Features"
+  },
+  "hero": {
+    "eyebrow": "How {game} plays",
+    "title": "{game} features",
+    "intro": "{gameFull} is a MOBA esports manager game for iOS and Android by {developer}. You coach a professional team and never control a champion yourself. This page goes through the whole job, from the draft to Awards Night, with screens and art from the game.",
+    "toc": "On this page"
+  },
+  "figureLabel": "From the game",
+  "sections": {
+    "draft": {
+      "nav": "Draft",
+      "title": "The draft: bans, flex picks, counters and combos",
+      "text": [
+        "Every match starts with a pick-and-ban draft against the rival manager. Each team bans {bansDefault} champions by default. Switch on the {bansOption}-ban option in Settings and the bans come in two rounds: three before the picks and two after the first six picks.",
+        "Draft 2.0 brings flex champions, who can be picked into either of two roles, and counter and combo hints on the champion cards. Champions can combo off a teammate's crowd control, and rival managers draft around your picks.",
+        "Your players matter as much as the picks: a player's mastery of a champion goes up to five stars and makes a difference in matches."
+      ],
+      "points": [
+        "{champions} champions, {championsPerRole} per role, {flexChampions} of them flex",
+        "{bansDefault} bans per team, or {bansOption} in two rounds",
+        "Counter and combo hints on every champion card",
+        "Rival managers draft around your picks"
+      ],
+      "imageAlt": "The draft screen in Moba Manager: both teams' players, the champion pool, bans and the pick timer",
+      "link": "See all {champions} champions"
+    },
+    "tactics": {
+      "nav": "Tactics",
+      "title": "Tactics and live calls",
+      "text": [
+        "Before the match you study the opponent, choose one of four game plans (Early Pressure, Objective Control, Late-Game Scaling or Bot Lane Focus), set the play style from Cautious through Balanced to Aggressive, and give each player their own instructions and spells. A plan that suits your champions' power curves adds up to 5% performance.",
+        "During the match you play tactic cards, each with its own cooldown: Go for Aurora, Hunt Vesper, Siege, All-Out Attack, Defend & Wait, Back to Base, Invade and Objective Trade. You can also call a focus target, take your coach's suggestion and give one timeout talk per match.",
+        "Lane Priority points your team at the top, mid or bot lane, and the post-match report shows ganks and towers per lane."
+      ],
+      "imageAlt": "The pre-match plan screen: four game plans, the play style and each player's instructions and spells",
+      "image2Alt": "Manager decisions during a match: tactic cards for Aurora, Vesper, Siege, Attack, Defend, Regroup, Invade and Trade, the play style and the timeout"
+    },
+    "matches": {
+      "nav": "Matches",
+      "title": "Matches as a 3D broadcast, four ways to watch",
+      "text": [
+        "Matches are played by the game's 3D engine from your draft and your calls. You watch them like a live broadcast, with a director camera, slow motion, a caster in English or Turkish, a win-chance bar and a live minimap.",
+        "The map is the Twilight Valley, a floating island that a river splits into the Dawn and Night sides: three lanes, four jungle quarters, and eleven towers, three seals and a core for each team. Two legendary monsters turn fights: Aurora, the Dawn Phoenix, gives a lasting power stack, and Vesper, the Dusk Serpent, gives a 90-second boon.",
+        "Short on time? Pick a viewing mode: Full Match (about 11 to 13 minutes), Extended Highlights (about 6), Key Moments (about 4) or Instant Result (about 20 seconds)."
+      ],
+      "points": ["Full Match", "Extended Highlights", "Key Moments", "Instant Result"],
+      "pointsLabel": "Viewing modes",
+      "imageAlt": "A 3D 5v5 match in Moba Manager: the score bar, both teams' players, Aurora the Dawn Phoenix in the fight and the live minimap"
+    },
+    "career": {
+      "nav": "Career",
+      "title": "The career and the world",
+      "text": [
+        "The world has {clubs} clubs in {regions} regions. In your home region the Apex League and the Rising League have eight clubs each; the four foreign regions each run their own six-club league.",
+        "A year has {seasonsPerYear} seasons: the Winter Split, a seven-round league; the Continental Cup in spring, a 16-team knockout; the Summer Split, seven more rounds and then a top-four play-off with semi-finals and a final; and the Zenith Championship in autumn.",
+        "Promotion and relegation are decided once a year over both splits. The Apex League's last club goes down and the seventh plays a relegation play-off; the Rising League's winner goes up and the runner-up plays the play-off.",
+        "The Zenith Championship brings 16 teams together: three from each region, plus one more for the region that won the Continental Cup. Four groups of four play single matches, then the knockouts are series: best of three in the quarter-finals, best of five in the semi-finals and the final. An optional Professional format makes series longer, up to best of seven."
+      ],
+      "imageAlt": "The trophy ceremony in Moba Manager: Azure Wolves are Apex League champions",
+      "trophies": {
+        "label": "The trophies of a year",
+        "apex": "Apex League trophy",
+        "continental": "Continental Cup trophy",
+        "zenith": "Zenith Championship trophy"
+      }
+    },
+    "transfers": {
+      "nav": "Transfers",
+      "title": "Transfers, scouting and contracts",
+      "text": [
+        "Sign players in the transfer windows and negotiate wages, release clauses and sell-on shares. Agree pre-agreements, and beat the clock on deadline day. Every signing has to fit the wage budget the board sets at the start of each year.",
+        "Scout talent at home and abroad. Up to two foreign players can be in your starting five.",
+        "Rival clubs come for your stars, with rumours and transfer requests to handle. Every region has 90+ rated stars and new young talents each year, and stars no longer join small clubs easily."
+      ],
+      "imageAlt": "The club hub between matches: next fixture, standing, board confidence, team morale, budget and the Transfers menu"
+    },
+    "academy": {
+      "nav": "Academy",
+      "title": "Academy, facilities and injuries",
+      "text": [
+        "Develop prospects in your Academy and plan training across the season: each week you pick a focus, such as an attribute, Champion Mastery or Rest. Scrims build chemistry and mastery but cost energy.",
+        "Upgrade four facilities: the Training Facility, the Analysis Room, the Gaming House and the Academy, plus a Medical Team.",
+        "Every player has a role, form, morale and energy, and most have traits. Manage workloads and injuries and keep a sub ready: squad depth counts over a long year."
+      ],
+      "imageAlt": "In-game art of a training room: players at their screens in front of a tactics board"
+    },
+    "board": {
+      "nav": "Board and press",
+      "title": "The board, the press and the social feed",
+      "text": [
+        "The board sets goals every year. Miss them and you may be sacked; hit them and job offers may arrive from other clubs.",
+        "Face the media at press conferences, trade trash talk with rival coaches, and follow fan and media reactions on the in-game social app. The fan pulse rises and falls with wins, trophies and bold words."
+      ],
+      "imageAlt": "The in-game social app: the fan pulse gauge, a post from a rival coach with reply options, and trending tags",
+      "image2Alt": "In-game art of the press conference room"
+    },
+    "awards": {
+      "nav": "Awards Night",
+      "title": "Awards Night",
+      "text": [
+        "Every year ends with a gala. Season MVP, Rookie of the Year, Coach of the Year and the Team of the Season are announced, and a winner's value and wage demands go up.",
+        "Win Coach of the Year yourself and your reputation and the board's confidence go up with it."
+      ],
+      "imageAlt": "In-game art of the Awards Night stage"
+    },
+    "scenarios": {
+      "nav": "Scenarios",
+      "title": "Scenarios",
+      "text": [
+        "A scenario starts from a ready-made situation, with a time limit and bronze, silver and gold medal goals. When it ends, the career carries on as free play.",
+        "There are {scenarios} scenarios. The Great Escape is free; the other four are optional one-time purchases."
+      ],
+      "seasons": "{n} year",
+      "seasonsPlural": "{n} years",
+      "free": "Free",
+      "list": {
+        "greatEscape": {
+          "name": "The Great Escape",
+          "text": "The weakest squad in the Apex League, an empty bank and fans bracing for relegation. Stay up.",
+          "imageAlt": "Scenario art for The Great Escape"
+        },
+        "rockBottom": {
+          "name": "From Rock Bottom to the Top",
+          "text": "Bottom of the Rising League, with a weak squad and a tiny budget. Take the club to the top in four years.",
+          "imageAlt": "Scenario art for From Rock Bottom to the Top"
+        },
+        "academy": {
+          "name": "Academy Revolution",
+          "text": "The board sold every star. You have young players and a top-level academy. Win with them.",
+          "imageAlt": "Scenario art for Academy Revolution"
+        },
+        "fallenGiant": {
+          "name": "Fallen Giant",
+          "text": "The league's biggest club is buried in debt and the board is running out of patience. Clear the debt and win.",
+          "imageAlt": "Scenario art for Fallen Giant"
+        },
+        "crown": {
+          "name": "Defending the Crown",
+          "text": "You are the champion, but your two best players have left for rivals. The board expects another trophy.",
+          "imageAlt": "Scenario art for Defending the Crown"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Career Rules",
+      "title": "Career Rules and difficulty",
+      "text": [
+        "Choose Standard, Hard or Brutal when a career begins. Career Rules lists every difference with its numbers, and you can change the difficulty for the next year in Settings. Or Start from Scratch with a club in the Rising League.",
+        "After your first Zenith trophy, New Game+ unlocks oaths for a new career: the Academy Oath (academy players only), the No-Fee Oath (no transfer fees) or the Homegrown Oath (no players from foreign regions). Trophies won under oaths and on harder difficulties become Manager Legacy badges.",
+        "Win the Apex League or the Zenith, and Summit Pressure starts: rival coaches prepare for your go-to plan and target your champions in the draft (Marked Team), big clubs chase your stars and players ask for raises. Legend Goals such as World Tour, Heavy Crown and Scratch to Summit give the career long-term targets.",
+        "Getting sacked need not end a career: on Hard and Brutal, a sacked manager always gets at least one job offer."
+      ],
+      "imageAlt": "In-game art of a season trophy under falling confetti"
+    },
+    "practice": {
+      "nav": "Practice Arena",
+      "title": "Practice Arena",
+      "text": [
+        "Tap WATCH on a champion's card on the Champions page to see that champion's abilities, counterplay and combos live in the Practice Arena. It is the quickest way to learn what a champion does before you draft them."
+      ],
+      "imageAlt": "Key art of {name}, {title}",
+      "link": "Browse the champions"
+    },
+    "online": {
+      "nav": "Online League",
+      "title": "Online League",
+      "text": [
+        "The Online League runs separately from your career. Create a league with friends using an invite code, or join the Official League that starts every evening. Matches are played on the server every evening: you give the instructions and read the match report."
+      ],
+      "imageAlt": "In-game art of the Zenith arena",
+      "link": "How the Online League works"
+    },
+    "cloud": {
+      "nav": "Cloud save",
+      "title": "Cloud save and offline play",
+      "text": [
+        "The whole career plays offline, from your first contract to the Zenith Championship. The Online League, cloud save, ads and purchases need a connection.",
+        "Cloud save keeps your career and lets you continue it on a new phone: through Google Play Games on Android, and Game Center and iCloud on iOS."
+      ],
+      "extrasTitle": "Also in the game",
+      "extras": [
+        "A Game Guide that explains every system, tab by tab",
+        "Feedback in Settings: send bugs and ideas to the developer and read the reply in the game",
+        "An interface size setting",
+        "{languages} languages, with match commentary voiced in English or Turkish"
+      ]
+    },
+    "pricing": {
+      "nav": "Price",
+      "title": "How the game is paid for",
+      "text": [
+        "{game} is free to download and free to play, with ads. Rewarded ads are your choice: watch one for a bonus, a few times a day. In regions where ads aren't available, the reward comes without one. An ad may play when you go back to the HQ after a match or between the games of a series. There are no banner ads, and no ad interrupts a match, the draft or the signing and trophy ceremonies.",
+        "PRO is an optional one-time purchase, not a subscription. It removes the ads, gives rewards without watching, lets you use the coach's draft in every match (once a day without PRO), opens three career slots instead of one and lets you create your own club. PRO gives no advantage in the Online League.",
+        "Other optional purchases are the four extra scenarios and coin packs for the Online League. There is no gacha and there are no loot boxes."
+      ],
+      "points": ["Free to play", "One-time PRO, no subscription", "No gacha, no loot boxes"]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "skipLink": "Lewati ke konten",
+  "nav": {
+    "label": "Utama",
+    "menu": "Menu",
+    "home": "Beranda",
+    "features": "Fitur",
+    "champions": "Champion",
+    "onlineLeague": "Liga Online",
+    "guide": "Panduan",
+    "news": "Berita",
+    "faq": "FAQ",
+    "compare": "Game manajer esports",
+    "press": "Press kit"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "Beranda {game}",
+  "playFree": "Main gratis",
+  "language": {
+    "label": "Bahasa",
+    "choose": "Pilih bahasa"
+  },
+  "stores": {
+    "label": "Unduh {game}",
+    "appStore": "Unduh dari App Store",
+    "googlePlay": "Dapatkan di Google Play"
+  },
+  "download": {
+    "eyebrow": "Gratis di iOS dan Android",
+    "title": "Duduki kursi pelatih",
+    "text": "Unduh {gameFull}, teken kontrak pertamamu, dan bangun tim yang menang di draft. Seluruh kariernya bisa dimainkan offline."
+  },
+  "footer": {
+    "about": "{gameFull} adalah game manajer esports MOBA untuk iOS dan Android dari {developer}.",
+    "game": "Game",
+    "learn": "Pelajari",
+    "studio": "Studio",
+    "contact": "Kontak",
+    "privacy": "Kebijakan privasi",
+    "follow": "Ikuti",
+    "languages": "Bahasa",
+    "madeBy": "Dibuat oleh",
+    "copyright": "© {year} {developer}. Hak cipta dilindungi."
+  },
+  "breadcrumb": {
+    "label": "Jejak navigasi",
+    "home": "Beranda"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan | {game}",
+    "description": "Halaman ini tidak ada. Kembali ke beranda {gameFull}.",
+    "eyebrow": "404",
+    "heading": "Halaman ini tidak ada di peta",
+    "text": "Alamatnya mungkin sudah berubah, atau halamannya memang tidak pernah ada. Mulai lagi dari beranda.",
+    "home": "Kembali ke beranda",
+    "otherLanguages": "Beranda dalam bahasa lain"
+  }
+}

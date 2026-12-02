@@ -1,0 +1,734 @@
+---
+/**
+ * Champion page, one per champion and language (registry key `champion`, namespace `champions`): it exists in every
+ * language that has src/i18n/<lang>/champions.json. Champion text (name, title, identity, passive, abilities) comes
+ * from src/data/game/champions.json in the page's language; the words around it from the namespace file and the
+ * data file's `labels`. The "in the draft" paragraph is assembled from data only (role, flex, curve, class, range).
+ */
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import ArtStage from '~/components/champions/ArtStage.astro';
+import Breadcrumbs from '~/components/champions/Breadcrumbs.astro';
+import ChampionCard from '~/components/champions/ChampionCard.astro';
+import { championsCopy, crumbUrl } from '~/components/champions/copy';
+import StoreBadges from '~/components/ui/StoreBadges.astro';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+import { fmt, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+import { championBySlug, champions, gameImage, label, loc, type Champion } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('champion');
+
+const { lang, params } = Astro.props as { lang: Lang; params: { slug: string } };
+const c = championBySlug(params.slug);
+if (!c) throw new Error(`Unknown champion slug "${params.slug}"`);
+
+const t = championsCopy(lang);
+const tc = t.champion;
+const common = strings(lang, 'common');
+
+const title = loc(c.title, lang);
+const identity = loc(c.identity, lang);
+const role = (r: string) => label('roles', r, lang);
+const flex = c.roles.length > 1;
+const className = label('classes', c.class, lang);
+const curveName = label('curves', c.curve, lang);
+
+/* ---------- head ---------- */
+
+// The identity line is the description. A few run past 200 characters; those keep their first sentence.
+function firstSentence(text: string): string {
+  if (text.length <= 200) return text;
+  const cut = text.search(/[.!?。](\s|$)/);
+  return cut > 40 ? text.slice(0, cut + 1) : text;
+}
+const pageTitle = fmt(tc.title, { name: c.name, title });
+const description = fmt(tc.description, { name: c.name, title, identity: firstSentence(identity) });
+
+const breadcrumbs = [
+  { name: common.breadcrumb.home, url: crumbUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('champions', lang) },
+  { name: c.name, url: pageAbsoluteUrl('champion', lang, { slug: c.slug }) },
+];
+
+/* ---------- abilities ---------- */
+
+const kit = [
+  {
+    key: 'p',
+    keyLabel: tc.passive,
+    name: loc(c.passive.name, lang),
+    desc: loc(c.passive.desc, lang),
+    passive: true,
+    ult: false,
+    cooldown: undefined as number | undefined,
+  },
+  ...c.abilities.map((a) => ({
+    key: a.key,
+    keyLabel: a.key.toUpperCase(),
+    name: loc(a.name, lang),
+    desc: loc(a.desc, lang),
+    passive: false,
+    ult: a.ult,
+    cooldown: a.cooldown,
+  })),
+].map((a) => ({ ...a, icon: gameImage(`champions/${c.slug}/skills/${a.key}.webp`) }));
+
+/* ---------- in the draft (data only) ---------- */
+
+const range = c.melee ? 'melee' : 'ranged';
+const vars = {
+  name: c.name,
+  class: className,
+  role: role(c.roles[0]),
+  role2: flex ? role(c.roles[1]) : '',
+  curve: curveName,
+};
+const draft: string[] = [
+  fmt(flex ? tc.draft.flex[range] : tc.draft.single[range], vars),
+  fmt(tc.draft.curve[c.curve as keyof typeof tc.draft.curve], vars),
+];
+const botRole = c.roles.find((r) => r === 'adc' || r === 'support');
+if (botRole === 'adc') draft.push(fmt(c.curve === 'mid' ? tc.draft.botLane.adcBalanced : tc.draft.botLane.adc, vars));
+if (botRole === 'support')
+  draft.push(fmt(c.curve === 'mid' ? tc.draft.botLane.supportBalanced : tc.draft.botLane.support, vars));
+const practice = fmt(tc.draft.practice, vars);
+
+/* ---------- related ---------- */
+
+const all = champions();
+const index = all.findIndex((x) => x.slug === c.slug);
+const prev = all[(index - 1 + all.length) % all.length];
+const next = all[(index + 1) % all.length];
+const champUrl = (x: Champion) => pageUrl('champion', lang, { slug: x.slug });
+
+// Same role: main-role champions first (game order), then flex champions whose second role it is.
+const related = c.roles.map((r) => ({
+  role: r,
+  list: [
+    ...all.filter((x) => x.slug !== c.slug && x.roles[0] === r),
+    ...all.filter((x) => x.slug !== c.slug && x.roles[0] !== r && x.roles.includes(r)),
+  ],
+}));
+
+const facts = [
+  { term: flex ? tc.roles : tc.role, value: c.roles.map(role).join(' · ') },
+  { term: tc.class, value: className },
+  { term: tc.curve, value: curveName },
+  { term: tc.attack, value: c.melee ? tc.melee : tc.ranged },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  page="champion"
+  params={{ slug: c.slug }}
+  title={pageTitle}
+  description={description}
+  breadcrumbs={breadcrumbs}
+>
+  <article class="champ" style={`--champ:${c.color}`}>
+    <header class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="container">
+        <Breadcrumbs lang={lang} crumbs={breadcrumbs} class="hero-crumbs" />
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">{tc.eyebrow} · {c.roles.map(role).join(' / ')}</p>
+          <h1 class="display name">{c.name}</h1>
+          <p class="title">{title}</p>
+          <ul class="chips" role="list" aria-label={tc.facts}>
+            {c.roles.map((r, i) => <li class:list={['chip', 'role', { main: i === 0 }]}>{role(r)}</li>)}
+            {flex && <li class="chip flex">{tc.flex}</li>}
+            <li class="chip">{className}</li>
+            <li class:list={['chip', 'curve', `curve-${c.curve}`]}>{curveName}</li>
+          </ul>
+          <p class="identity">{identity}</p>
+        </div>
+        <div class="hero-art">
+          <ArtStage lang={lang} champion={c} model={c.hasModel} />
+        </div>
+      </div>
+    </header>
+
+    <section class="section abilities" aria-labelledby="abilities-title">
+      <div class="container">
+        <h2 id="abilities-title" class="display h2">{tc.abilitiesTitle}</h2>
+        <p class="lead">{fmt(tc.abilitiesIntro, { name: c.name })}</p>
+        <ol class="kit" role="list">
+          {
+            kit.map((a) => (
+              <li class:list={['skill', 'panel', { ult: a.ult, passive: a.passive }]}>
+                <div class="icon-wrap">
+                  {a.icon && (
+                    <Image
+                      src={a.icon}
+                      alt={fmt(tc.iconAlt, { ability: a.name })}
+                      width={72}
+                      height={72}
+                      densities={[1, 2]}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
+                  <span class="key" aria-hidden="true">
+                    {a.passive ? 'P' : a.keyLabel}
+                  </span>
+                </div>
+                <div class="skill-text">
+                  <p class="skill-tags">
+                    <span class="visually-hidden">{tc.keyLabel}: </span>
+                    <span class="tag">{a.keyLabel}</span>
+                    {a.ult && <span class="tag ult-tag">{tc.ultimate}</span>}
+                    {a.cooldown !== undefined && (
+                      <span class="cd">
+                        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                          <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" />
+                          <path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        <span class="visually-hidden">{tc.cooldown}: </span>
+                        <abbr title={fmt(tc.secondsLong, { n: a.cooldown })}>{fmt(tc.seconds, { n: a.cooldown })}</abbr>
+                      </span>
+                    )}
+                  </p>
+                  <h3 class="skill-name">{a.name}</h3>
+                  <p class="skill-desc">{a.desc}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="section draft" aria-labelledby="draft-title">
+      <div class="container draft-grid">
+        <div class="draft-text">
+          <h2 id="draft-title" class="display h2">{fmt(tc.draftTitle, { name: c.name })}</h2>
+          <PlaybookLines variant="play" class="lines" />
+          <p>{draft.join(' ')}</p>
+          <p class="practice">{practice}</p>
+        </div>
+        <dl class="facts panel">
+          {
+            facts.map((f) => (
+              <div class="fact">
+                <dt>{f.term}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta panel">
+        <div>
+          <h2 id="cta-title" class="display cta-title">{fmt(tc.cta.title, { name: c.name })}</h2>
+          <p>{fmt(tc.cta.text, { name: c.name })}</p>
+        </div>
+        <StoreBadges lang={lang} placement="champion" />
+      </div>
+    </section>
+
+    {
+      related.map((group) => (
+        <section class="section related" aria-labelledby={`related-${group.role}`}>
+          <div class="container">
+            <h2 id={`related-${group.role}`} class="display h2 small">
+              {fmt(tc.sameRole, { role: role(group.role) })}
+            </h2>
+            <ul class="related-grid" role="list">
+              {group.list.map((x) => (
+                <li>
+                  <ChampionCard lang={lang} champion={x} compact headingLevel="p" />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ))
+    }
+
+    <nav class="pager-wrap" aria-label={tc.pager}>
+      <div class="container pager">
+        <a class="pager-link prev" href={champUrl(prev)} rel="prev">
+          <span class="pager-dir">← {tc.prev}</span>
+          <span class="pager-name">{prev.name}</span>
+        </a>
+        <a class="pager-all btn-gold" href={pageUrl('champions', lang)}>{fmt(tc.all)}</a>
+        <a class="pager-link next" href={champUrl(next)} rel="next">
+          <span class="pager-dir">{tc.next} →</span>
+          <span class="pager-name">{next.name}</span>
+        </a>
+      </div>
+    </nav>
+  </article>
+</BaseLayout>
+
+<style>
+  .champ {
+    --h2: clamp(2rem, 6vw, 3rem);
+  }
+
+  /* ---------- hero ---------- */
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(18px, 3vw, 32px) 0 clamp(40px, 6vw, 72px);
+    background:
+      linear-gradient(180deg, var(--navy-900), var(--navy-950)),
+      var(--navy-950);
+    isolation: isolate;
+  }
+
+  .glow {
+    position: absolute;
+    inset: -20% -10% auto auto;
+    z-index: -1;
+    width: 80%;
+    height: 120%;
+    background: radial-gradient(closest-side, color-mix(in srgb, var(--champ) 45%, transparent), transparent);
+    opacity: 0.55;
+  }
+
+  .hero :global(.hero-crumbs) {
+    margin-bottom: 14px;
+  }
+
+  .hero-grid {
+    display: grid;
+    gap: 22px;
+  }
+
+  .hero-text {
+    display: grid;
+    gap: 10px;
+    align-content: start;
+  }
+
+  .hero-art {
+    order: -1;
+    margin-inline: calc(var(--gutter) * -0.5);
+  }
+
+  .name {
+    margin-top: 6px;
+    font-size: clamp(3.2rem, 14vw, 6rem);
+  }
+
+  .title {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: clamp(1.25rem, 4vw, 1.6rem);
+    line-height: 1.15;
+    color: var(--gold-300);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 6px 0 0;
+  }
+
+  .chip {
+    padding: 4px 10px 3px;
+    border: 1px solid rgb(255 255 255 / 0.25);
+    border-radius: 5px;
+    background: rgb(10 18 48 / 0.6);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+
+  .chip.role.main {
+    border-color: var(--gold-400);
+    color: var(--gold-200);
+  }
+
+  .chip.flex {
+    border-color: var(--gold-100);
+    background: var(--gold-gradient);
+    color: var(--ink);
+  }
+
+  .curve-early {
+    border-color: rgb(255 163 92 / 0.7);
+    color: var(--dawn);
+  }
+
+  .curve-late {
+    border-color: rgb(138 150 255 / 0.75);
+    color: var(--night);
+  }
+
+  .curve-mid {
+    border-color: rgb(95 224 138 / 0.6);
+    color: var(--green);
+  }
+
+  .identity {
+    max-width: 58ch;
+    margin-top: 6px;
+    font-size: 1.1rem;
+    color: var(--text);
+  }
+
+  /* ---------- abilities ---------- */
+
+  .h2 {
+    font-size: var(--h2);
+  }
+
+  .h2.small {
+    font-size: clamp(1.7rem, 5vw, 2.3rem);
+  }
+
+  .lead {
+    max-width: 62ch;
+    margin-top: 12px;
+    color: var(--text-muted);
+  }
+
+  .abilities {
+    background:
+      radial-gradient(60% 40% at 90% 10%, rgb(41 64 138 / 0.3), transparent 70%),
+      var(--navy-950);
+  }
+
+  .kit {
+    display: grid;
+    gap: 12px;
+    margin: 28px 0 0;
+  }
+
+  .skill {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    padding: 14px;
+  }
+
+  .skill.ult {
+    border-color: var(--gold-300);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.08),
+      var(--shadow-deep),
+      0 0 0 1px rgb(255 201 74 / 0.35),
+      0 0 30px rgb(255 201 74 / 0.12);
+  }
+
+  .icon-wrap {
+    position: relative;
+    width: 64px;
+    height: 64px;
+  }
+
+  .icon-wrap :global(img) {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    border: 2px solid var(--gold-500);
+    background: var(--navy-800);
+  }
+
+  .ult .icon-wrap :global(img) {
+    border-color: var(--gold-300);
+    box-shadow: 0 0 14px rgb(255 201 74 / 0.45);
+  }
+
+  .key {
+    position: absolute;
+    right: -6px;
+    bottom: -6px;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--gold-100);
+    border-radius: 5px;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 0.95rem;
+    line-height: 1;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+  }
+
+  .tag {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+
+  .ult-tag {
+    padding: 1px 7px 0;
+    border-radius: 4px;
+    background: var(--gold-gradient);
+    color: var(--ink);
+  }
+
+  .cd {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .cd abbr {
+    text-decoration: none;
+  }
+
+  .skill-name {
+    margin-top: 2px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.35rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .skill-desc {
+    margin-top: 4px;
+    color: var(--text-muted);
+  }
+
+  /* ---------- draft ---------- */
+
+  .draft {
+    background:
+      radial-gradient(50% 50% at 0% 50%, color-mix(in srgb, var(--champ) 18%, transparent), transparent 70%),
+      var(--navy-900);
+  }
+
+  .draft-grid {
+    display: grid;
+    gap: 28px;
+  }
+
+  .draft-text :global(.lines) {
+    width: min(260px, 70%);
+    margin: 12px 0 4px;
+  }
+
+  .draft-text p {
+    max-width: 62ch;
+    margin-top: 12px;
+    font-size: 1.06rem;
+  }
+
+  .draft-text .practice {
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  .facts {
+    display: grid;
+    align-content: start;
+    margin: 0;
+    padding: 6px 18px;
+  }
+
+  .fact {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgb(255 255 255 / 0.08);
+  }
+
+  .fact:last-child {
+    border-bottom: 0;
+  }
+
+  .fact dt {
+    color: var(--text-dim);
+    font-weight: 600;
+  }
+
+  .fact dd {
+    font-weight: 700;
+  }
+
+  /* ---------- CTA ---------- */
+
+  .cta-band {
+    padding-block: clamp(32px, 5vw, 56px);
+    background: var(--navy-950);
+  }
+
+  .cta {
+    display: grid;
+    gap: 18px;
+    padding: 24px 22px;
+  }
+
+  .cta-title {
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+  }
+
+  .cta p {
+    margin-top: 8px;
+    color: var(--text-muted);
+  }
+
+  /* ---------- related ---------- */
+
+  .related {
+    padding-block: clamp(32px, 5vw, 56px);
+    background: var(--navy-950);
+  }
+
+  .related + .related {
+    padding-top: 0;
+  }
+
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 20px 0 0;
+  }
+
+  /* ---------- pager ---------- */
+
+  .pager-wrap {
+    padding: 8px 0 clamp(40px, 6vw, 72px);
+    background: var(--navy-950);
+  }
+
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .pager-link {
+    display: grid;
+    gap: 2px;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius-m);
+    background: var(--panel-bg);
+    text-decoration: none;
+  }
+
+  .pager-link:hover {
+    box-shadow: 0 0 0 2px var(--gold-400);
+  }
+
+  .next {
+    text-align: right;
+  }
+
+  .pager-dir {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .pager-name {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.3rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .pager-all {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: center;
+  }
+
+  @media (min-width: 560px) {
+    .related-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 700px) {
+    .kit {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skill.passive {
+      grid-column: 1 / -1;
+    }
+
+    .icon-wrap,
+    .icon-wrap :global(img) {
+      width: 72px;
+      height: 72px;
+    }
+
+    .cta {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      padding: 28px 32px;
+    }
+
+    .pager {
+      grid-template-columns: 1fr auto 1fr;
+    }
+
+    .pager-all {
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-art {
+      order: 0;
+      margin: 0;
+    }
+
+    .draft-grid {
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .related-grid {
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+  }
+</style>

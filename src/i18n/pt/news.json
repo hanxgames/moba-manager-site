@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Atualizações e notas de versão do Moba Manager",
+    "description": "Toda atualização do Moba Manager: Coach de Esports, com data, números de versão para Android e iOS e notas completas, da mais recente à mais antiga.",
+    "heading": "Notícias"
+  },
+  "hero": {
+    "eyebrow": "Atualizações",
+    "title": "Atualizações e notas de versão do {game}",
+    "intro": [
+      "Toda atualização do {gameFull} com as suas notas de versão, da mais recente para a mais antiga. O jogo foi lançado no Android em {android} e no iOS em {ios}."
+    ]
+  },
+  "how": {
+    "title": "Como as atualizações chegam até você",
+    "items": [
+      "As atualizações chegam pela App Store e pelo Google Play. As versões para Android e iOS têm numeração própria, então cada item abaixo lista as duas.",
+      "Quando há uma versão nova, o jogo mostra uma janela com um botão que abre a loja. Se a sua versão estiver muito antiga, o jogo pede que você atualize antes de continuar.",
+      "Depois de algumas atualizações, cartões de Novidades no QG levam você direto aos recursos novos."
+    ]
+  },
+  "latest": "Mais recente",
+  "updateTitle": "Atualização {version}",
+  "released": "Lançamento",
+  "platforms": "Versões",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "As notas desta atualização estão disponíveis apenas em inglês.",
+  "listLabel": "Todas as atualizações",
+  "permalink": "Link para esta atualização"
+}

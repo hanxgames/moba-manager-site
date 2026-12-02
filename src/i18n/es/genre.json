@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "¿Qué es un juego de mánager de esports? Cómo funciona el género",
+    "description": "Qué es un juego de mánager de esports, cómo se diferencia de jugar un MOBA, qué comparte con la gestión deportiva, para quién es y dónde encaja Moba Manager.",
+    "heading": "Juegos de mánager de esports"
+  },
+  "hero": {
+    "eyebrow": "El género",
+    "title": "¿Qué es un juego de mánager de esports?",
+    "intro": [
+      "Un juego de mánager de esports es un juego de estrategia y simulación en el que diriges a un equipo profesional de esports en lugar de jugar tú las partidas. Eliges a los jugadores, te preparas para cada rival y tomas las decisiones; el juego simula las partidas y te muestra a qué llevaron tus elecciones."
+    ]
+  },
+  "toc": {
+    "label": "En esta página"
+  },
+  "sections": {
+    "difference": {
+      "title": "Dirigir un equipo no es jugar un MOBA",
+      "paragraphs": [
+        "En un MOBA controlas a un campeón en tiempo real, y ganar depende de tu propia mecánica: puntería, reflejos y reacciones rápidas. En un juego de mánager de esports no controlas a ningún campeón. Tus jugadores tienen atributos que deciden qué tan bien ejecutan el plan, y tu trabajo es todo lo que rodea a la partida."
+      ],
+      "compare": {
+        "playing": "Jugar un MOBA",
+        "managing": "Dirigir un equipo de MOBA",
+        "rows": [
+          { "playing": "Controlas a un campeón", "managing": "Entrenas a cinco jugadores y no controlas a ninguno" },
+          { "playing": "La habilidad es puntería, timing y reflejos", "managing": "La habilidad está en las elecciones: plantel, draft, plan y decisiones en la partida" },
+          { "playing": "Una partida a la vez", "managing": "Una temporada completa de partidas, transferencias y entrenamiento" },
+          { "playing": "Eliges tu propio campeón", "managing": "Diriges el draft de todo el equipo, picks y bans" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "Qué comparte con los juegos de gestión deportiva",
+      "paragraphs": [
+        "Si has jugado juegos de mánager de fútbol, gran parte del trabajo te resultará familiar. Lo que se mantiene:"
+      ],
+      "carries": [
+        "Armar un plantel: notas de los jugadores, potencial, forma, moral y contratos.",
+        "Transferencias y scouting: negociar, contratar y vender dentro de un presupuesto.",
+        "Entrenamiento y desarrollo de jugadores jóvenes, e instalaciones que mejoran ambos.",
+        "Tácticas definidas antes de la partida y ajustadas mientras se juega.",
+        "Temporadas con ligas, copas, ascensos y descensos, y una directiva que fija objetivos."
+      ],
+      "differentIntro": "Lo que cambia:",
+      "different": [
+        "El draft. Antes de cada partida, ambos equipos banean campeones y luego eligen uno para cada rol. Un buen draft puede decidir una partida antes de que empiece.",
+        "La meta. Los parches de balance hacen más fuertes a algunos campeones y más débiles a otros, así que los mejores picks cambian durante una temporada.",
+        "Los formatos de serie. Las partidas importantes suelen ser series al mejor de tres, al mejor de cinco o más largas, donde el draft tiene que adaptarse de un juego al siguiente.",
+        "Los roles fijos. Un equipo de MOBA tiene cinco roles definidos, y cada jugador es especialista en uno de ellos."
+      ]
+    },
+    "who": {
+      "title": "Para quién es",
+      "list": [
+        "Fans de los MOBA que disfrutan más la estrategia de una partida, el draft y el juego macro que la mecánica.",
+        "Jugadores a los que les gusta planear, leer números y armar un equipo a lo largo de muchas temporadas.",
+        "Jugadores de juegos de gestión con curiosidad por los esports.",
+        "Personas que quieren seguir una partida como espectadores y entrenadores, sin jugarla con las manos."
+      ]
+    },
+    "fit": {
+      "title": "Dónde encaja Moba Manager",
+      "paragraphs": [
+        "{gameFull} es un juego de mánager de esports para iOS y Android de {developer}. Entrenas a un equipo profesional de MOBA a lo largo de una carrera completa de {seasonsPerYear} estaciones al año, en un mundo de {clubs} clubes en {regions} regiones, con {champions} campeones para el draft. Cada partida 5v5 se simula y se muestra en 3D como una transmisión. Esto es lo que hace y lo que no hace:"
+      ],
+      "imageAlt": "Una partida en 3D de Moba Manager: los campeones pelean junto a Aurora, el Fénix del Alba, bajo la barra de marcador, la barra de probabilidad de ganar y el minimapa en vivo",
+      "tableCaption": "Lo que hace y lo que no hace Moba Manager",
+      "colFeature": "Característica",
+      "colAnswer": "En Moba Manager",
+      "yes": "Sí",
+      "no": "No",
+      "rows": [
+        { "feature": "Controlas campeones durante las partidas", "answer": "no", "note": "Entrenas. Las partidas se juegan solas a partir de tu draft, tu plan y tus decisiones." },
+        { "feature": "Cada partida se simula y se muestra en 3D", "answer": "yes", "note": "Mira una partida completa, un resumen, las jugadas clave o solo el resultado." },
+        { "feature": "Un draft de picks y bans antes de cada partida", "answer": "yes", "note": "{bansDefault} bans por equipo por defecto, {bansOption} como opción, y {flexChampions} campeones flex que juegan dos roles." },
+        { "feature": "Decisiones durante la partida", "answer": "yes", "note": "Postura, cartas tácticas con enfriamientos, un objetivo prioritario y una charla en el tiempo muerto." },
+        { "feature": "Transferencias, scouting, entrenamiento y una academia", "answer": "yes", "note": "Negociaciones, cláusulas de rescisión, mercados de pases y un presupuesto de sueldos." },
+        { "feature": "Una carrera completa con ligas y copas", "answer": "yes", "note": "Ascensos y descensos, playoffs, la Continental Cup y el Zenith Championship." },
+        { "feature": "Toda la carrera se juega sin internet", "answer": "yes", "note": "La Liga Online, la copia en nube, los anuncios y las compras necesitan conexión." },
+        { "feature": "Jugar contra otros mánagers", "answer": "yes", "note": "En la Liga Online, aparte de tu carrera. Las partidas se juegan en el servidor cada noche." },
+        { "feature": "Chat con otros jugadores", "answer": "no", "note": "La Liga Online no tiene chat. Puedes denunciar o bloquear a otros mánagers." },
+        { "feature": "Gacha o cajas de botín", "answer": "no", "note": "Gratis con anuncios. PRO es una compra única opcional que los elimina." },
+        { "feature": "Una suscripción", "answer": "no", "note": "Ninguna compra del juego es una suscripción." }
+      ]
+    }
+  },
+  "next": {
+    "title": "Compruébalo tú mismo",
+    "text": "Lee cómo es una primera temporada en la [guía para principiantes](page:guide), o encuentra respuestas rápidas en las [preguntas frecuentes](page:faq)."
+  }
+}

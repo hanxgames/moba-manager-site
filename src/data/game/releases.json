@@ -1,0 +1,420 @@
+{
+  "releases": [
+    {
+      "id": "2.1.2",
+      "date": "2026-12-02",
+      "android": "2.1.2",
+      "ios": null,
+      "notes": {
+        "en": [
+          "Siege now lets you pick which lane to push: each lane shows the first enemy structure, the coach's suggestion and whether your team is nearby.",
+          "Bug fixes and improvements."
+        ],
+        "tr": [
+          "Kuşatma kartında artık hangi koridorun kuşatılacağını sen seçiyorsun: her koridorda ilk rakip yapıyı, koçun önerisini ve takımın yakın olduğu yeri gör.",
+          "Hata düzeltmeleri ve iyileştirmeler."
+        ],
+        "id": [
+          "Kini kamu yang memilih lane mana yang dikepung dengan Siege: setiap lane menampilkan bangunan musuh pertama, saran pelatih, dan apakah timmu ada di dekat.",
+          "Perbaikan bug dan peningkatan."
+        ],
+        "pt": [
+          "No Cerco, agora você escolhe qual rota atacar: cada rota mostra a primeira estrutura inimiga, a sugestão do técnico e se o seu time está por perto.",
+          "Correções de bugs e melhorias."
+        ],
+        "es": [
+          "Ahora tú eliges qué línea atacar con el Asedio: cada línea muestra la primera estructura enemiga, la sugerencia del entrenador y si tu equipo está cerca.",
+          "Corrección de errores y mejoras."
+        ],
+        "vi": [
+          "Giờ bạn tự chọn đường để Công trụ: mỗi đường hiện công trình địch đầu tiên, đề xuất của HLV và đội bạn có ở gần không.",
+          "Sửa lỗi và cải thiện."
+        ],
+        "de": [
+          "Bei der Belagerung wählst du jetzt selbst, welche Lane angegriffen wird: Jede Lane zeigt das erste gegnerische Gebäude, die Empfehlung des Coachs und ob dein Team in der Nähe ist.",
+          "Fehlerbehebungen und Verbesserungen."
+        ],
+        "fr": [
+          "Avec Siège, tu choisis désormais la lane à attaquer. Chaque lane affiche la première structure ennemie, le conseil du coach et si ton équipe est proche.",
+          "Corrections de bugs et améliorations."
+        ]
+      }
+    },
+    {
+      "id": "2.1.1",
+      "date": "2026-12-01",
+      "android": "2.1.1",
+      "ios": "1.1.1",
+      "notes": {
+        "en": [
+          "New: Feedback! Send bugs, suggestions and ideas straight to the developer from Settings or the Game Guide, and see the reply in the game.",
+          "Turn on match notifications in Online League to get an orders reminder and the result on your phone.",
+          "Fixed a crash in some matches and when going back while the Practice Arena was loading.",
+          "Reduced freezes on some low-end phones.",
+          "In regions where ads aren't available, rewards are now given without an ad."
+        ],
+        "tr": [
+          "Yeni: Geri Bildirim! Hata, öneri ve fikirlerini Ayarlar'dan ya da Oyun Kılavuzu'ndan doğrudan geliştiriciye gönder, yanıtı oyunda gör.",
+          "Online Lig'de maç bildirimlerini açabilirsin: talimat hatırlatması ve maç sonucu telefonuna gelsin.",
+          "Bazı maçlarda ve Deneme Sahası yüklenirken geri dönünce oyunun kapanması düzeltildi.",
+          "Bazı düşük donanımlı telefonlarda donmalar azaltıldı.",
+          "Reklamın gelmediği bölgelerde ödüller artık reklamsız veriliyor."
+        ],
+        "id": [
+          "Baru: Masukan! Kirim bug, saran, dan ide langsung ke pengembang dari Pengaturan atau Panduan Game, lalu lihat balasannya di dalam game.",
+          "Aktifkan notifikasi laga di Liga Online untuk menerima pengingat instruksi dan hasil laga di ponselmu.",
+          "Memperbaiki crash di beberapa laga dan saat kembali ketika Arena Latihan sedang dimuat.",
+          "Mengurangi game yang membeku di beberapa ponsel spesifikasi rendah.",
+          "Di wilayah yang tidak memiliki iklan, hadiah kini diberikan tanpa iklan."
+        ],
+        "pt": [
+          "Novo: Feedback! Envie bugs, sugestões e ideias direto para o desenvolvedor pelas Configurações ou pelo Guia do Jogo e veja a resposta no jogo.",
+          "Na Liga Online, ative as notificações de partida para receber o lembrete de instruções e o resultado no celular.",
+          "Corrigido um fechamento do jogo em algumas partidas e ao voltar enquanto o Campo de Treino carregava.",
+          "Menos travamentos em alguns celulares mais simples.",
+          "Em regiões sem anúncios, as recompensas agora são liberadas sem anúncio."
+        ],
+        "es": [
+          "Nuevo: ¡Comentarios! Envía errores, sugerencias e ideas al desarrollador desde Ajustes o la Guía del juego y ve su respuesta en el juego.",
+          "En la Liga Online, activa los avisos de partidas: recordatorio de instrucciones y resultado en tu celular.",
+          "Corregimos un cierre del juego en algunas partidas y al volver mientras cargaba el Campo de Pruebas.",
+          "Menos congelamientos en algunos celulares de gama baja.",
+          "En regiones sin anuncios, ahora los premios se entregan sin anuncio."
+        ],
+        "vi": [
+          "Mới: Phản hồi! Gửi lỗi, góp ý và ý tưởng trực tiếp cho nhà phát triển từ Cài đặt hoặc Hướng dẫn game, rồi xem câu trả lời ngay trong game.",
+          "Bật thông báo trận đấu trong Giải Online để nhận lời nhắc chỉ đạo và kết quả trận đấu trên điện thoại.",
+          "Sửa lỗi văng game ở một số trận đấu và khi quay lại lúc Sân tập đang tải.",
+          "Giảm tình trạng đơ game trên một số điện thoại cấu hình thấp.",
+          "Ở khu vực không có quảng cáo, phần thưởng giờ được nhận mà không cần xem quảng cáo."
+        ],
+        "de": [
+          "Neu: Feedback! Schick Fehler, Vorschläge und Ideen direkt an den Entwickler, über die Optionen oder den Spielguide, und lies die Antwort im Spiel.",
+          "Aktiviere in der Online-Liga die Match-Benachrichtigungen und bekomm eine Erinnerung an deine Anweisungen und das Ergebnis aufs Handy.",
+          "Behoben: Absturz in manchen Matches und beim Zurückgehen, während der Übungsplatz lädt.",
+          "Weniger Hänger auf einigen schwächeren Handys.",
+          "In Regionen ohne Werbung gibt es Belohnungen jetzt ohne Werbung."
+        ],
+        "fr": [
+          "Nouvelle fonction Avis pour envoyer bugs, suggestions et idées au développeur (Paramètres ou Guide du jeu) et lire sa réponse dans le jeu.",
+          "Tu peux activer les notifications de match dans la Ligue en ligne.",
+          "Correction d'un plantage dans certains matchs et au retour pendant le chargement de l'Arène d'entraînement.",
+          "Moins de blocages sur certains téléphones d'entrée de gamme.",
+          "Dans les régions sans pub, les récompenses sont désormais accordées sans pub."
+        ]
+      }
+    },
+    {
+      "id": "2.1.0",
+      "date": "2026-11-25",
+      "android": "2.1.0",
+      "ios": "1.1.0",
+      "notes": {
+        "en": [
+          "New: Online League! Create a league with friends or join the Official League. Link Play Games for a 50-coin starter gift. Report and block managers.",
+          "Career: difficulty levels, Start from Scratch, oaths, Summit Pressure, Manager Legacy, New Game+.",
+          "The Masquerade: 5 new flex champions, combos, Draft 2.0, Lane Priority, Practice Arena.",
+          "Game Guide; rivals field players in their own roles; patch notes follow your language.",
+          "Fixes: weak-connection freezes, cloud saves, crashes."
+        ],
+        "tr": [
+          "Yeni: Online Lig! Arkadaşlarınla lig kur ya da Resmî Lig'e katıl. Hesabını Play Games'e bağla: 50 jeton hediye. Şikâyet ve engelleme eklendi.",
+          "Kariyer: zorluk seç, Sıfırdan Başla, yeminler, Zirve Baskısı, Menajer Mirası, Yeni Oyun+.",
+          "Maskeli Balo: 5 yeni esnek şampiyon, kombolar, Draft 2.0, Koridor Önceliği, Deneme Sahası.",
+          "Oyun Kılavuzu geldi; rakipler oyuncularını kendi rolünde oynatıyor; yama notları seçili dilde.",
+          "Düzeltmeler: zayıf bağlantıda donma, bulut kaydı, çökmeler."
+        ],
+        "id": [
+          "Baru: Liga Online! Buat liga bersama teman atau ikuti Liga Resmi. Tautkan Play Games: hadiah awal 50 koin. Kini bisa lapor dan blokir manajer.",
+          "Karier: level kesulitan, Mulai dari Nol, sumpah, Tekanan Puncak, Warisan Manajer, New Game+.",
+          "Pesta Topeng: 5 champion fleksibel baru, kombo, Draft 2.0, Prioritas Lane, Arena Latihan.",
+          "Panduan Game baru; lawan memainkan pemain sesuai role; catatan patch ikut bahasamu.",
+          "Perbaikan: macet saat koneksi lemah, simpanan cloud, crash."
+        ],
+        "pt": [
+          "Novo: Liga Online! Crie uma liga com amigos ou entre na Liga Oficial. Vincule o Play Games: 50 moedas de presente. Denuncie e bloqueie managers.",
+          "Carreira: dificuldades, Começar do Zero, juramentos, Pressão do Topo, Legado do Manager, New Game+.",
+          "Baile de Máscaras: 5 novos campeões flex, combos, Draft 2.0, Prioridade de Rota, Campo de Treino.",
+          "Guia do Jogo no QG; rivais escalam cada jogador na sua função.",
+          "Correções: travamentos com conexão fraca, save na nuvem, fechamentos."
+        ],
+        "es": [
+          "Nuevo: ¡Liga Online! Crea una liga con amigos o únete a la Liga oficial. Vincula Play Games: regalo de 50 monedas. Reporta y bloquea mánagers.",
+          "Carrera: dificultades, Empezar de Cero, juramentos, Presión de la Cima, Legado del Mánager, Nuevo Juego+.",
+          "Baile de Máscaras: 5 nuevos campeones flex, combos, Draft 2.0, Prioridad de Línea, Campo de Pruebas.",
+          "Guía del juego; los rivales alinean a cada jugador en su rol.",
+          "Correcciones: congelamientos, guardado en la nube y cierres."
+        ],
+        "vi": [
+          "Mới: Giải Online! Lập giải cùng bạn bè hoặc tham gia Giải chính thức. Liên kết Play Games: quà khởi đầu 50 xu. Có thể báo cáo và chặn quản lý.",
+          "Sự nghiệp: độ khó, Bắt đầu từ con số 0, lời thề, Áp Lực Đỉnh Cao, Di sản Quản lý, New Game+.",
+          "Vũ hội hóa trang: 5 tướng linh hoạt mới, combo, Draft 2.0, Ưu tiên đường, Sân tập.",
+          "Hướng dẫn game mới; đối thủ xếp tuyển thủ đúng vai trò; ghi chú cập nhật theo ngôn ngữ của bạn.",
+          "Sửa lỗi: đơ game khi mạng yếu, lưu đám mây, văng game."
+        ],
+        "de": [
+          "Neu: Online-Liga! Gründe mit Freunden eine Liga oder tritt der Offiziellen Liga bei. Verknüpfe Play Games: 50 Coins Startgeschenk. Manager melden und blockieren.",
+          "Karriere: Schwierigkeitsgrade, Bei null anfangen, Eide, Gipfeldruck, Manager-Vermächtnis, New Game+.",
+          "Der Maskenball: 5 neue Flex-Champions, Combos, Draft 2.0, Lane-Priorität, Übungsplatz.",
+          "Spielguide; Gegner setzen jeden Spieler auf seiner Rolle ein.",
+          "Behoben: Hänger bei schwacher Verbindung, Cloud-Speicher, Abstürze."
+        ],
+        "fr": [
+          "Nouveau : Ligue en ligne ! Crée une ligue entre amis ou rejoins la Ligue officielle. Lie ton compte Play Games : 50 jetons en cadeau. Signale et bloque des managers.",
+          "Carrière : difficultés, Repartir de zéro, serments, Pression du sommet, Héritage du manager, New Game+.",
+          "Bal masqué : 5 nouveaux champions flex, combos, Draft 2.0, Priorité de lane, Arène d'entraînement.",
+          "Guide du jeu ; les rivaux alignent chaque joueur à son poste.",
+          "Corrections : blocages, sauvegarde cloud, plantages."
+        ]
+      }
+    },
+    {
+      "id": "2.0.9",
+      "date": "2026-11-16",
+      "android": "2.0.9",
+      "ios": "1.0.5",
+      "notes": {
+        "en": [
+          "Enjoying the game? You can now support the developer from Settings.",
+          "New Founder Pack for new clubs: a future star for your academy and a founding budget.",
+          "The game now runs on Windows through Google Play Games.",
+          "Bug fixes and improvements."
+        ],
+        "tr": [
+          "Oyunu sevdiysen artık Ayarlar'dan geliştiriciyi destekleyebilirsin.",
+          "Yeni kulüplere özel Kurucu Paketi: akademiye bir yıldız adayı ve kuruluş bütçesi.",
+          "Oyun artık Windows'ta Google Play Games ile de açılıyor.",
+          "Hata düzeltmeleri ve iyileştirmeler."
+        ],
+        "id": [
+          "Suka dengan game ini? Sekarang kamu bisa mendukung pengembang dari Pengaturan.",
+          "Paket Pendiri baru untuk klub baru: calon bintang untuk akademimu dan dana awal klub.",
+          "Game kini juga bisa dimainkan di Windows melalui Google Play Games.",
+          "Perbaikan bug dan peningkatan."
+        ],
+        "pt": [
+          "Gostando do jogo? Agora você pode apoiar o desenvolvedor em Configurações.",
+          "Novo Pacote Fundador para clubes novos: uma futura estrela para sua academia e um orçamento de fundação.",
+          "O jogo agora roda no Windows pelo Google Play Games.",
+          "Correções de bugs e melhorias."
+        ],
+        "es": [
+          "¿Te gusta el juego? Ahora puedes apoyar al desarrollador desde Ajustes.",
+          "Nuevo Paquete Fundador para clubes nuevos: una futura estrella para tu academia y un presupuesto fundacional.",
+          "El juego ahora funciona en Windows con Google Play Games.",
+          "Corrección de errores y mejoras."
+        ],
+        "vi": [
+          "Bạn thích trò chơi? Giờ bạn có thể ủng hộ nhà phát triển trong Cài đặt.",
+          "Gói Sáng Lập mới cho các câu lạc bộ mới: một ngôi sao tương lai cho học viện và ngân sách thành lập.",
+          "Trò chơi giờ đã chạy trên Windows qua Google Play Games.",
+          "Sửa lỗi và cải thiện."
+        ],
+        "de": [
+          "Dir gefällt das Spiel? Du kannst den Entwickler jetzt in den Optionen unterstützen.",
+          "Neues Gründer-Paket für neue Clubs: ein künftiger Star für deine Akademie und ein Gründungsbudget.",
+          "Das Spiel läuft jetzt auch unter Windows über Google Play Games.",
+          "Fehlerbehebungen und Verbesserungen."
+        ],
+        "fr": [
+          "Vous aimez le jeu ? Vous pouvez désormais soutenir le développeur depuis les Paramètres.",
+          "Nouveau Pack Fondateur pour les nouveaux clubs : une future star pour votre académie et un budget de fondation.",
+          "Le jeu fonctionne désormais sur Windows via Google Play Games.",
+          "Corrections de bugs et améliorations."
+        ]
+      }
+    },
+    {
+      "id": "2.0.8",
+      "date": "2026-11-13",
+      "android": "2.0.8",
+      "ios": "1.0.3",
+      "notes": {
+        "en": [
+          "The big career update:",
+          "10 new champions: 35 in total, seven per role.",
+          "A bigger world: 40 clubs, four foreign leagues and scouting abroad.",
+          "A year in four seasons and a 16-team Zenith Championship.",
+          "Transfers: pre-agreements, release clauses, sell-on fees, deadline day.",
+          "Injuries, rival clubs chasing your stars, and job offers for you.",
+          "Now in Português, Español, Tiếng Việt, Deutsch and Français."
+        ],
+        "tr": [
+          "Büyük kariyer güncellemesi:",
+          "10 yeni şampiyon: toplam 35, her rolde yedi.",
+          "Dünya büyüdü: 40 kulüp, dört yabancı lig, yurt dışında yetenek keşfi.",
+          "Dört mevsimli yıl ve 16 takımlı Zenith Championship.",
+          "Transfer: ön anlaşma, serbest kalma bedeli, satıştan pay, son gün transferleri.",
+          "Sakatlıklar, yıldızlarına göz koyan kulüpler ve sana gelen iş teklifleri.",
+          "Yeni diller: Brezilya Portekizcesi, İspanyolca, Vietnamca, Almanca ve Fransızca."
+        ],
+        "id": [
+          "Update karier besar:",
+          "10 champion baru: total 35, tujuh di setiap role.",
+          "Dunia makin luas: 40 klub, empat liga asing, dan scouting ke luar negeri.",
+          "Setahun dalam empat musim dan Zenith Championship 16 tim.",
+          "Transfer: pra-kontrak, klausul pelepasan, bagian penjualan, hari terakhir bursa.",
+          "Cedera, klub rival yang mengincar bintangmu, dan tawaran kerja.",
+          "Kini juga tersedia dalam bahasa Portugis, Spanyol, Vietnam, Jerman, dan Prancis."
+        ],
+        "pt": [
+          "Chegou a grande atualização de carreira:",
+          "10 campeões novos: 35 no total, sete por função.",
+          "Um mundo maior: 40 clubes, quatro ligas estrangeiras e olheiros no exterior.",
+          "Um ano em quatro estações e um Zenith Championship com 16 times.",
+          "Transferências: pré-contrato, multa rescisória, parte na revenda e último dia da janela.",
+          "Lesões, clubes de olho nas suas estrelas e propostas de emprego.",
+          "Agora em português do Brasil, espanhol, vietnamita, alemão e francês."
+        ],
+        "es": [
+          "La gran actualización de carrera:",
+          "10 campeones nuevos: 35 en total, siete por rol.",
+          "Un mundo más grande: 40 clubes, cuatro ligas extranjeras y scouts en el extranjero.",
+          "Un año en cuatro estaciones y un Zenith Championship de 16 equipos.",
+          "Fichajes: precontratos, cláusulas de rescisión, parte de reventa y último día del mercado.",
+          "Lesiones, clubes que van por tus estrellas y ofertas de trabajo para ti.",
+          "Ahora en español, portugués, vietnamita, alemán y francés."
+        ],
+        "vi": [
+          "Bản cập nhật lớn:",
+          "10 tướng mới, nâng tổng số lên 35, mỗi vị trí bảy tướng.",
+          "Thế giới rộng hơn: 40 CLB, bốn giải đấu nước ngoài, tuyển trạch ở nước ngoài.",
+          "Một năm bốn mùa và Zenith Championship 16 đội.",
+          "Chuyển nhượng: thỏa thuận sơ bộ, phí giải phóng, chia từ lần bán, ngày cuối kỳ chuyển nhượng.",
+          "Chấn thương, CLB khác dòm ngó ngôi sao của bạn và gửi lời mời làm việc cho bạn.",
+          "Đã có tiếng Việt, cùng tiếng Bồ Đào Nha, Tây Ban Nha, Đức và Pháp."
+        ],
+        "de": [
+          "Das große Karriere-Update:",
+          "10 neue Champions: 35 insgesamt, sieben pro Rolle.",
+          "Eine größere Welt: 40 Vereine, vier Auslandsligen und Scouting im Ausland.",
+          "Ein Jahr in vier Jahreszeiten und eine Zenith Championship mit 16 Teams.",
+          "Transfers: Vorverträge, Ausstiegsklauseln, Verkaufsanteil, Deadline Day.",
+          "Verletzungen, Abwerbeversuche bei deinen Stars und Jobangebote für dich.",
+          "Jetzt auch auf Deutsch, Portugiesisch, Spanisch, Vietnamesisch und Französisch."
+        ],
+        "fr": [
+          "La grande mise à jour :",
+          "10 nouveaux champions : 35 au total, sept par rôle.",
+          "Un monde plus grand : 40 clubs, quatre ligues étrangères et un recrutement international.",
+          "Une année en quatre saisons et un Zenith Championship à 16 équipes.",
+          "Transferts : pré-accords, clauses libératoires, part de revente, dernier jour du mercato.",
+          "Blessures, tes stars convoitées et des offres d'emploi pour toi.",
+          "Désormais en français, portugais, espagnol, vietnamien et allemand."
+        ]
+      }
+    },
+    {
+      "id": "2.0.7",
+      "date": "2026-11-09",
+      "android": "2.0.7",
+      "ios": "1.0.2",
+      "notes": {
+        "en": [
+          "New: Scenarios! A ready-made start, a clear goal and medals to earn. The Great Escape is free.",
+          "Cloud save: your career is backed up to your Google Play Games account; continue on a new phone.",
+          "End-of-season Awards Night: MVP, Rookie of the Year, Coach of the Year and Team of the Season.",
+          "Trash talk your next opponent; see rivals' best champions in the draft (Analysis Room 5 or PRO).",
+          "Fixed the Academy list being hidden in the Gaming House."
+        ],
+        "tr": [
+          "Yeni: Senaryolar! Hazır başlangıç, net hedef, madalya. Büyük Kaçış ücretsiz.",
+          "Bulut kaydı: kariyerin Google Play Games hesabına yedeklenir, yeni telefonda kaldığın yerden devam et.",
+          "Sezon sonu Ödül Gecesi: MVP, Yılın Çaylağı, Yılın Koçu ve Sezonun Kadrosu.",
+          "Maç öncesi rakibe laf at; draft'ta rakiplerin en iyi şampiyonları (Analiz Odası 5 ya da PRO).",
+          "Oyun Evi'nde Akademi listesinin gizlenmesi düzeltildi."
+        ],
+        "id": [
+          "Baru: Skenario! Awal siap pakai, target jelas, dan medali. Pelarian Besar gratis.",
+          "Simpanan cloud: karier dicadangkan ke akun Google Play Games; lanjutkan di ponsel baru.",
+          "Malam Penghargaan akhir musim: MVP, Rookie Terbaik, Pelatih Terbaik, dan Tim Terbaik Musim.",
+          "Trash talk lawan sebelum laga; lihat champion terbaik lawan di draft (Ruang Analisis 5 atau PRO).",
+          "Perbaikan daftar Akademi yang tersembunyi di Gaming House."
+        ]
+      }
+    },
+    {
+      "id": "2.0.6",
+      "date": "2026-11-05",
+      "android": "2.0.6",
+      "ios": "1.0.1",
+      "notes": {
+        "en": [
+          "Scrims: play a weekly scrim from Training to build chemistry, morale and mastery and read your next rival's plan.",
+          "Legend Goals: rewarding goals and manager titles that keep going after you win every trophy.",
+          "Sell players: put them on the transfer list or sell now. New League > History tab.",
+          "Interface size and a new \"Lowest\" graphics option in Settings; player mastery in the draft.",
+          "Faster startup; fixed champions getting stuck and some crashes."
+        ],
+        "tr": [
+          "Hazırlık maçları: Antrenman'da haftada bir maç oyna; uyum, moral ve ustalık kazan, rakibin planını sez.",
+          "Efsane Hedefleri: kupaları topladıktan sonra da süren ödüllü hedefler ve menajer unvanları.",
+          "Oyuncu sat: transfer listesine koy ya da hemen sat. Yeni Lig > Tarihçe sekmesi.",
+          "Ayarlar'da arayüz boyutu ve yeni \"En düşük\" grafik kalitesi; draft'ta oyuncu ustalığı.",
+          "Oyun daha hızlı açılıyor; şampiyonların takılması ve bazı çökmeler düzeltildi."
+        ],
+        "id": [
+          "Scrim: mainkan scrim mingguan dari Latihan untuk chemistry, moral, dan mastery, serta baca rencana lawan berikutnya.",
+          "Target Legenda: target berhadiah dan gelar manajer yang berlanjut setelah semua trofi diraih.",
+          "Jual pemain: masukkan ke daftar transfer atau jual sekarang. Tab baru Liga > Sejarah.",
+          "Ukuran antarmuka dan grafis \"Terendah\" baru di Pengaturan; mastery pemain di draft.",
+          "Game terbuka lebih cepat; perbaikan champion tersangkut dan beberapa crash."
+        ]
+      }
+    },
+    {
+      "id": "2.0.5",
+      "date": "2026-11-04",
+      "android": "2.0.5",
+      "ios": null,
+      "notes": {
+        "en": [
+          "5 new champions: Khamsin, Cervina, Azuron, Kirra and Avelle! 3 bans per team and more detailed ability effects.",
+          "Now in Bahasa Indonesia! Switch languages any time in Settings.",
+          "A faster first match: shorter Key Moments, a Skip to Result button and a shorter tutorial.",
+          "Tournaments are now series (Bo3 / Bo5); Pro format in Settings: Bo3 league, Bo7 semis and finals!",
+          "The meta from day one: patch pop-ups, a META draft filter and an S/A/B/C tier list.",
+          "Stability improvements and bug fixes."
+        ],
+        "tr": [
+          "5 yeni şampiyon: Khamsin, Cervina, Azuron, Kirra ve Avelle! Draft'ta 3 yasak, daha ayrıntılı yetenek efektleri.",
+          "Oyun artık Endonezce! Dili Ayarlar'dan değiştirebilirsin.",
+          "İlk maç daha kısa: Önemli Anlar birkaç dakikada biter, Sonuca Atla düğmesi ve sadeleşen öğretici.",
+          "Turnuvalar artık seri (Bo3 / Bo5); Ayarlar'da Profesyonel format: ligde Bo3, finallerde Bo7!",
+          "Meta ilk günden görünür: yama duyurusu, META süzgeci ve S/A/B/C sıralaması.",
+          "Kararlılık iyileştirmeleri ve hata düzeltmeleri."
+        ],
+        "id": [
+          "5 champion baru: Khamsin, Cervina, Azuron, Kirra dan Avelle! 3 ban per tim dan efek skill lebih detail.",
+          "Kini dalam Bahasa Indonesia! Bahasa bisa diganti di Pengaturan.",
+          "Laga pertama lebih cepat: Momen Penting lebih singkat, tombol Lewati ke Hasil, dan tutorial lebih ringkas.",
+          "Turnamen kini seri (Bo3 / Bo5); format Pro di Pengaturan: liga Bo3, final Bo7!",
+          "Meta terlihat sejak hari pertama: pengumuman patch, filter META, dan tier list S/A/B/C.",
+          "Peningkatan stabilitas dan perbaikan bug."
+        ]
+      }
+    },
+    {
+      "id": "2.0.4",
+      "date": "2026-10-27",
+      "android": "2.0.4",
+      "ios": null,
+      "notes": {
+        "en": [
+          "5 new champions: Ophira, Hornak, Ilyra, Brumir and Maren! Every role now has 4 champions, and each team bans two in the draft.",
+          "Match balance: morale no longer snowballs into season-long losing streaks; the right counter-plan gives +3% performance.",
+          "Vesper stays in its pit and can't be hit for free from outside its reach. Vega is slightly stronger.",
+          "Changing the language now also translates your inbox, news, social feed and match names.",
+          "Fixed freezes and crashes at startup and exit."
+        ],
+        "tr": [
+          "5 yeni şampiyon: Ophira, Hornak, Ilyra, Brumir ve Maren! Her rolde 4 şampiyon; draft'ta her takım iki yasak yapıyor.",
+          "Maç dengesi: uzun yenilgi serilerini besleyen moral döngüsü yumuşatıldı; doğru karşı plan +%3 performans veriyor.",
+          "Vesper çukurundan ayrılmıyor, menzilinin dışından bedavaya vurulamıyor. Vega biraz güçlendi.",
+          "Dil değişince gelen kutusu, haberler, sosyal medya akışı ve maç adları da yeni dilde görünüyor.",
+          "Açılış ve kapanıştaki donma ve çökmeler düzeltildi."
+        ]
+      }
+    }
+  ]
+}

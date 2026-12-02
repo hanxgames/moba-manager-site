@@ -1,0 +1,272 @@
+---
+/**
+ * Genre page: what an esports manager game is, and where Moba Manager fits. Copy: src/i18n/<lang>/genre.json.
+ * Rules for this copy: no other game is named (one neutral mention of "football management games" as a genre),
+ * no claims about other products, no "best".
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/content/PageHero.astro';
+import Toc from '~/components/content/Toc.astro';
+import Shot from '~/components/content/Shot.astro';
+import RichText from '~/components/content/RichText.astro';
+import NextLinks from '~/components/content/NextLinks.astro';
+import { plainText } from '~/components/content/rich';
+import Icon from '~/components/ui/Icon.astro';
+import '~/components/content/content.css';
+import { strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+import { screen } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('compare');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'genre');
+const c = strings(lang, 'common');
+const s = t.sections;
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('compare', lang) },
+];
+
+const toc = [
+  { id: 'difference', label: s.difference.title },
+  { id: 'sports', label: s.sports.title },
+  { id: 'who', label: s.who.title },
+  { id: 'moba-manager', label: s.fit.title },
+];
+
+const fight = screen('fight', lang);
+---
+
+<BaseLayout lang={lang} page="compare" title={plainText(t.meta.title)} description={plainText(t.meta.description)} breadcrumbs={crumbs}>
+  <PageHero lang={lang} crumbs={crumbs} eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} bg="sunset">
+    <Toc label={t.toc.label} items={toc} variant="chips" class="hero-toc" />
+  </PageHero>
+
+  <div class="c-body">
+    <div class="container c-article">
+      <section id="difference" class="c-section" aria-labelledby="difference-title">
+        <h2 id="difference-title" class="display c-h2">{s.difference.title}</h2>
+        <div class="c-prose">
+          {s.difference.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+        </div>
+        <div class="c-table-wrap">
+          <table class="c-table versus">
+            <thead>
+              <tr>
+                <th scope="col">{s.difference.compare.playing}</th>
+                <th scope="col">{s.difference.compare.managing}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                s.difference.compare.rows.map((row) => (
+                  <tr>
+                    <td>{plainText(row.playing)}</td>
+                    <td class="ours">{plainText(row.managing)}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="sports" class="c-section" aria-labelledby="sports-title">
+        <h2 id="sports-title" class="display c-h2">{s.sports.title}</h2>
+        <div class="c-cards c-cards--2 split">
+          <div class="panel c-card">
+            {s.sports.paragraphs.map((p) => <RichText text={p} lang={lang} class="lead" />)}
+            <ul class="marks" role="list">
+              {
+                s.sports.carries.map((p) => (
+                  <li>
+                    <Icon name="check" size={20} class="mark yes" />
+                    <RichText as="span" text={p} lang={lang} />
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+          <div class="panel c-card">
+            <p class="lead">{s.sports.differentIntro}</p>
+            <ul class="marks" role="list">
+              {
+                s.sports.different.map((p) => (
+                  <li>
+                    <Icon name="swap" size={20} class="mark diff" />
+                    <RichText as="span" text={p} lang={lang} />
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="who" class="c-section" aria-labelledby="who-title">
+        <h2 id="who-title" class="display c-h2">{s.who.title}</h2>
+        <ul class="c-cards c-cards--2 who" role="list">
+          {
+            s.who.list.map((p, i) => (
+              <li class="panel c-card who-card">
+                <Icon name={(['controller', 'clipboard', 'trophy', 'broadcast'] as const)[i % 4]} size={26} class="who-icon" />
+                <RichText as="span" text={p} lang={lang} />
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section id="moba-manager" class="c-section" aria-labelledby="fit-title">
+        <h2 id="fit-title" class="display c-h2">{s.fit.title}</h2>
+        <div class="fit">
+          <div class="c-prose">
+            {s.fit.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          {fight && <Shot src={fight} alt={s.fit.imageAlt} />}
+        </div>
+        <div class="c-table-wrap">
+          <table class="c-table does">
+            <caption>{s.fit.tableCaption}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{s.fit.colFeature}</th>
+                <th scope="col">{s.fit.colAnswer}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                s.fit.rows.map((row) => (
+                  <tr>
+                    <th scope="row">{plainText(row.feature)}</th>
+                    <td>
+                      <span class:list={['c-verdict', row.answer === 'yes' ? 'c-verdict--yes' : 'c-verdict--no']}>
+                        <Icon name={row.answer === 'yes' ? 'check' : 'ban'} size={16} />
+                        {row.answer === 'yes' ? s.fit.yes : s.fit.no}
+                      </span>
+                      <RichText as="span" text={row.note} lang={lang} />
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <NextLinks
+        lang={lang}
+        title={t.next.title}
+        text={t.next.text}
+        links={[
+          { href: pageUrl('guide', lang), label: c.nav.guide },
+          { href: pageUrl('features', lang), label: c.nav.features },
+          { href: pageUrl('champions', lang), label: c.nav.champions },
+          { href: pageUrl('faq', lang), label: c.nav.faq },
+        ]}
+      />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hero-toc {
+    margin-top: 10px;
+  }
+
+  .hero-toc :global(.toc-label) {
+    display: none;
+  }
+
+  .versus td {
+    width: 50%;
+  }
+
+  .versus .ours {
+    color: var(--text);
+    background: rgb(255 201 74 / 0.06);
+  }
+
+  .split .lead,
+  .split :global(.lead) {
+    margin-bottom: 12px;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .marks {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .marks li {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+    color: var(--text-muted);
+  }
+
+  .marks :global(.mark) {
+    margin-top: 2px;
+  }
+
+  .marks :global(.yes) {
+    color: var(--green);
+  }
+
+  .marks :global(.diff) {
+    color: var(--gold-300);
+  }
+
+  .who-card {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    color: var(--text);
+  }
+
+  .who-card :global(.who-icon) {
+    color: var(--gold-300);
+  }
+
+  .fit {
+    display: grid;
+    gap: 24px;
+  }
+
+  .does th[scope='row'] {
+    width: 36%;
+  }
+
+  @media (min-width: 960px) {
+    .fit {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: 599px) {
+    .c-table th,
+    .c-table td {
+      padding: 10px 12px;
+    }
+
+    .does th[scope='row'] {
+      width: 40%;
+    }
+
+    .c-verdict {
+      display: flex;
+      width: max-content;
+      margin: 0 0 6px;
+    }
+  }
+</style>

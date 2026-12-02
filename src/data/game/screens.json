@@ -1,0 +1,785 @@
+{
+  "generated": "2026-12-02",
+  "scenes": [
+    "fight",
+    "draft",
+    "hub",
+    "plan",
+    "social",
+    "signing",
+    "trophy",
+    "drawer"
+  ],
+  "screens": {
+    "en": {
+      "fight": {
+        "path": "screens/en/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_17_66.0s.png",
+        "how": "pick `en/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/en/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/en/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/en/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/en/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/en/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/en/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `en/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/en/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_02_36.0s.png",
+        "how": "pick `en/2560x1440/drawer`"
+      }
+    },
+    "tr": {
+      "fight": {
+        "path": "screens/tr/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight9/shot_09_42.0s.png",
+        "how": "pick `tr/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/tr/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/tr/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/tr/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/tr/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/tr/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/tr/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `tr/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/tr/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_07_51.0s.png",
+        "how": "pick `tr/2560x1440/drawer`"
+      }
+    },
+    "id": {
+      "fight": {
+        "path": "screens/id/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_10_45.0s.png",
+        "how": "pick `id/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/id/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/id/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/id/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/id/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/id/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/id/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_02_03.5s.png",
+        "how": "pick `*/*/trophy`"
+      },
+      "drawer": {
+        "path": "screens/id/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_01_33.0s.png",
+        "how": "pick `id/2560x1440/drawer`"
+      }
+    },
+    "pt": {
+      "fight": {
+        "path": "screens/pt/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight9/shot_14_57.0s.png",
+        "how": "pick `pt/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/pt/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/pt/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/pt/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/pt/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/pt/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/pt/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `pt/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/pt/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_07_51.0s.png",
+        "how": "pick `pt/2560x1440/drawer`"
+      }
+    },
+    "es": {
+      "fight": {
+        "path": "screens/es/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_11_48.0s.png",
+        "how": "pick `es/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/es/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/es/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/es/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/es/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/es/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/es/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `es/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/es/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_01_33.0s.png",
+        "how": "pick `es/2560x1440/drawer`"
+      }
+    },
+    "vi": {
+      "fight": {
+        "path": "screens/vi/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_15_60.0s.png",
+        "how": "pick `vi/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/vi/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/vi/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/vi/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/vi/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/vi/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/vi/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `vi/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/vi/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_05_45.0s.png",
+        "how": "pick `vi/2560x1440/drawer`"
+      }
+    },
+    "de": {
+      "fight": {
+        "path": "screens/de/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_20_75.0s.png",
+        "how": "pick `de/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/de/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/de/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/de/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/de/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/de/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/de/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `de/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/de/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_01_33.0s.png",
+        "how": "pick `de/2560x1440/drawer`"
+      }
+    },
+    "fr": {
+      "fight": {
+        "path": "screens/fr/fight.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "fight/shot_11_48.0s.png",
+        "how": "pick `fr/2560x1440/fight`"
+      },
+      "draft": {
+        "path": "screens/fr/draft.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "draft/shot_02_09.0s.png",
+        "how": "pick `*/*/draft`"
+      },
+      "hub": {
+        "path": "screens/fr/hub.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "hub/shot_02_06.0s.png",
+        "how": "pick `*/*/hub`"
+      },
+      "plan": {
+        "path": "screens/fr/plan.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "plan/shot_02_09.0s.png",
+        "how": "pick `*/*/plan`"
+      },
+      "social": {
+        "path": "screens/fr/social.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "social/shot_02_06.0s.png",
+        "how": "pick `*/*/social`"
+      },
+      "signing": {
+        "path": "screens/fr/signing.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "signing/shot_02_04.5s.png",
+        "how": "pick `*/*/signing`"
+      },
+      "trophy": {
+        "path": "screens/fr/trophy.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "trophy/shot_03_05.0s.png",
+        "how": "pick `fr/2560x1440/trophy`"
+      },
+      "drawer": {
+        "path": "screens/fr/drawer.jpg",
+        "width": 1920,
+        "height": 1080,
+        "source": "drawer/shot_03_39.0s.png",
+        "how": "pick `fr/2560x1440/drawer`"
+      }
+    }
+  },
+  "seq": {
+    "en": [
+      {
+        "path": "screens/en/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_02_21.0s.png"
+      },
+      {
+        "path": "screens/en/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_04_27.0s.png"
+      },
+      {
+        "path": "screens/en/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_08_39.0s.png"
+      },
+      {
+        "path": "screens/en/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_11_48.0s.png"
+      },
+      {
+        "path": "screens/en/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_18_69.0s.png"
+      },
+      {
+        "path": "screens/en/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_21_78.0s.png"
+      }
+    ],
+    "tr": [
+      {
+        "path": "screens/tr/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_01_18.0s.png"
+      },
+      {
+        "path": "screens/tr/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_06_33.0s.png"
+      },
+      {
+        "path": "screens/tr/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_09_42.0s.png"
+      },
+      {
+        "path": "screens/tr/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_13_54.0s.png"
+      },
+      {
+        "path": "screens/tr/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_18_69.0s.png"
+      },
+      {
+        "path": "screens/tr/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_20_75.0s.png"
+      }
+    ],
+    "id": [
+      {
+        "path": "screens/id/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_02_21.0s.png"
+      },
+      {
+        "path": "screens/id/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_03_24.0s.png"
+      },
+      {
+        "path": "screens/id/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_12_51.0s.png"
+      },
+      {
+        "path": "screens/id/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_13_54.0s.png"
+      },
+      {
+        "path": "screens/id/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_17_66.0s.png"
+      },
+      {
+        "path": "screens/id/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_20_75.0s.png"
+      }
+    ],
+    "pt": [
+      {
+        "path": "screens/pt/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_02_21.0s.png"
+      },
+      {
+        "path": "screens/pt/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_08_39.0s.png"
+      },
+      {
+        "path": "screens/pt/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_11_48.0s.png"
+      },
+      {
+        "path": "screens/pt/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_14_57.0s.png"
+      },
+      {
+        "path": "screens/pt/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_17_66.0s.png"
+      },
+      {
+        "path": "screens/pt/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_20_75.0s.png"
+      }
+    ],
+    "es": [
+      {
+        "path": "screens/es/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_02_21.0s.png"
+      },
+      {
+        "path": "screens/es/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_04_27.0s.png"
+      },
+      {
+        "path": "screens/es/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_10_45.0s.png"
+      },
+      {
+        "path": "screens/es/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_13_54.0s.png"
+      },
+      {
+        "path": "screens/es/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_16_63.0s.png"
+      },
+      {
+        "path": "screens/es/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_21_78.0s.png"
+      }
+    ],
+    "vi": [
+      {
+        "path": "screens/vi/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_01_18.0s.png"
+      },
+      {
+        "path": "screens/vi/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_04_27.0s.png"
+      },
+      {
+        "path": "screens/vi/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_07_36.0s.png"
+      },
+      {
+        "path": "screens/vi/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_11_48.0s.png"
+      },
+      {
+        "path": "screens/vi/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_12_51.0s.png"
+      },
+      {
+        "path": "screens/vi/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_17_66.0s.png"
+      }
+    ],
+    "de": [
+      {
+        "path": "screens/de/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_01_18.0s.png"
+      },
+      {
+        "path": "screens/de/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_07_36.0s.png"
+      },
+      {
+        "path": "screens/de/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_10_45.0s.png"
+      },
+      {
+        "path": "screens/de/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_12_51.0s.png"
+      },
+      {
+        "path": "screens/de/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_15_60.0s.png"
+      },
+      {
+        "path": "screens/de/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_16_63.0s.png"
+      }
+    ],
+    "fr": [
+      {
+        "path": "screens/fr/seq/01.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_01_18.0s.png"
+      },
+      {
+        "path": "screens/fr/seq/02.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_09_42.0s.png"
+      },
+      {
+        "path": "screens/fr/seq/03.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_10_45.0s.png"
+      },
+      {
+        "path": "screens/fr/seq/04.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_13_54.0s.png"
+      },
+      {
+        "path": "screens/fr/seq/05.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_17_66.0s.png"
+      },
+      {
+        "path": "screens/fr/seq/06.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "fight9/shot_18_69.0s.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Online League: coach against real managers | {game}",
+    "description": "The Online League in {gameFull}: create a league with friends or join the daily Official League, give your orders and read the match report.",
+    "heading": "Online League"
+  },
+  "hero": {
+    "eyebrow": "Online mode",
+    "title": "Online League",
+    "intro": [
+      "The Online League is the online mode of {gameFull}. You run a club against real managers in a league of 8 or 10 clubs. Matches are played on the server every evening: you prepare the team, give your orders and read the match report.",
+      "It is separate from your career. You get a new club for each league, and nothing from your career, PRO included, carries over."
+    ],
+    "chips": ["Free to join", "8 or 10 clubs", "Matches every evening", "No chat"],
+    "imageAlt": "In-game art of the Zenith arena, lit up for a match"
+  },
+  "how": {
+    "title": "How a league runs",
+    "steps": [
+      {
+        "title": "Create a league or join one",
+        "text": [
+          "Create a league with friends: pick its name, its rules and the match time, then share the six-character invite code. Friends join with the code, and the AI runs any empty clubs, so the league can start before it is full.",
+          "Or join the Official League. In each of three regions (Europe, Asia and the Americas) a new one starts every evening, at a time the game shows in your own time zone: free, open to everyone, 8 clubs over 9 days."
+        ]
+      },
+      {
+        "title": "Pick the format",
+        "text": [
+          "A friends' league has 8 or 10 clubs and plays a single or a double round robin. The top four go to the semi-finals, then the final. Match times are shown in each manager's own time zone."
+        ]
+      },
+      {
+        "title": "Give your orders",
+        "text": [
+          "Before each match day you set your orders in five steps: study the rival, pick the starting five, fill in the ban list and the pick list for the draft, choose the game plan and, if you like, send the team to bootcamp.",
+          "Orders can be changed until 10 minutes before the match. If you give no new orders, your last ones are used; with none at all, your coach prepares like the AI."
+        ]
+      },
+      {
+        "title": "The server plays the match",
+        "text": [
+          "At the league's match time the server plays every match, whether you are online or not. The draft runs step by step from both managers' orders, and the result comes from squad strength, champion mastery, counters and combos in the draft, the game plan and team chemistry."
+        ]
+      },
+      {
+        "title": "Read the match report",
+        "text": [
+          "Next time you open the game, the report shows the result, your pre-match win chance and how many points each factor added: the draft, the squad lane by lane, mastery, the plan and chemistry."
+        ]
+      },
+      {
+        "title": "Between match days",
+        "text": [
+          "Train your players, play scrims against clubs from your league (they don't count in the standings), upgrade your staff, and buy and sell players with the other managers. The market closes 10 minutes before each match. The league winner takes a trophy to their trophy cabinet."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "League lengths",
+    "caption": "How many days a friends' league takes, semi-finals and final included",
+    "clubs": "Clubs",
+    "single": "Single round robin",
+    "double": "Double round robin",
+    "days": "{n} days",
+    "official": "The Official League always has 8 clubs and a single round robin: 9 days."
+  },
+  "coins": {
+    "title": "How coins work",
+    "intro": "Coins are the Online League's own currency. They stay in your online account; your career and PRO have no effect on them.",
+    "items": [
+      {
+        "title": "Getting started",
+        "text": "Link your account and you get a starter gift of coins, once per account. Your first league is free with a linked account, the Official League is always free, and creating more leagues costs coins."
+      },
+      {
+        "title": "Earning coins",
+        "text": "Invite friends: once a friend links their account and gives orders on three different days, you both get coins. You can also watch an optional ad for coins a few times a day, and give orders on at least two different days of an Official League to earn a placement reward."
+      },
+      {
+        "title": "Spending coins",
+        "text": "Coins pay transfer fees and optional boosts: a bootcamp that lifts your team for one match, closed doors that keep the rival's analyst from reading your plans that day, extra scrims and skipping training time. Bootcamps and closed doors have a limit per league."
+      },
+      {
+        "title": "Fair leagues",
+        "text": "When you create a league, you can switch any boost off for everyone in it. The setting locks when the league starts."
+      },
+      {
+        "title": "Buying coins",
+        "text": "Coin packs are on sale in the game's shop. Buying them is optional."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Safety",
+    "items": [
+      { "title": "No chat", "text": "There is no chat in the Online League, so managers can't message each other." },
+      { "title": "Name filter", "text": "A filter blocks offensive names." },
+      { "title": "Report", "text": "Report a manager or a league from the game. Reports are reviewed." },
+      { "title": "Block", "text": "Block any manager. Their name and the names of leagues they created are hidden on your device; undo it in Profile > Blocked." }
+    ]
+  },
+  "needs": {
+    "title": "What you need",
+    "items": [
+      "An internet connection. The career plays offline; the Online League does not.",
+      "An up-to-date version of the game.",
+      "An online profile with the manager name rivals will see.",
+      "Recommended: link the game to Google Play Games on Android or Game Center on iOS. Linking brings the starter gift and keeps your leagues and coins on a new phone or after reinstalling.",
+      "Optional: match notifications remind you to give orders before the match and tell you about results and transfer offers. You can turn them off in Settings at any time."
+    ]
+  },
+  "cta": {
+    "title": "Start your first league",
+    "text": "{game} is free on iOS and Android. Create a league with friends or join tonight's Official League."
+  },
+  "more": {
+    "features": "All features",
+    "champions": "The {champions} champions"
+  }
+}

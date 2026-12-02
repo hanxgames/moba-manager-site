@@ -1,0 +1,58 @@
+{
+  "skipLink": "Chuyển đến nội dung",
+  "nav": {
+    "label": "Điều hướng chính",
+    "menu": "Menu",
+    "home": "Trang chủ",
+    "features": "Tính năng",
+    "champions": "Tướng",
+    "onlineLeague": "Giải Online",
+    "guide": "Hướng dẫn",
+    "news": "Tin tức",
+    "faq": "Hỏi đáp",
+    "compare": "Game quản lý esports",
+    "press": "Bộ tư liệu báo chí"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "Trang chủ {game}",
+  "playFree": "Chơi miễn phí",
+  "language": {
+    "label": "Ngôn ngữ",
+    "choose": "Chọn ngôn ngữ"
+  },
+  "stores": {
+    "label": "Tải {game}",
+    "appStore": "Tải về từ App Store",
+    "googlePlay": "Tải trên Google Play"
+  },
+  "download": {
+    "eyebrow": "Miễn phí trên iOS và Android",
+    "title": "Ngồi vào ghế HLV",
+    "text": "Tải {gameFull}, ký hợp đồng đầu tiên và xây dựng một đội tuyển thắng ngay từ khâu cấm chọn. Toàn bộ sự nghiệp chơi được offline."
+  },
+  "footer": {
+    "about": "{gameFull} là game quản lý esports MOBA dành cho iOS và Android của {developer}.",
+    "game": "Game",
+    "learn": "Tìm hiểu",
+    "studio": "Studio",
+    "contact": "Liên hệ",
+    "privacy": "Chính sách quyền riêng tư",
+    "follow": "Theo dõi",
+    "languages": "Ngôn ngữ",
+    "madeBy": "Phát triển bởi",
+    "copyright": "© {year} {developer}. Bảo lưu mọi quyền."
+  },
+  "breadcrumb": {
+    "label": "Đường dẫn",
+    "home": "Trang chủ"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang | {game}",
+    "description": "Trang này không tồn tại. Hãy quay về trang chủ {gameFull}.",
+    "eyebrow": "404",
+    "heading": "Trang này không có trên bản đồ",
+    "text": "Địa chỉ có thể đã thay đổi, hoặc trang chưa từng tồn tại. Hãy bắt đầu lại từ trang chủ.",
+    "home": "Về trang chủ",
+    "otherLanguages": "Trang chủ bằng các ngôn ngữ khác"
+  }
+}

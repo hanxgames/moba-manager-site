@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Los {champions} campeones por rol | Guía de campeones de {game}",
+    "description": "Los {champions} campeones de {gameFull} por rol, con clase, curva de poder, pasiva y cuatro habilidades. Tú los eliges; tus jugadores los juegan.",
+    "heading": "Campeones"
+  },
+  "index": {
+    "eyebrow": "Guía de campeones",
+    "title": "Los {champions} campeones",
+    "intro": [
+      "En {gameFull} los campeones se eligen en el draft, no se juegan. Tú eres el entrenador: antes de cada partida baneas las amenazas y eliges cinco campeones para tus cinco jugadores, y ellos los llevan a una partida 5v5 en 3D. Tú nunca controlas a un campeón.",
+      "Hay {champions} campeones, {championsPerRole} por cada uno de los {roles} roles: Top, Jungla, Mid, ADC (el rol de tirador) y Soporte. Cada uno tiene una clase, una curva de poder (más fuerte al inicio, equilibrada o más fuerte al final) y un kit con una pasiva y cuatro habilidades, la última de las cuales es la definitiva.",
+      "{flexChampions} de ellos son campeones flex. Un campeón flex se puede elegir en el draft para cualquiera de dos roles, y en la partida juega el rol del jugador para el que lo eliges. Los campeones flex aparecen en su rol principal y se nombran de nuevo en el segundo."
+    ],
+    "filterLabel": "Mostrar campeones por rol",
+    "allRoles": "Todos los roles",
+    "count": "{count} campeones",
+    "alsoPlays": "Campeones flex que también pueden jugar como {role}:",
+    "flex": "Flex",
+    "flexTitle": "Flex: {role} y {role2}",
+    "showing": "Mostrando campeones de {role}",
+    "showingAll": "Mostrando los {champions} campeones",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | Campeón de {game}",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Campeón",
+    "artAlt": "Arte principal de {name}, {title}",
+    "facts": "Datos del campeón",
+    "role": "Rol",
+    "roles": "Roles",
+    "class": "Clase",
+    "curve": "Curva de poder",
+    "flex": "Flex",
+    "melee": "Cuerpo a cuerpo",
+    "ranged": "A distancia",
+    "attack": "Ataque",
+    "abilitiesTitle": "Habilidades",
+    "abilitiesIntro": "{name} tiene una pasiva y cuatro habilidades. Los enfriamientos son los que se muestran en la carta del campeón en el juego.",
+    "passive": "Pasiva",
+    "ultimate": "Definitiva",
+    "keyLabel": "Tecla",
+    "cooldown": "Enfriamiento",
+    "seconds": "{n} s",
+    "secondsLong": "{n} segundos",
+    "iconAlt": "Ícono de {ability}",
+    "draftTitle": "{name} en el draft",
+    "draft": {
+      "single": {
+        "melee": "{name} es un campeón de clase {class} que pelea cuerpo a cuerpo en el rol de {role}.",
+        "ranged": "{name} es un campeón de clase {class} que pelea a distancia en el rol de {role}."
+      },
+      "flex": {
+        "melee": "{name} es un campeón flex: de clase {class}, pelea cuerpo a cuerpo y se puede elegir en el draft como {role} o como {role2}. En la partida, {name} juega el rol del jugador para el que lo eliges.",
+        "ranged": "{name} es un campeón flex: de clase {class}, pelea a distancia y se puede elegir en el draft como {role} o como {role2}. En la partida, {name} juega el rol del jugador para el que lo eliges."
+      },
+      "curve": {
+        "early": "{name} es más fuerte al inicio de la partida. El plan de juego Presión Inicial favorece a campeones de early game como {name}; Escalado en Late Game les juega en contra.",
+        "mid": "{name} tiene una curva de poder equilibrada. El plan de juego Control de Objetivos favorece a campeones equilibrados como {name}.",
+        "late": "{name} se vuelve más fuerte a medida que avanza la partida. El plan de juego Escalado en Late Game favorece a campeones de late game como {name}; Presión Inicial les juega en contra."
+      },
+      "botLane": {
+        "adc": "Con el plan Foco en Línea Inferior, combina a {name} con un soporte cuya curva de poder también sea {curve}, o con un soporte equilibrado.",
+        "adcBalanced": "Con el plan Foco en Línea Inferior, combina a {name} con un soporte equilibrado.",
+        "support": "Con el plan Foco en Línea Inferior, combina a {name} con un ADC cuya curva de poder también sea {curve}.",
+        "supportBalanced": "Con el plan Foco en Línea Inferior, un soporte equilibrado como {name} va bien con cualquier ADC."
+      },
+      "practice": "En el juego, abre a {name} en la página de Campeones y toca VER para ver las habilidades, los counters y los combos en vivo en el Campo de Pruebas."
+    },
+    "sameRole": "Otros campeones de {role}",
+    "sameRoleFlex": "flex",
+    "pager": "Más campeones",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "all": "Los {champions} campeones",
+    "cta": {
+      "title": "Elige a {name} en el draft de {game}",
+      "text": "Gratis en iOS y Android. Elige a {name}, define el plan y mira la partida en 3D."
+    },
+    "model": {
+      "open": "Ver en 3D",
+      "note": "Carga un modelo 3D interactivo.",
+      "loading": "Cargando el modelo 3D…",
+      "error": "No se pudo cargar el modelo 3D. Revisa tu conexión e inténtalo de nuevo.",
+      "close": "Cerrar la vista 3D",
+      "label": "Modelo 3D de {name}",
+      "alt": "Modelo 3D de {name}, {title}. Arrástralo para girarlo; desplázate o pellizca para hacer zoom.",
+      "hint": "Arrastra para girar · desplázate o pellizca para hacer zoom",
+      "ultimate": "Reproducir la definitiva",
+      "rotate": "Giro automático"
+    }
+  }
+}

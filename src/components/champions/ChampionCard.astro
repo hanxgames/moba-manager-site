@@ -1,0 +1,189 @@
+---
+/**
+ * One champion as a link card: portrait, name, title, role chip(s) and class. Used by the champions index and by the
+ * "other champions of this role" lists on champion pages. All text comes from src/data/game/champions.json.
+ */
+import { Image } from 'astro:assets';
+import { fmt, type Lang } from '~/i18n';
+import { pageUrl } from '~/i18n/routes';
+import { championPortrait, label, loc, type Champion } from '~/lib/game';
+import { championsCopy } from './copy';
+
+interface Props {
+  lang: Lang;
+  champion: Champion;
+  /** Smaller card without the class line (related lists). */
+  compact?: boolean;
+  /** Heading level of the name inside the card, for a correct outline. */
+  headingLevel?: 'h3' | 'h4' | 'p';
+}
+
+const { lang, champion: c, compact = false, headingLevel = 'h3' } = Astro.props;
+const t = championsCopy(lang).index;
+const img = championPortrait(c.slug);
+const href = pageUrl('champion', lang, { slug: c.slug });
+const title = loc(c.title, lang);
+const roles = c.roles.map((r) => ({ key: r, text: label('roles', r, lang) }));
+const flex = roles.length > 1;
+const Name = headingLevel;
+---
+
+<a class:list={['card', { compact }]} href={href} style={`--champ:${c.color}`}>
+  <span class="art">
+    {
+      img && (
+        <Image
+          src={img}
+          alt={fmt(t.portraitAlt, { name: c.name, title })}
+          width={256}
+          height={256}
+          widths={compact ? [96, 160] : [160, 256]}
+          sizes={compact ? '(min-width: 900px) 120px, 28vw' : '(min-width: 1100px) 220px, (min-width: 700px) 22vw, 44vw'}
+          loading="lazy"
+          decoding="async"
+        />
+      )
+    }
+    {flex && <span class="flex-tag" title={fmt(t.flexTitle, { role: roles[0].text, role2: roles[1].text })}>{t.flex}</span>}
+  </span>
+  <div class="meta">
+    <Name class="name">{c.name}</Name>
+    {!compact && <span class="sub">{title}</span>}
+    <span class="chips">
+      {roles.map((r, i) => <span class:list={['chip', { main: i === 0 }]}>{r.text}</span>)}
+      {!compact && <span class="cls">{label('classes', c.class, lang)}</span>}
+    </span>
+  </div>
+</a>
+
+<style>
+  .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius-m);
+    background: var(--panel-bg);
+    color: var(--text);
+    text-decoration: none;
+    box-shadow: var(--shadow-deep);
+    transition:
+      transform 0.25s var(--ease-out),
+      box-shadow 0.25s var(--ease-out);
+  }
+
+  .card:hover,
+  .card:focus-visible {
+    color: var(--text);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-deep), 0 0 0 2px var(--gold-400);
+  }
+
+  .art {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--champ) 55%, transparent), transparent 70%),
+      var(--navy-800);
+    border-bottom: 2px solid var(--gold-500);
+  }
+
+  .art :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s var(--ease-out);
+  }
+
+  .card:hover .art :global(img) {
+    transform: scale(1.05);
+  }
+
+  .flex-tag {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    padding: 2px 7px 1px;
+    border-radius: 4px;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.4);
+  }
+
+  .meta {
+    display: grid;
+    gap: 3px;
+    padding: 10px 12px 12px;
+  }
+
+  .name {
+    margin: 0;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.4rem;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .sub {
+    color: var(--gold-300);
+    font-size: 0.86rem;
+    line-height: 1.3;
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    margin-top: 4px;
+  }
+
+  .chip {
+    padding: 1px 7px;
+    border: 1px solid rgb(255 255 255 / 0.22);
+    border-radius: 4px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .chip.main {
+    border-color: rgb(255 201 74 / 0.7);
+    color: var(--gold-200);
+  }
+
+  .cls {
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .compact .meta {
+    padding: 8px 9px 10px;
+  }
+
+  .compact .name {
+    font-size: 1.1rem;
+  }
+
+  .compact .flex-tag {
+    font-size: 0.68rem;
+    padding: 1px 5px 0;
+  }
+</style>

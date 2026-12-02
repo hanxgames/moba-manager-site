@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Moba Manager: Espor Menajeri | Mobil E-spor Menajerlik Oyunu",
+    "description": "Moba Manager, iOS ve Android için ücretsiz e-spor menajerlik oyunu. MOBA takımını kur, draftı kazan, 5v5 maçları 3D izle. Geliştirici: HanX Games.",
+    "gameDescription": "{gameFull}, bir MOBA e-spor menajerlik oyunudur. Profesyonel bir takımın koçusun: kadroyu kurar, draftı kazanır ve kararları verirsin, ardından her 5v5 maçı 3D olarak canlı yayın gibi izlersin. Şampiyonları asla sen oynamazsın.",
+    "genre": ["E-spor menajerliği", "Spor yönetimi", "Strateji", "Simülasyon"]
+  },
+  "hero": {
+    "eyebrow": "MOBA e-spor menajerlik oyunu",
+    "titleStart": "Kendi",
+    "titleAccent": "MOBA e-spor takımını yönet",
+    "sentence": "Kadroyu kur, draftı kazan ve kararları ver; ardından her 5v5 maçı 3D olarak canlı yayın gibi izle.",
+    "chips": {
+      "free": "Oynaması ücretsiz",
+      "platforms": "iOS ve Android",
+      "modes": "Kariyer ve Online Lig",
+      "languages": "{languages} dil"
+    },
+    "phoneLabel": "Oyundan ekranlar",
+    "screens": {
+      "fight": "Moba Manager'da 3D bir 5v5 maç: skor çubuğu, kazanma şansı çubuğu ve canlı mini harita",
+      "draft": "İki takımın seçimlerini ve yasaklarını gösteren seçim ve yasaklama draft ekranı",
+      "hub": "Maçlar arasındaki Karargâh ekranı: sıradaki maç ve kulübün menüleri",
+      "plan": "Oyun planını ve duruşu seçtiğin maç öncesi taktik ekranı"
+    },
+    "cards": {
+      "morale": "Takım morali",
+      "moraleValue": "Yüksek",
+      "winChance": "Kazanma şansı",
+      "winChanceValue": "%64",
+      "yourPick": "Senin seçimin"
+    }
+  },
+  "ticker": {
+    "label": "Son dakika",
+    "items": [
+      "Online Lig yayında: arkadaşlarınla bir lig kur ya da her gün açılan Resmî Lig'e katıl",
+      "Maskeli Balo beş esnek şampiyon ve Draft 2.0 getiriyor",
+      "Artık {champions} şampiyon var, her rolde {championsPerRole}",
+      "Koridor Önceliği: takımını üst, orta ya da alt koridora gönder",
+      "Deneme Sahası: istediğin şampiyonun yeteneklerini, karşı hamlelerini ve kombolarını canlı izle",
+      "2.1.1 sürümünde yeni: Ayarlar'dan geliştiriciye geri bildirim gönder, yanıtı oyunda oku",
+      "Kariyer Kuralları: Standart, Zorlu ya da Acımasız zorlukta oyna ya da Rising League'de Sıfırdan Başla",
+      "Zirve Baskısı: Apex League'i ya da Zenith'i kazandığında rakip koçlar en sevdiğin plana karşı hazırlanmaya başlar"
+    ]
+  },
+  "about": {
+    "title": "Moba Manager nedir?",
+    "paragraphs": [
+      "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir e-spor menajerlik oyunudur. Profesyonel bir MOBA takımının koçusun: kadroyu kurar, draftı yönetir, taktikleri belirler ve maç sırasında kararları verirsin. Ardından her 5v5 maç 3D olarak canlı yayın gibi oynanır.",
+      "Şampiyonları sen oynamazsın. Nişan alma ve refleks oyunu yok: sonuç, futbol menajerlik oyunlarında olduğu gibi, maçtan önceki ve maç sırasındaki kararlarından çıkar. Bir yıl {seasonsPerYear} mevsimden oluşur, Kış Dönemi'nden Zenith Championship'e kadar. Dünyada {regions} bölgede {clubs} kulüp var ve tüm kariyer internetsiz oynanabilir.",
+      "{game}, mekanikten çok strateji ve takım yönetimini seven MOBA severler için. Reklamlarla ücretsiz oynanır; isteğe bağlı, tek seferlik PRO satın alımı reklamları kaldırır. Gacha yok, kasa açma yok."
+    ],
+    "factsTitle": "Oyun bilgileri",
+    "facts": {
+      "genre": { "label": "Tür", "value": "E-spor menajerlik oyunu: MOBA takım yönetimi, strateji ve simülasyon" },
+      "platforms": { "label": "Platformlar", "value": "iOS (App Store) ve Android (Google Play), yatay modda oynanır" },
+      "price": { "label": "Fiyat", "value": "Reklamlarla ücretsiz; isteğe bağlı, tek seferlik PRO satın alımı reklamları kaldırır" },
+      "modes": { "label": "Modlar", "value": "Kariyer, Online Lig ve Senaryolar" },
+      "languages": { "label": "Diller", "value": "{languages}: Türkçe, İngilizce, Endonezce, Brezilya Portekizcesi, İspanyolca, Vietnamca, Almanca ve Fransızca" },
+      "developer": { "label": "Geliştirici", "value": "{developer}" },
+      "released": { "label": "İlk yayın", "value": "Android: {android} · iOS: {ios}" },
+      "offline": { "label": "İnternetsiz oyun", "value": "Evet, tüm kariyer. Online Lig, bulut kaydı, reklamlar ve satın alımlar için internet bağlantısı gerekir." }
+    }
+  },
+  "features": {
+    "eyebrow": "Nasıl oynanır",
+    "title": "Her kararın sana ait olduğu bir e-spor menajerlik oyunu",
+    "intro": "Draft'tan Online Lig'e kadar işin beş yönü. Koçluk sende; oyunu oyuncular oynar.",
+    "more": "Daha fazla bilgi",
+    "rows": {
+      "draft": {
+        "title": "Yasaklamalı draft",
+        "text": [
+          "Her maç seçim ve yasaklama draftıyla başlar. Her takım varsayılan olarak {bansDefault} şampiyon yasaklar; Ayarlar'dan açarsan {bansOption} şampiyon yasaklar.",
+          "Draft 2.0'da esnek şampiyonlar iki rolde oynayabilir, şampiyon kartları kombo ve karşı hamle göstergeleri sunar, rakip menajer de draftı senin seçimlerine göre yapar."
+        ],
+        "imageAlt": "Moba Manager'da draft ekranı: seçimler, yasaklar ve şampiyon havuzu",
+        "cards": {
+          "bans": "Yasak",
+          "banned": "Yasaklandı",
+          "counter": "Karşı seçim",
+          "counterValue": "Rakibin Orta rolüne karşı güçlü"
+        }
+      },
+      "tactics": {
+        "title": "Taktikleri sen ver",
+        "text": [
+          "Maçtan önce bir oyun planı seçersin (Erken Baskı, Hedef Kontrolü, Geç Oyun Ölçekleme ya da Alt Koridor Odağı) ve Temkinli'den Agresif'e kadar bir duruş belirlersin.",
+          "Maç sırasında Aurora'ya Git, Vesper Avı ya da Topyekün Saldırı gibi taktik kartlarını oynar, odak hedefi belirler, Koridor Önceliği'ni kullanır ve tek bir mola konuşması yaparsın."
+        ],
+        "imageAlt": "Moba Manager maçında menajer kararları: Aurora, Vesper ve Kuşatma gibi taktik kartları, duruş ve mola",
+        "cards": {
+          "plan": "Oyun planı",
+          "plans": ["Erken Baskı", "Hedef Kontrolü", "Geç Oyun Ölçekleme", "Alt Koridor Odağı"],
+          "stance": "Duruş",
+          "stances": ["Temkinli", "Dengeli", "Agresif"]
+        }
+      },
+      "broadcast": {
+        "title": "Canlı yayın gibi izle",
+        "text": [
+          "Maçlar 3D olarak oynanır: yönetmen kamerası, ağır çekim, Türkçe ya da İngilizce spiker, kazanma şansı çubuğu ve canlı mini harita.",
+          "Ne kadar izleyeceğini sen seç: Tam Maç, Geniş Özet, Önemli Anlar ya da Hızlı Sonuç."
+        ],
+        "imageAlt": "Devam eden bir Moba Manager maçı: şampiyonlar yayın ekranıyla birlikte 3D olarak dövüşüyor",
+        "cards": {
+          "winChance": "Kazanma şansı",
+          "dawn": "Şafak",
+          "night": "Gece",
+          "mode": "İzleme modu",
+          "modes": ["Tam Maç", "Geniş Özet", "Önemli Anlar", "Hızlı Sonuç"]
+        }
+      },
+      "transfers": {
+        "title": "Transfer piyasasında hamle yap",
+        "text": [
+          "Maaş, serbest kalma bedeli ve satıştan pay için pazarlık yap, ön anlaşmalar yap ve her transfer döneminde son gün dolmadan işini bitir; hepsi bir maaş bütçesinin içinde.",
+          "Yurt dışında yetenek keşfet, Akademi'de genç oyuncular yetiştir ve yıldızlarına göz koyan rakip kulüpleri takip et."
+        ],
+        "imageAlt": "Moba Manager Karargâh ekranı: sıradaki maç, lig durumu, yönetim güveni, takım morali, bütçe ve Transfer menüsü",
+        "cards": {
+          "window": "Transfer dönemi",
+          "deadline": "Son gün",
+          "precontract": "Ön anlaşma",
+          "foreign": "İlk 5'teki yabancı oyuncular",
+          "foreignValue": "En fazla 2"
+        }
+      },
+      "online": {
+        "title": "Online Lig'de tırman",
+        "text": [
+          "Online Lig kariyerinden ayrı işler. Davet koduyla arkadaşlarınla bir lig kur ya da her gün açılan Resmî Lig'e katıl.",
+          "Ligler 8 ya da 10 kulüpten oluşur ve yarı final ile finalle biter. Maçlar her akşam sunucuda oynanır: öncesinde talimatlarını verirsin, sonrasında analizi okursun."
+        ],
+        "imageAlt": "Bir turnuva arenası, Moba Manager'dan oyun içi görsel",
+        "cards": {
+          "invite": "Davet kodu",
+          "inviteValue": "Arkadaşlarınla paylaş",
+          "tonight": "Sıradaki maç günü",
+          "tonightValue": "Bu akşam oynanır"
+        }
+      }
+    }
+  },
+  "watch": {
+    "eyebrow": "Maç günü",
+    "title": "Bir maç izle",
+    "intro": "Tek bir Moba Manager maçından sırasıyla altı an. Maçları oyunun 3D motoru, senin draftın ve kararların doğrultusunda oynatır.",
+    "live": "Canlı",
+    "dawn": "Şafak",
+    "night": "Gece",
+    "frameAlt": "Bir Moba Manager maçından {n}. an, toplam 6 an",
+    "caster": "Spiker",
+    "casterLines": [
+      "İki takım da üsten çıktı. Draft tamam; şimdi planın tutması gerek.",
+      "Nehirde ilk çatışma. İki taraf da erken avantajı bırakmak istemiyor.",
+      "Orman oyuncusu orta koridora doğru ilerliyor. Koçun istediği baskın bu.",
+      "Aurora doğdu. Şafak Ankası'nı kim alırsa kalıcı bir üstünlük elde eder.",
+      "Kulenin dibinde takım savaşı. Kazanma şansı çubuğu her bekleme süresinde sallanıyor.",
+      "Çekirdek açıldı. Son bir hamle maçı belirleyecek."
+    ],
+    "play": "Fragmanı oynat",
+    "playLabel": "{game} fragmanını YouTube'da oynat",
+    "consent": "YouTube'dan oynatılır. Videoyu yüklemek YouTube'a bağlanmak anlamına gelir."
+  },
+  "career": {
+    "eyebrow": "Kariyerin",
+    "title": "İlk sözleşmeden kupaya",
+    "intro": "{game} oyunundaki bir yıl {seasonsPerYear} mevsimden oluşur: Kış Dönemi, Continental Cup, Yaz Dönemi ve Zenith Championship.",
+    "steps": [
+      { "title": "Sözleşmeni imzala", "text": "Apex League'de bir kulübü devral ya da Rising League'de Sıfırdan Başla seçeneğiyle yükselmeyi hak et. Yönetim yıl için hedeflerini belirler." },
+      { "title": "Beşliğini seç", "text": "Beş rol için beş şampiyon seç, tehditleri yasakla ve rakip menajerin ne planladığını oku." },
+      { "title": "Maç günü", "text": "Oyun planını belirle, taktik kartlarını doğru anda oyna ve maçın 3D olarak gözünün önünde açılmasını izle." },
+      { "title": "Transfer dönemi", "text": "Son gün dolmadan pazarlık yap, oyuncu al ve sat. Rakip kulüpler yıldızlarının peşine düşer, başka kulüpler de sana iş teklif edebilir." },
+      { "title": "Online Lig", "text": "Koçluğunu online'a taşı: arkadaşlarınla bir lig kur ya da Resmî Lig'e katıl, maçlar her akşam oynanır." },
+      { "title": "Kupayı kaldır", "text": "Zenith Championship'i kazan, sonra MVP'yi ve Yılın Koçu'nu kimin aldığını gör." }
+    ]
+  },
+  "champions": {
+    "eyebrow": "Şampiyonlar",
+    "title": "Şampiyonlarla tanış",
+    "intro": "{roles} rolde {champions} şampiyon, her rolde {championsPerRole}. Bunlardan {flexChampions} tanesi iki rolde oynayabilen esnek şampiyon. Her şampiyonun bir pasifi ve dört yeteneği var.",
+    "all": "{champions} şampiyonun hepsini gör",
+    "portraitAlt": "{name}, {title}"
+  },
+  "numbers": {
+    "title": "Sayılarla Moba Manager",
+    "items": {
+      "champions": "Şampiyon",
+      "clubs": "Kulüp",
+      "regions": "Bölge",
+      "seasons": "Yılda mevsim",
+      "languages": "Dil"
+    }
+  },
+  "faq": {
+    "title": "Sık sorulan sorular",
+    "items": [
+      {
+        "q": "Moba Manager nedir?",
+        "a": "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir MOBA e-spor menajerlik oyunudur. Profesyonel bir takımın koçusun: kadroyu kurar, şampiyonları draft eder, taktikleri belirler ve kararları verirsin; her 5v5 maç da 3D olarak canlı yayın gibi oynanır. Şampiyonları kendin oynamazsın."
+      },
+      {
+        "q": "Moba Manager oynaması ücretsiz mi?",
+        "a": "Evet. {game} ücretsiz indirilir ve reklamlarla ücretsiz oynanır. İsteğe bağlı, tek seferlik PRO satın alımı reklamları kaldırır ve üç kariyer yuvası ile kendi kulübünü oluşturma gibi ekstralar ekler. PRO bir abonelik değildir."
+      },
+      {
+        "q": "Moba Manager hangi platformlarda var?",
+        "a": "{game}, iPhone ve iPad'de App Store üzerinden, Android'de Google Play üzerinden bulunur. Mobil bir oyundur ve yatay modda oynanır."
+      },
+      {
+        "q": "Moba Manager'ı internetsiz oynayabilir miyim?",
+        "a": "Evet. İlk sözleşmenden Zenith Championship'e kadar tüm kariyer internet bağlantısı olmadan oynanabilir. Online Lig, bulut kaydı, reklamlar ve satın alımlar için bağlantı gerekir."
+      },
+      {
+        "q": "Moba Manager pay-to-win mi? Gacha ya da kasa açma var mı?",
+        "a": "Gacha yok, kasa açma yok. Satın alımlar isteğe bağlıdır: reklamları kaldıran PRO, ek senaryolar ve Online Lig için jeton paketleri bunların arasındadır. Hesabını bağlarsan ilk Online Ligin ücretsizdir, her gün ücretsiz jeton kazanabilirsin ve PRO, Online Lig'de hiçbir avantaj sağlamaz."
+      },
+      {
+        "q": "Moba Manager hangi dilleri destekliyor?",
+        "a": "Oyun {languages} dilde sunuluyor: Türkçe, İngilizce, Endonezce, Brezilya Portekizcesi, İspanyolca, Vietnamca, Almanca ve Fransızca. Maç spikerinin sesi Türkçe ya da İngilizcedir."
+      },
+      {
+        "q": "Online Lig nasıl işliyor?",
+        "a": "Online Lig kariyerinden ayrıdır. Davet koduyla arkadaşlarınla bir lig kurarsın ya da her gün açılan Resmî Lig'e katılırsın. Bir lig 8 ya da 10 kulüpten oluşur ve yarı final ile finalle biter. Maçlar her akşam sunucuda oynanır; her maçtan önce talimatlarını verirsin, sonrasında maçın analizini okuyabilirsin. Sohbet yok; diğer menajerleri şikâyet edebilir ya da engelleyebilirsin."
+      },
+      {
+        "q": "Moba Manager adlı başka oyunlarla aynı oyun mu?",
+        "a": "Hayır. {gameFull}, {developer} tarafından yapılan mobil oyundur ve yalnızca App Store ile Google Play'de bulunur. Benzer bir ad kullanan başka ürünler de var. Bunları {developer} yapmadı ve bu oyunla hiçbir bağlantıları yok."
+      }
+    ]
+  }
+}

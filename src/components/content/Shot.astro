@@ -1,0 +1,61 @@
+---
+/** A real in-game screen in the gold frame used across the site, optionally with a caption. */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  caption?: string;
+  class?: string;
+}
+
+const { src, alt, caption, class: className } = Astro.props;
+---
+
+<figure class:list={['shot', className]}>
+  <div class="frame">
+    <Image
+      src={src}
+      alt={alt}
+      widths={[480, 720, 960, 1280]}
+      sizes="(min-width: 1100px) 720px, (min-width: 720px) 80vw, 92vw"
+      loading="lazy"
+      decoding="async"
+      quality={78}
+    />
+    <PlaybookLines variant="corner" class="ticks" />
+  </div>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style>
+  .frame {
+    position: relative;
+    padding: 6px;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius-m);
+    background: linear-gradient(180deg, rgb(255 219 125 / 0.22), rgb(11 19 52 / 0.9));
+    box-shadow: var(--shadow-deep);
+  }
+
+  .frame :global(img) {
+    width: 100%;
+    border-radius: calc(var(--radius-m) - 5px);
+  }
+
+  .frame :global(.ticks) {
+    position: absolute;
+    inset: -8px;
+    width: calc(100% + 16px);
+    height: calc(100% + 16px);
+    pointer-events: none;
+  }
+
+  figcaption {
+    margin-top: 10px;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+  }
+</style>

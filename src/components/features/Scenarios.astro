@@ -1,0 +1,178 @@
+---
+/**
+ * The scenarios section: intro and one card per scenario (in-game scenario art, name, length, story). No prices.
+ */
+import { Image } from 'astro:assets';
+import { fmt, type Lang } from '~/i18n';
+import { gameImage } from '~/lib/game';
+import { featuresCopy } from '~/components/champions/copy';
+import { SCENARIOS, type FeatureSection } from './sections';
+
+interface Props {
+  lang: Lang;
+  section: FeatureSection;
+  index: number;
+}
+
+const { lang, section, index } = Astro.props;
+const t = featuresCopy(lang).sections.scenarios;
+const num = String(index + 1).padStart(2, '0');
+const cards = SCENARIOS.map((s) => ({
+  ...s,
+  img: gameImage(s.art),
+  copy: t.list[s.key],
+  length: fmt(s.seasons === 1 ? t.seasons : t.seasonsPlural, { n: s.seasons }),
+}));
+---
+
+<section id={section.id} class="scen" aria-labelledby={`${section.id}-title`}>
+  <div class="container">
+    <div class="head">
+      <span class="num" aria-hidden="true">{num}</span>
+      <h2 id={`${section.id}-title`} class="display title">{t.title}</h2>
+      {t.text.map((p) => <p>{fmt(p)}</p>)}
+    </div>
+    <ul class="cards" role="list">
+      {
+        cards.map((c) => (
+          <li class="card panel">
+            {c.img && (
+              <Image
+                src={c.img}
+                alt={c.copy.imageAlt}
+                widths={[360, 540, 720]}
+                sizes="(min-width: 1100px) 230px, (min-width: 700px) 30vw, 92vw"
+                loading="lazy"
+                decoding="async"
+                quality={74}
+              />
+            )}
+            <div class="body">
+              <h3 class="name">{c.copy.name}</h3>
+              <p class="tags">
+                <span>{c.length}</span>
+                {c.free && <span class="free">{t.free}</span>}
+              </p>
+              <p class="story">{c.copy.text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .scen {
+    padding-block: clamp(48px, 7vw, 96px);
+    scroll-margin-top: var(--toc-space, 64px);
+    background:
+      radial-gradient(70% 50% at 50% 0%, rgb(41 64 138 / 0.35), transparent 70%),
+      var(--navy-950);
+  }
+
+  .head {
+    max-width: 760px;
+  }
+
+  .num {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 3.2rem;
+    line-height: 0.9;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(255 201 74 / 0.6);
+  }
+
+  .title {
+    margin-top: 6px;
+    font-size: clamp(1.9rem, 6vw, 2.8rem);
+  }
+
+  .head p {
+    max-width: 62ch;
+    margin-top: 14px;
+    color: var(--text-muted);
+    font-size: 1.04rem;
+  }
+
+  .head p:first-of-type {
+    color: var(--text);
+  }
+
+  .cards {
+    display: grid;
+    gap: 14px;
+    margin: 32px 0 0;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .card :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-bottom: 2px solid var(--gold-500);
+  }
+
+  .body {
+    display: grid;
+    gap: 6px;
+    padding: 12px 14px 16px;
+  }
+
+  .name {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.3rem;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .tags {
+    display: flex;
+    gap: 6px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+
+  .tags span {
+    padding: 1px 7px;
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: 4px;
+  }
+
+  .tags .free {
+    border-color: rgb(95 224 138 / 0.6);
+    color: var(--green);
+  }
+
+  .story {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+
+  @media (min-width: 700px) {
+    .cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .cards {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+</style>

@@ -1,0 +1,30 @@
+{
+  "name": "moba-manager-site",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Official site of Moba Manager: Esports Coach by HanX Games",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@google/model-viewer": "4.4.0",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6",
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Bộ tư liệu báo chí Moba Manager: thông tin, logo và hình ảnh",
+    "description": "Bộ tư liệu báo chí Moba Manager: Quản Lý Esports của HanX Games gồm thông tin game, ngày phát hành, mô tả ngắn và dài, tính năng, logo và hình ảnh.",
+    "heading": "Bộ tư liệu báo chí",
+    "genre": ["Quản lý esports", "Quản lý thể thao", "Chiến thuật", "Mô phỏng"]
+  },
+  "hero": {
+    "eyebrow": "Báo chí và nhà sáng tạo nội dung",
+    "title": "Bộ tư liệu báo chí {game}",
+    "intro": [
+      "Mọi thứ bạn cần để viết bài hoặc làm video về {gameFull}: các thông tin chính, mô tả dùng được ngay, danh sách tính năng, cùng logo, ảnh chụp màn hình và hình ảnh để tải về."
+    ]
+  },
+  "toc": {
+    "label": "Trong bộ tư liệu này"
+  },
+  "facts": {
+    "title": "Thông tin tổng quan",
+    "rows": {
+      "name": { "label": "Tên", "value": "{gameFull}" },
+      "developer": { "label": "Nhà phát triển", "value": "{developer}" },
+      "genre": { "label": "Thể loại", "value": "Game quản lý esports: quản lý đội MOBA, chiến thuật và mô phỏng" },
+      "platforms": { "label": "Nền tảng", "value": "iOS (App Store) và Android (Google Play), chơi ở chế độ màn hình ngang" },
+      "released": { "label": "Ngày phát hành", "value": "Android: {android} · iOS: {ios}" },
+      "version": { "label": "Phiên bản hiện tại", "value": "Android {android} · iOS {ios} ({date})" },
+      "price": { "label": "Mô hình giá", "value": "Miễn phí, có quảng cáo. Một gói PRO mua một lần tùy chọn sẽ gỡ quảng cáo. Không gacha, không rương ngẫu nhiên." },
+      "languages": { "label": "Ngôn ngữ", "value": "{languages}: tiếng Anh, tiếng Thổ Nhĩ Kỳ, tiếng Indonesia, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Việt, tiếng Đức và tiếng Pháp. Giọng bình luận trận đấu bằng tiếng Anh và tiếng Thổ Nhĩ Kỳ." },
+      "modes": { "label": "Chế độ", "value": "Sự nghiệp (chơi được offline), Giải Online và Kịch bản" },
+      "stores": { "label": "Liên kết cửa hàng", "appStore": "App Store (app ID {appleId})", "googlePlay": "Google Play (package {androidPackage})" },
+      "website": { "label": "Website" },
+      "contact": { "label": "Liên hệ báo chí" }
+    }
+  },
+  "descriptions": {
+    "title": "Mô tả",
+    "intro": "Bạn có thể dùng nguyên văn một trong hai đoạn. Cả hai đều có thể rút gọn, nhưng xin giữ tên đầy đủ ở lần nhắc đầu tiên.",
+    "shortLabel": "Mô tả ngắn (khoảng 50 từ)",
+    "short": "{gameFull} là game quản lý esports dành cho iOS và Android của {developer}. Bạn huấn luyện một đội tuyển MOBA chuyên nghiệp: xây dựng đội hình, thắng ở phần cấm chọn và đưa ra quyết định, rồi theo dõi mỗi trận 5v5 diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp. Game miễn phí.",
+    "longLabel": "Mô tả dài (khoảng 150 từ)",
+    "long": [
+      "{gameFull} là game quản lý esports dành cho iOS và Android của {developer}. Bạn là HLV của một đội tuyển MOBA chuyên nghiệp: bạn xây dựng đội hình, điều hành phần cấm chọn, đặt lối chơi và đưa ra quyết định trong trận bằng thẻ chiến thuật, thế trận và một lần Hội ý. Mỗi trận 5v5 sau đó diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp. Bạn không bao giờ điều khiển tướng.",
+      "Một năm có {seasonsPerYear} mùa, từ split Mùa Đông đến Zenith Championship, trong một thế giới {clubs} CLB ở {regions} khu vực. Cấm chọn từ {champions} tướng, đàm phán chuyển nhượng, luyện tập tuyển thủ, phát triển học viện và giữ ban lãnh đạo đứng về phía bạn. Ở Giải Online riêng biệt, bạn huấn luyện đối đầu các quản lý khác. Toàn bộ sự nghiệp chơi được offline. {game} miễn phí, có quảng cáo, một gói PRO mua một lần tùy chọn sẽ gỡ quảng cáo, và không có gacha hay rương ngẫu nhiên."
+    ]
+  },
+  "features": {
+    "title": "Tính năng chính",
+    "items": [
+      "{champions} tướng, mỗi vị trí trong {roles} vị trí có {championsPerRole} tướng; {flexChampions} tướng đa năng đánh được hai vị trí.",
+      "Phần cấm chọn trước mỗi trận: {bansDefault} lượt cấm mỗi đội, hoặc {bansOption} lượt như một tùy chọn, với khắc chế và combo hiển thị trên thẻ tướng.",
+      "Trước trận: bốn lối chơi, một lối đánh, chỉ đạo cho tuyển thủ và Ưu tiên đường.",
+      "Trong trận: thẻ chiến thuật có hồi chiêu, thế trận, chỉ định mục tiêu và một lần Hội ý.",
+      "Trận đấu 3D hiển thị như một buổi phát sóng, với góc máy phát sóng, chiếu chậm, bình luận, thanh tỉ lệ thắng và minimap trực tiếp.",
+      "{viewingModes} cách xem: Toàn trận, Highlight dài, Khoảnh khắc chính hoặc Kết quả nhanh.",
+      "Một năm {seasonsPerYear} mùa: split Mùa Đông, Continental Cup, split Mùa Hè và Zenith Championship 16 đội.",
+      "{clubs} CLB ở {regions} khu vực, với thăng hạng, xuống hạng và playoffs.",
+      "Chuyển nhượng với đàm phán, phí giải phóng, chia từ lần bán, thỏa thuận sơ bộ và ngày cuối; tuyển trạch ở nước ngoài; một học viện cho tuyển thủ trẻ.",
+      "Mục tiêu của ban lãnh đạo, họp báo, ứng dụng mạng xã hội trong game và Đêm Trao Giải cuối năm.",
+      "Giải Online: lập giải cùng bạn bè hoặc tham gia Giải chính thức mỗi ngày; các trận được chơi trên máy chủ vào mỗi buổi tối.",
+      "Các mức độ khó, Bắt đầu từ con số 0 và {scenarios} Kịch bản với các khởi đầu có sẵn.",
+      "Sự nghiệp offline, lưu đám mây và {languages} ngôn ngữ giao diện."
+    ]
+  },
+  "downloads": {
+    "title": "Logo, ảnh chụp màn hình và hình ảnh",
+    "intro": "Chọn một hình ảnh để tải về tệp kích thước đầy đủ.",
+    "download": "Tải về",
+    "logos": {
+      "title": "Logo",
+      "wordmark": "Logo game",
+      "wordmarkAlt": "Logo {gameFull}",
+      "icon": "Biểu tượng ứng dụng",
+      "iconAlt": "Biểu tượng ứng dụng {game}",
+      "hanxWhite": "Logo {developer}, màu trắng",
+      "hanxWhiteAlt": "Logo {developer} màu trắng",
+      "hanxBlack": "Logo {developer}, màu đen",
+      "hanxBlackAlt": "Logo {developer} màu đen",
+      "transparent": "nền trong suốt"
+    },
+    "screens": {
+      "title": "Ảnh chụp màn hình",
+      "labels": {
+        "fight": "Trận đấu",
+        "drawer": "Quyết định của quản lý",
+        "draft": "Cấm chọn",
+        "plan": "Lối chơi",
+        "hub": "Trụ sở CLB",
+        "social": "Mạng xã hội",
+        "trophy": "Cúp",
+        "moment": "Khoảnh khắc chính"
+      },
+      "items": {
+        "fight": "Một trận 5v5 3D với thanh tỉ số, thanh tỉ lệ thắng, minimap trực tiếp và dòng bình luận",
+        "drawer": "Các quyết định của quản lý trong trận: thế trận, tám thẻ chiến thuật và Hội ý",
+        "draft": "Phần cấm chọn: cả hai đội theo vị trí, lưới tướng với sao thông thạo và các lượt cấm",
+        "plan": "Bước Lối chơi trước một trận: bốn lối chơi, lối đánh và chỉ đạo cho tuyển thủ",
+        "hub": "Trụ sở CLB giữa các trận: lịch đấu kế tiếp, thứ hạng, niềm tin của ban lãnh đạo, tinh thần đội và ngân sách",
+        "social": "Ứng dụng mạng xã hội trong game: nhịp fan, một bài đăng của HLV đối thủ và các lựa chọn trả lời của quản lý",
+        "trophy": "Màn ăn mừng chiếc cúp sau khi vô địch Apex League",
+        "moment": "Một trận ở chế độ Khoảnh khắc chính: biểu ngữ BÙNG CHÁY, bảng điểm và minimap trực tiếp"
+      }
+    },
+    "art": {
+      "title": "Hình minh họa chính",
+      "alt": "{name}, {title}: hình minh họa chính của tướng trong {game}"
+    }
+  },
+  "usage": {
+    "title": "Sử dụng các tư liệu này",
+    "text": [
+      "Báo chí và các nhà sáng tạo nội dung có thể dùng các mô tả, logo, ảnh chụp màn hình và hình ảnh trên trang này để viết về {game}: trong bài báo, bài đánh giá, video và buổi phát trực tiếp.",
+      "Cần thứ gì chưa có ở đây, như thêm ảnh chụp màn hình, hình ảnh bằng ngôn ngữ khác hoặc một buổi phỏng vấn? Hãy viết thư tới [{email}](email)."
+    ]
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "text": "Báo chí, nhà sáng tạo nội dung và đối tác: [{email}](email).",
+    "follow": "Theo dõi {developer}"
+  }
+}

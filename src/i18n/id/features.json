@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Fitur: draft, taktik, laga 3D, dan karier | {game}",
+    "description": "Yang kamu lakukan di {gameFull}: draft dengan ban dan flex pick, taktik langsung, laga 3D, transfer, karier {clubs} klub. Gratis, tanpa gacha.",
+    "heading": "Fitur"
+  },
+  "hero": {
+    "eyebrow": "Cara main {game}",
+    "title": "Fitur {game}",
+    "intro": "{gameFull} adalah game manajer esports MOBA untuk iOS dan Android dari {developer}. Kamu melatih tim profesional dan tidak pernah mengendalikan champion sendiri. Halaman ini membahas seluruh pekerjaanmu, dari draft sampai Malam Penghargaan, lengkap dengan layar dan ilustrasi dari game.",
+    "toc": "Di halaman ini"
+  },
+  "figureLabel": "Dari dalam game",
+  "sections": {
+    "draft": {
+      "nav": "Draft",
+      "title": "Draft: ban, flex pick, counter, dan combo",
+      "text": [
+        "Setiap laga dimulai dengan draft pick dan ban melawan manajer rival. Tiap tim mem-ban {bansDefault} champion secara default. Aktifkan opsi {bansOption} ban di Pengaturan, dan ban berlangsung dalam dua ronde: tiga sebelum pick dan dua sesudah enam pick pertama.",
+        "Draft 2.0 menghadirkan champion flex, yang bisa di-pick ke salah satu dari dua role, serta petunjuk counter dan combo di kartu champion. Champion bisa melakukan combo dari crowd control rekan setim, dan manajer rival men-draft dengan mempertimbangkan pick-mu.",
+        "Pemainmu sama pentingnya dengan pick: mastery seorang pemain atas sebuah champion naik sampai lima bintang dan berpengaruh di laga."
+      ],
+      "points": [
+        "{champions} champion, {championsPerRole} per role, {flexChampions} di antaranya flex",
+        "{bansDefault} ban per tim, atau {bansOption} dalam dua ronde",
+        "Petunjuk counter dan combo di setiap kartu champion",
+        "Manajer rival men-draft dengan mempertimbangkan pick-mu"
+      ],
+      "imageAlt": "Layar draft di Moba Manager: pemain kedua tim, pool champion, ban, dan timer pick",
+      "link": "Lihat semua {champions} champion"
+    },
+    "tactics": {
+      "nav": "Taktik",
+      "title": "Taktik dan keputusan langsung",
+      "text": [
+        "Sebelum laga, kamu mempelajari lawan, memilih satu dari empat game plan (Tekanan Awal, Kontrol Objektif, Scaling Late Game, atau Fokus Bot Lane), mengatur gaya main dari Hati-hati lewat Seimbang sampai Agresif, dan memberi tiap pemain instruksi dan spell masing-masing. Game plan yang cocok dengan kurva kekuatan champion-mu menambah performa hingga 5%.",
+        "Selama laga, kamu memainkan kartu taktik, masing-masing dengan cooldown sendiri: Incar Aurora, Buru Vesper, Siege, Serangan Total, Bertahan & Tunggu, Kembali ke Base, Invade, dan Tukar Objektif. Kamu juga bisa menentukan target fokus, mengikuti saran pelatih, dan memberi satu arahan saat timeout per laga.",
+        "Prioritas Lane mengarahkan timmu ke top, mid, atau bot lane, dan laporan pascalaga menampilkan gank dan tower per lane."
+      ],
+      "imageAlt": "Layar plan sebelum laga: empat game plan, gaya main, serta instruksi dan spell tiap pemain",
+      "image2Alt": "Keputusan manajer selama laga: kartu taktik Aurora, Vesper, Siege, Serang, Bertahan, Regroup, Invade, dan Tukar, gaya main, dan timeout"
+    },
+    "matches": {
+      "nav": "Laga",
+      "title": "Laga sebagai siaran 3D, empat cara menonton",
+      "text": [
+        "Laga dimainkan oleh engine 3D game berdasarkan draft dan keputusanmu. Kamu menontonnya seperti siaran langsung, dengan kamera siaran, slow motion, caster berbahasa Inggris atau Turki, bar peluang menang, dan minimap langsung.",
+        "Petanya adalah Lembah Senja, pulau melayang yang dibelah sungai menjadi sisi Fajar dan sisi Malam: tiga lane, empat area jungle, serta sebelas tower, tiga segel, dan satu core untuk tiap tim. Dua monster legendaris menentukan arah pertarungan: Aurora, Phoenix Fajar, memberi stack kekuatan yang bertahan lama, dan Vesper, Ular Senja, memberi buff selama 90 detik.",
+        "Waktumu sedikit? Pilih mode tonton: Laga Penuh (sekitar 11 sampai 13 menit), Sorotan Panjang (sekitar 6), Momen Penting (sekitar 4), atau Hasil Instan (sekitar 20 detik)."
+      ],
+      "points": ["Laga Penuh", "Sorotan Panjang", "Momen Penting", "Hasil Instan"],
+      "pointsLabel": "Mode tonton",
+      "imageAlt": "Laga 5v5 3D di Moba Manager: bar skor, pemain kedua tim, Aurora si Phoenix Fajar di tengah pertarungan, dan minimap langsung"
+    },
+    "career": {
+      "nav": "Karier",
+      "title": "Karier dan dunianya",
+      "text": [
+        "Dunianya berisi {clubs} klub di {regions} region. Di region asalmu, Apex League dan Rising League masing-masing berisi delapan klub; empat region asing masing-masing punya liga enam klub sendiri.",
+        "Satu tahun berisi {seasonsPerYear} musim: Split Musim Dingin, liga tujuh ronde; Continental Cup di musim semi, babak gugur 16 tim; Split Musim Panas, tujuh ronde lagi lalu playoff empat besar dengan semifinal dan final; dan Zenith Championship di musim gugur.",
+        "Promosi dan degradasi ditentukan setahun sekali dari kedua split. Klub di posisi terakhir Apex League degradasi dan peringkat ketujuh main di playoff degradasi; juara Rising League naik dan runner-up main di playoff.",
+        "Zenith Championship mempertemukan 16 tim: tiga dari setiap region, ditambah satu tim lagi dari region juara Continental Cup. Empat grup berisi empat tim memainkan laga tunggal, lalu babak gugurnya berupa seri: Bo3 di perempat final, Bo5 di semifinal dan final. Format Pro yang opsional membuat seri lebih panjang, sampai Bo7."
+      ],
+      "imageAlt": "Upacara trofi di Moba Manager: Azure Wolves juara Apex League",
+      "trophies": {
+        "label": "Trofi dalam satu tahun",
+        "apex": "Trofi Apex League",
+        "continental": "Trofi Continental Cup",
+        "zenith": "Trofi Zenith Championship"
+      }
+    },
+    "transfers": {
+      "nav": "Transfer",
+      "title": "Transfer, scouting, dan kontrak",
+      "text": [
+        "Rekrut pemain di bursa transfer dan negosiasikan gaji, klausul pelepasan, dan bagian penjualan. Sepakati pra-kontrak, dan kejar tenggat di hari terakhir bursa. Setiap rekrutan harus muat dalam anggaran gaji yang ditetapkan manajemen di awal tiap tahun.",
+        "Cari talenta di dalam dan luar negeri lewat scouting. Maksimal dua pemain asing bisa masuk starting five-mu.",
+        "Klub rival mengincar bintangmu, lengkap dengan rumor dan permintaan transfer yang harus kamu tangani. Setiap region punya bintang dengan rating 90+ dan talenta muda baru tiap tahun, dan bintang tidak lagi gampang bergabung ke klub kecil."
+      ],
+      "imageAlt": "Markas klub di antara laga: jadwal berikutnya, klasemen, kepercayaan manajemen, moral tim, anggaran, dan menu Transfer"
+    },
+    "academy": {
+      "nav": "Akademi",
+      "title": "Akademi, fasilitas, dan cedera",
+      "text": [
+        "Kembangkan prospek di Akademi dan susun latihan sepanjang musim: tiap pekan kamu memilih fokus, seperti satu atribut, Champion Mastery, atau Istirahat. Scrim membangun chemistry dan mastery, tapi menguras energi.",
+        "Tingkatkan empat fasilitas: Fasilitas Latihan, Ruang Analisis, Gaming House, dan Akademi, plus Tim Medis.",
+        "Setiap pemain punya role, form, moral, dan energi, dan kebanyakan punya trait. Kelola beban latihan dan cedera, dan siapkan cadangan: kedalaman skuad menentukan dalam setahun yang panjang."
+      ],
+      "imageAlt": "Ilustrasi ruang latihan dalam game: pemain di depan layar masing-masing, menghadap papan taktik"
+    },
+    "board": {
+      "nav": "Manajemen dan pers",
+      "title": "Manajemen, pers, dan media sosial",
+      "text": [
+        "Manajemen menetapkan target setiap tahun. Gagal memenuhinya, kamu bisa dipecat; berhasil, dan tawaran kerja bisa datang dari klub lain.",
+        "Hadapi media di konferensi pers, balas sindiran pelatih rival, dan pantau reaksi fans dan media di aplikasi media sosial dalam game. Denyut fans naik dan turun mengikuti kemenangan, trofi, dan ucapan berani."
+      ],
+      "imageAlt": "Aplikasi media sosial dalam game: indikator denyut fans, unggahan pelatih rival dengan pilihan balasan, dan tagar yang sedang tren",
+      "image2Alt": "Ilustrasi ruang konferensi pers dalam game"
+    },
+    "awards": {
+      "nav": "Malam Penghargaan",
+      "title": "Malam Penghargaan",
+      "text": [
+        "Setiap tahun diakhiri dengan malam gala. MVP Musim Ini, Rookie Terbaik, Pelatih Terbaik, dan Tim Terbaik Musim diumumkan, dan nilai serta permintaan gaji pemenang ikut naik.",
+        "Raih Pelatih Terbaik sendiri, dan reputasimu serta kepercayaan manajemen ikut naik."
+      ],
+      "imageAlt": "Ilustrasi panggung Malam Penghargaan dalam game"
+    },
+    "scenarios": {
+      "nav": "Skenario",
+      "title": "Skenario",
+      "text": [
+        "Skenario dimulai dari situasi yang sudah disiapkan, dengan batas waktu dan target medali perunggu, perak, dan emas. Setelah selesai, kariernya berlanjut sebagai main bebas.",
+        "Ada {scenarios} skenario. Pelarian Besar gratis; empat lainnya adalah pembelian sekali bayar yang opsional."
+      ],
+      "seasons": "{n} tahun",
+      "seasonsPlural": "{n} tahun",
+      "free": "Gratis",
+      "list": {
+        "greatEscape": {
+          "name": "Pelarian Besar",
+          "text": "Skuad terlemah di Apex League, kas kosong, dan fans yang bersiap menghadapi degradasi. Bertahanlah.",
+          "imageAlt": "Ilustrasi skenario Pelarian Besar"
+        },
+        "rockBottom": {
+          "name": "Dari Dasar ke Puncak",
+          "text": "Juru kunci Rising League, dengan skuad lemah dan anggaran sangat kecil. Bawa klub ke puncak dalam empat tahun.",
+          "imageAlt": "Ilustrasi skenario Dari Dasar ke Puncak"
+        },
+        "academy": {
+          "name": "Revolusi Akademi",
+          "text": "Manajemen menjual semua bintang. Kamu punya pemain muda dan akademi kelas atas. Menanglah bersama mereka.",
+          "imageAlt": "Ilustrasi skenario Revolusi Akademi"
+        },
+        "fallenGiant": {
+          "name": "Raksasa yang Jatuh",
+          "text": "Klub terbesar di liga terkubur utang dan kesabaran manajemen hampir habis. Lunasi utang dan menanglah.",
+          "imageAlt": "Ilustrasi skenario Raksasa yang Jatuh"
+        },
+        "crown": {
+          "name": "Mempertahankan Mahkota",
+          "text": "Kamu sang juara, tetapi dua pemain andalanmu pindah ke rival. Manajemen mengharapkan trofi lagi.",
+          "imageAlt": "Ilustrasi skenario Mempertahankan Mahkota"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Aturan Karier",
+      "title": "Aturan Karier dan tingkat kesulitan",
+      "text": [
+        "Pilih Standar, Sulit, atau Brutal saat karier dimulai. Aturan Karier mencantumkan setiap perbedaan beserta angkanya, dan kamu bisa mengubah tingkat kesulitan untuk tahun berikutnya di Pengaturan. Atau Mulai dari Nol dengan klub di Rising League.",
+        "Setelah trofi Zenith pertamamu, New Game+ membuka sumpah untuk karier baru: Sumpah Akademi (hanya pemain akademi), Sumpah Tanpa Biaya (tanpa biaya transfer), atau Sumpah Lokal (tanpa pemain dari region asing). Trofi yang dimenangkan di bawah sumpah dan di tingkat kesulitan lebih tinggi menjadi lencana Warisan Manajer.",
+        "Menangkan Apex League atau Zenith, dan Tekanan Puncak dimulai: pelatih rival menyiapkan diri menghadapi game plan andalanmu dan mengincar champion-mu di draft (Tim Incaran), klub besar mengejar bintangmu, dan pemain meminta kenaikan gaji. Target Legenda seperti Tur Dunia, Mahkota Berat, dan Dari Nol ke Puncak memberi karier target jangka panjang.",
+        "Dipecat belum tentu akhir karier: di Sulit dan Brutal, manajer yang dipecat selalu mendapat setidaknya satu tawaran kerja."
+      ],
+      "imageAlt": "Ilustrasi trofi musim di bawah konfeti yang berjatuhan"
+    },
+    "practice": {
+      "nav": "Arena Latihan",
+      "title": "Arena Latihan",
+      "text": [
+        "Ketuk TONTON di kartu champion pada halaman Champion untuk melihat skill, counterplay, dan combo champion itu secara langsung di Arena Latihan. Ini cara paling cepat untuk memahami fungsi sebuah champion sebelum kamu men-draft-nya."
+      ],
+      "imageAlt": "Key art {name}, {title}",
+      "link": "Jelajahi para champion"
+    },
+    "online": {
+      "nav": "Liga Online",
+      "title": "Liga Online",
+      "text": [
+        "Liga Online berjalan terpisah dari kariermu. Buat liga bareng teman dengan kode undangan, atau ikut Liga Resmi yang dimulai setiap malam. Laga dimainkan di server setiap malam: kamu memberi instruksi dan membaca laporan laga."
+      ],
+      "imageAlt": "Ilustrasi arena Zenith dalam game",
+      "link": "Cara kerja Liga Online"
+    },
+    "cloud": {
+      "nav": "Simpanan cloud",
+      "title": "Simpanan cloud dan main offline",
+      "text": [
+        "Seluruh karier bisa dimainkan offline, dari kontrak pertamamu sampai Zenith Championship. Liga Online, simpanan cloud, iklan, dan pembelian butuh koneksi.",
+        "Simpanan cloud menyimpan kariermu dan memungkinkanmu melanjutkannya di ponsel baru: lewat Google Play Games di Android, serta Game Center dan iCloud di iOS."
+      ],
+      "extrasTitle": "Juga ada di game",
+      "extras": [
+        "Panduan Game yang menjelaskan setiap sistem, tab demi tab",
+        "Masukan di Pengaturan: kirim bug dan ide ke developer dan baca balasannya di dalam game",
+        "Pengaturan ukuran antarmuka",
+        "{languages} bahasa, dengan komentar laga yang disuarakan dalam bahasa Inggris atau Turki"
+      ]
+    },
+    "pricing": {
+      "nav": "Harga",
+      "title": "Cara game ini dibiayai",
+      "text": [
+        "{game} gratis diunduh dan gratis dimainkan, dengan iklan. Iklan berhadiah adalah pilihanmu: tonton satu untuk mendapat bonus, beberapa kali sehari. Di region yang tidak mendukung iklan, hadiahnya diberikan tanpa iklan. Iklan bisa muncul saat kamu kembali ke Markas setelah laga atau di antara game dalam satu seri. Tidak ada iklan banner, dan tidak ada iklan yang menyela laga, draft, atau upacara penandatanganan dan trofi.",
+        "PRO adalah pembelian sekali bayar yang opsional, bukan langganan. PRO menghapus iklan, memberi hadiah tanpa menonton iklan, membuat pelatihmu men-draft di setiap laga (sekali sehari tanpa PRO), membuka tiga slot karier alih-alih satu, dan memungkinkanmu membuat klub sendiri. PRO tidak memberi keuntungan di Liga Online.",
+        "Pembelian opsional lainnya adalah empat skenario tambahan dan paket koin untuk Liga Online. Tidak ada gacha dan tidak ada loot box."
+      ],
+      "points": ["Gratis dimainkan", "PRO sekali bayar, tanpa langganan", "Tanpa gacha, tanpa loot box"]
+    }
+  }
+}

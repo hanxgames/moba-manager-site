@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Mises à jour et notes de version de Moba Manager",
+    "description": "Chaque mise à jour de Moba Manager : Coach Esport, avec sa date, ses versions Android et iOS et ses notes complètes, de la plus récente à la plus ancienne.",
+    "heading": "Actus"
+  },
+  "hero": {
+    "eyebrow": "Mises à jour",
+    "title": "Mises à jour et notes de version de {game}",
+    "intro": [
+      "Chaque mise à jour de {gameFull} avec ses notes de version, de la plus récente à la plus ancienne. Le jeu est sorti sur Android le {android} et sur iOS le {ios}."
+    ]
+  },
+  "how": {
+    "title": "Comment les mises à jour te parviennent",
+    "items": [
+      "Les mises à jour passent par l'App Store et Google Play. Les versions Android et iOS ont chacune leur numéro, donc chaque entrée ci-dessous indique les deux.",
+      "Quand une nouvelle version est disponible, le jeu affiche une fenêtre avec un bouton qui ouvre la boutique. Si ta version est trop ancienne, le jeu te demande de mettre à jour avant de continuer.",
+      "Après certaines mises à jour, des cartes Nouveautés sur le QG te mènent directement aux nouvelles fonctionnalités."
+    ]
+  },
+  "latest": "Dernière",
+  "updateTitle": "Mise à jour {version}",
+  "released": "Sortie",
+  "platforms": "Versions",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "Les notes de cette mise à jour ne sont disponibles qu'en anglais.",
+  "listLabel": "Toutes les mises à jour",
+  "permalink": "Lien vers cette mise à jour"
+}

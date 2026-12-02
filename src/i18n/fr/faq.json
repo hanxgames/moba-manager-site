@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "FAQ Moba Manager : prix, jeu hors ligne, sauvegardes, aide",
+    "description": "Réponses sur Moba Manager : Coach Esport de HanX Games : prix, pubs et PRO, jeu hors ligne, sauvegarde cloud, Ligue en ligne et suppression de compte.",
+    "heading": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "Aide",
+    "title": "Questions fréquentes",
+    "intro": [
+      "Des réponses claires sur {gameFull}, le jeu de manager esport pour iOS et Android de {developer}. Tu ne trouves pas ta question ? Écris à [{email}](email)."
+    ]
+  },
+  "toc": {
+    "label": "Thèmes"
+  },
+  "anchorLabel": "Lien vers cette réponse",
+  "groups": [
+    {
+      "id": "game",
+      "title": "Le jeu",
+      "items": [
+        {
+          "id": "what-is-moba-manager",
+          "q": "Qu'est-ce que Moba Manager ?",
+          "a": [
+            "{gameFull} est un jeu de manager esport pour iPhone, iPad et Android, créé par {developer}. Tu es le coach d'une équipe MOBA professionnelle : tu construis l'effectif, tu gagnes la draft, tu règles la tactique et tu prends les décisions pendant le match. Chaque match 5v5 se joue ensuite en 3D comme une retransmission en direct.",
+            "En plus de la carrière, il y a une Ligue en ligne, où tu coaches face à d'autres managers, et une série de Scénarios avec des départs prêts à jouer."
+          ]
+        },
+        {
+          "id": "do-i-control-champions",
+          "q": "Est-ce que je contrôle les champions ?",
+          "a": [
+            "Non. Tu ne contrôles jamais un champion, et il n'y a ni visée ni jeu de réflexes. Tu choisis les joueurs, les champions et le plan de jeu, et pendant le match, tu règles le style, tu joues des cartes tactiques et tu appelles un temps mort. Les dix champions jouent ensuite le match tout seuls, guidés par les attributs de tes joueurs et par tes décisions. Le [guide du débutant](page:guide) explique chaque décision."
+          ]
+        },
+        {
+          "id": "how-many-champions",
+          "q": "Combien y a-t-il de champions ?",
+          "a": [
+            "Il y a {champions} champions, {championsPerRole} pour chacun des {roles} rôles (Top, Jungle, Mid, ADC et Support). {flexChampions} d'entre eux sont des champions flex, capables de jouer deux rôles. Chaque champion a un passif et quatre compétences. Tu les retrouves tous sur la [page des champions](page:champions)."
+          ]
+        },
+        {
+          "id": "languages",
+          "q": "Dans quelles langues Moba Manager est-il disponible ?",
+          "a": [
+            "Le jeu existe en {languages} langues : français, anglais, turc, indonésien, portugais du Brésil, espagnol, vietnamien et allemand. Tu peux changer de langue à tout moment dans les Paramètres. Les voix des commentateurs sont en anglais et en turc."
+          ]
+        },
+        {
+          "id": "same-as-other-moba-manager",
+          "q": "Est-ce le même jeu que MOBA Manager sur Steam, mobamanager.gg ou mobamanager.net ?",
+          "a": [
+            "Non. {gameFull} est le jeu mobile de {developer}, disponible sur l'[App Store](appStore) et [Google Play](googlePlay). Les produits au nom proche, comme des jeux sur Steam, un jeu de navigateur sur mobamanager.gg et une bêta Windows sur mobamanager.net, sont des produits sans rapport, créés par d'autres personnes. {developer} n'a aucun lien avec eux."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Prix et achats",
+      "items": [
+        {
+          "id": "is-it-free",
+          "q": "Moba Manager est-il gratuit ? Y a-t-il des pubs ?",
+          "a": [
+            "Oui, le jeu se télécharge gratuitement et se joue gratuitement, avec des publicités. Les publicités avec récompense, c'est toi qui choisis : tu en regardes une quand tu veux sa récompense, comme un bonus de victoire doublé ou un scouting gratuit. Une publicité plein écran peut apparaître quand tu retournes au QG après un match ou entre les parties d'une série, mais pas après ton premier match.",
+            "Il n'y a pas de bannières, et aucune publicité n'interrompt un match, la draft ni les cérémonies de signature et de trophée. Dans les régions où les publicités ne sont pas disponibles, les récompenses sont données sans pub."
+          ]
+        },
+        {
+          "id": "what-is-pro",
+          "q": "Que comprend PRO ?",
+          "a": [
+            "PRO est un achat unique et facultatif, pas un abonnement. Il supprime les publicités, t'accorde les récompenses sans regarder de pub, permet à ton coach de drafter à ta place à chaque match (une fois par jour sans PRO), te donne trois emplacements de carrière au lieu d'un, te permet de créer ton propre club avec son nom, son tag et son blason, et ajoute un badge PRO."
+          ]
+        },
+        {
+          "id": "gacha-loot-boxes",
+          "q": "Y a-t-il du gacha ou des loot boxes ?",
+          "a": [
+            "Non. Il n'y a ni gacha ni loot box. Tous les achats sont facultatifs : PRO ; des Scénarios supplémentaires (Le Sauvetage est gratuit, les quatre autres sont des achats uniques facultatifs) ; un Pack Fondateur à durée limitée, avec un futur crack pour ton académie et un budget de fondation ; un pack Supporter qui n'ajoute qu'un badge de remerciement ; et des packs de jetons pour la Ligue en ligne.",
+            "PRO n'apporte aucun avantage en Ligue en ligne. Ta première Ligue en ligne est gratuite avec un compte lié, et tu peux gagner des jetons gratuits chaque jour."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "Plateformes et sauvegardes",
+      "items": [
+        {
+          "id": "platforms",
+          "q": "Sur quels appareils peut-on jouer à Moba Manager ?",
+          "a": [
+            "{game} existe sur iPhone et iPad via l'[App Store](appStore) et sur Android via [Google Play](googlePlay). Il se joue en mode paysage."
+          ]
+        },
+        {
+          "id": "offline",
+          "q": "Peut-on jouer à Moba Manager hors ligne ?",
+          "a": [
+            "Oui. Toute la carrière, du premier contrat au Zenith Championship, se joue sans connexion internet. Il faut une connexion pour la Ligue en ligne, la sauvegarde cloud, les publicités et les achats."
+          ]
+        },
+        {
+          "id": "new-phone",
+          "q": "Comment garder ma carrière quand je change de téléphone ?",
+          "a": [
+            "Utilise la sauvegarde cloud. Sur Android, ta carrière est sauvegardée sur ton compte Google Play Games ; sur iPhone et iPad, elle passe par Game Center et iCloud. Sur ton nouveau téléphone, connecte-toi au même compte et reprends ta carrière là où tu l'avais laissée. La sauvegarde cloud demande une connexion internet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Carrière",
+      "items": [
+        {
+          "id": "season",
+          "q": "Comment fonctionne une saison dans Moba Manager ?",
+          "a": [
+            "Une année compte {seasonsPerYear} saisons : le Split d'hiver, la Continental Cup, le Split d'été et le Zenith Championship, le championnat du monde à 16 équipes. Le monde compte {clubs} clubs dans {regions} régions. La montée et la relégation entre l'Apex League et la Rising League se décident une fois par an. Le [calendrier de la saison](page:guide#calendar) dans le guide donne tous les détails."
+          ]
+        },
+        {
+          "id": "difficulty",
+          "q": "Peut-on choisir la difficulté ?",
+          "a": [
+            "Oui. Au début d'une carrière, choisis Standard, Difficile ou Impitoyable dans la fenêtre Règles de carrière, qui détaille chaque différence chiffres à l'appui. Tu peux changer la difficulté pour l'année suivante dans Paramètres > Carrière. Avec un club de Rising League, tu peux aussi choisir Repartir de zéro : un effectif de six jeunes joueurs, peu d'argent et chaque infrastructure au niveau 1."
+          ]
+        },
+        {
+          "id": "scenarios",
+          "q": "Qu'est-ce que les Scénarios ?",
+          "a": [
+            "Les Scénarios sont des départs prêts à jouer : une situation donnée, un objectif clair et des médailles à gagner. Il y en a {scenarios} : Le Sauvetage est gratuit, et Du fond au sommet, Révolution Académie, Géant déchu et Garder la couronne sont des achats uniques facultatifs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Ligue en ligne",
+      "items": [
+        {
+          "id": "online-league",
+          "q": "Comment fonctionne la Ligue en ligne ?",
+          "a": [
+            "La Ligue en ligne est indépendante de ta carrière. Crée une ligue entre amis avec un code d'invitation, ou rejoins la Ligue officielle, qui ouvre chaque jour. Une ligue compte 8 ou 10 clubs et se termine par une demi-finale et une finale.",
+            "Les matchs se jouent sur le serveur chaque soir. Avant chacun, tu donnes tes consignes, et après, tu lis une analyse du match. Tu peux activer les notifications de match pour recevoir un rappel et le résultat sur ton téléphone. Il n'y a pas de chat, et tu peux signaler ou bloquer d'autres managers. Plus de détails sur la [page de la Ligue en ligne](page:onlineLeague)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Assistance",
+      "items": [
+        {
+          "id": "feedback",
+          "q": "Comment envoyer un avis ou signaler un bug ?",
+          "a": [
+            "Utilise le formulaire Avis dans le jeu : ouvre-le depuis les Paramètres ou depuis le Guide du jeu, envoie ton rapport de bug, ta suggestion ou ton idée, et lis la réponse du développeur dans le jeu. Le formulaire est disponible à partir de la version 2.1.1 sur Android et 1.1.1 sur iOS. Tu peux aussi écrire à [{email}](email) ou poster dans la communauté [r/MobaManager](reddit) sur Reddit."
+          ]
+        },
+        {
+          "id": "delete-account",
+          "q": "Comment supprimer mon compte et mes données ?",
+          "a": [
+            "Suis la section sur la suppression de ton compte et de tes données dans la [politique de confidentialité](deleteAccount). Elle explique comment demander la suppression, dans le jeu ou par e-mail à [{email}](email), ce qui est supprimé et ce qui est conservé."
+          ]
+        },
+        {
+          "id": "news",
+          "q": "Où suivre les mises à jour et les actus ?",
+          "a": [
+            "Chaque mise à jour est listée avec ses notes sur la [page des actus](page:news). {developer} publie aussi sur [Instagram](instagram) et [TikTok](tiktok), et les joueurs se retrouvent sur [r/MobaManager](reddit) sur Reddit."
+          ]
+        }
+      ]
+    }
+  ],
+  "more": {
+    "title": "Une autre question ?",
+    "text": "Écris à [{email}](email) ou envoie-la depuis le formulaire Avis dans les Paramètres du jeu. Pour comprendre le fonctionnement de chaque partie du jeu, lis le [guide du débutant](page:guide)."
+  }
+}

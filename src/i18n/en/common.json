@@ -1,0 +1,58 @@
+{
+  "skipLink": "Skip to content",
+  "nav": {
+    "label": "Main",
+    "menu": "Menu",
+    "home": "Home",
+    "features": "Features",
+    "champions": "Champions",
+    "onlineLeague": "Online League",
+    "guide": "Guide",
+    "news": "News",
+    "faq": "FAQ",
+    "compare": "Esports manager games",
+    "press": "Press kit"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "{game} home",
+  "playFree": "Play free",
+  "language": {
+    "label": "Language",
+    "choose": "Choose a language"
+  },
+  "stores": {
+    "label": "Download {game}",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play"
+  },
+  "download": {
+    "eyebrow": "Free on iOS and Android",
+    "title": "Take the coach's seat",
+    "text": "Download {gameFull}, sign your first contract and build a team that wins the draft. The whole career plays offline."
+  },
+  "footer": {
+    "about": "{gameFull} is a MOBA esports manager game for iOS and Android by {developer}.",
+    "game": "Game",
+    "learn": "Learn",
+    "studio": "Studio",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "follow": "Follow",
+    "languages": "Languages",
+    "madeBy": "Made by",
+    "copyright": "© {year} {developer}. All rights reserved."
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "notFound": {
+    "title": "Page not found | {game}",
+    "description": "This page does not exist. Go back to the {gameFull} home page.",
+    "eyebrow": "404",
+    "heading": "This page is not on the map",
+    "text": "The address may have changed, or the page was never here. Start again from the home page.",
+    "home": "Back to the home page",
+    "otherLanguages": "Home page in other languages"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Como jogar Moba Manager: guia para iniciantes",
+    "description": "Sua primeira temporada no Moba Manager: Coach de Esports, do início da carreira ao planejamento do ano: elenco, draft e decisões no dia de jogo.",
+    "heading": "Guia para iniciantes"
+  },
+  "hero": {
+    "eyebrow": "Guia para iniciantes",
+    "title": "Como jogar {game}: guia para iniciantes",
+    "intro": [
+      "Este guia acompanha a sua primeira temporada no {gameFull}, na ordem em que você encontra as coisas no jogo: assinar o primeiro contrato, conhecer o elenco, preparar uma partida, o draft, o dia de jogo, as semanas entre as partidas e o desenho do ano.",
+      "Você nunca controla um campeão. Você é o técnico: escolhe os jogadores, os campeões e o plano, e toma as decisões enquanto a partida se desenrola em 3D. Tudo abaixo trata dessas decisões."
+    ]
+  },
+  "toc": {
+    "label": "Neste guia"
+  },
+  "tipLabel": "Dica do técnico",
+  "sections": {
+    "start": {
+      "title": "Comece sua carreira",
+      "paragraphs": [
+        "Uma carreira nova abre com a Jornada do Manager, cinco passos que terminam na sua primeira coletiva de imprensa."
+      ],
+      "steps": [
+        "Crie seu manager: um nome, um retrato, um histórico como Ex-Profissional ou Analista de Dados, que define sua reputação inicial, e uma filosofia de treino. Cada filosofia combina com um plano de jogo, e jogar o seu plano dá +1% de desempenho ao time.",
+        "Veja quais clubes têm interesse em você. Conforme a sua reputação, cada clube aparece como Com proposta, Aberto a conversar ou Entrevista dura.",
+        "Passe pela entrevista da diretoria. O presidente faz três perguntas (quatro em um clube exigente) e um medidor de satisfação precisa chegar ao nível exigido pelo clube. A meta que você prometer vira a meta da temporada se for mais ambiciosa que a da diretoria.",
+        "Feche o contrato. A diretoria oferece três pacotes: dinheiro para contratações logo de cara, uma diretoria paciente que dá tempo a você ou investimento nas instalações.",
+        "Assine na cerimônia de contratação e encare a imprensa pela primeira vez."
+      ],
+      "more": [
+        "Você pode assumir um clube da Apex League, a primeira divisão, ou da Rising League, a segunda divisão, onde o orçamento é pequeno e a meta é o acesso. Com o PRO, também dá para criar seu próprio clube, com nome, sigla e escudo próprios.",
+        "Ao começar, a janela de Regras da Carreira define a dificuldade: Padrão, Difícil ou Brutal. Cada diferença está listada ali com seus números, e você pode mudar a dificuldade do próximo ano em Configurações > Carreira. Com um clube da Rising League, você também pode escolher Começar do Zero: o elenco é refeito em torno de seis jovens, o caixa é apertado, todas as instalações começam no nível 1 e o primeiro ano não tem meta."
+      ],
+      "tip": "Em uma carreira nova, a faixa do auxiliar técnico na página Início guia você pela primeira semana em quatro passos: escolher um patrocinador, definir o foco do treino, escolher um plano de jogo e conhecer o elenco."
+    },
+    "squad": {
+      "title": "Seu elenco e as cinco funções",
+      "paragraphs": [
+        "Um time joga com cinco jogadores, um em cada função: Top, Jungle, Mid, ADC (o atirador da rota inferior) e Suporte. Defina seus cinco titulares na página Elenco. Um jogador usado fora da sua função perde 3 pontos em todos os atributos, então coloque um especialista em cada função."
+      ],
+      "list": [
+        "A nota é o nível do jogador hoje; o potencial é o teto até onde ele pode crescer. Os jovens crescem em direção ao potencial. Com a idade, a mecânica começa a cair, e depois dos 30 um jogador pode se aposentar.",
+        "São seis atributos: Mecânica, Tomada de Decisão, Trabalho em Equipe, Frieza, Agressividade e Leitura de Mapa. A agressividade é um estilo, então mais alta nem sempre é melhor.",
+        "A moral sobe com vitórias e tempo de jogo e cai com derrotas e tempo no banco. Um jogador com a moral baixa joga pior.",
+        "Partidas e treinos gastam energia. Abaixo de 40 de energia, o jogador fica mais fraco e com mais risco de lesão; o descanso e a Gaming House recuperam a energia.",
+        "O entrosamento cresce enquanto os mesmos cinco jogam juntos. Mudar a escalação com frequência o reduz, e as contratações novas começam com entrosamento baixo.",
+        "Cada jogador tem um nível de maestria de 1 a 5 estrelas em cada campeão da sua função, e a maestria faz diferença nas partidas.",
+        "No máximo 2 jogadores de regiões estrangeiras podem estar entre os seus titulares."
+      ],
+      "tip": "Mantenha um time titular estável enquanto o entrosamento cresce e só faça rodízio quando a energia ou as lesões obrigarem."
+    },
+    "prepare": {
+      "title": "Prepare uma partida",
+      "paragraphs": [
+        "Toque em PREPARAR PARTIDA na página Início quando o elenco, a tática e o treino estiverem definidos. Um dia de jogo tem quatro passos: Rival, Draft, Plano e Assistir.",
+        "O passo Rival mostra as anotações dos olheiros sobre o adversário. Com a Sala de Análise no nível 3, você também vê o plano de jogo do rival antes da partida. Entre com o plano de counter que o seu analista sugere e seu time ganha +3% de desempenho.",
+        "No passo Plano, você escolhe um dos quatro planos de jogo e um estilo de jogo:"
+      ],
+      "list": [
+        "**Pressão Inicial**: o jungle invade e faz ganks com frequência. Abra vantagem cedo e termine o jogo rápido.",
+        "**Controle de Objetivos**: Aurora e Vesper vêm primeiro. Agrupe antes dos objetivos e controle a área.",
+        "**Scaling de Late Game**: faça farm com segurança, evite lutas desnecessárias e ganhe poder para o fim do jogo.",
+        "**Foco na Bot Lane**: o jungle e o mid alimentam a bot lane, e o ADC carrega."
+      ],
+      "more": [
+        "O estilo de jogo vai de Cauteloso a Agressivo, passando por Balanceado. A sintonia do plano mostra o quanto os seus campeões combinam com o plano: campeões de early game brilham com a Pressão Inicial, campeões de late game com o Scaling de Late Game.",
+        "Você também pode dar uma instrução a cada jogador (Livre, Agressivo, Cauteloso, Empurrar a rota ou Rotacionar), escolher o segundo feitiço de invocador e definir a Prioridade de Rota para mandar a ajuda do time para a rota superior, a do meio ou a inferior. A Prioridade de Rota também pode ser mudada durante a partida."
+      ],
+      "imageAlt": "O passo Plano antes de uma partida: os quatro planos de jogo, o estilo de jogo de Cauteloso a Agressivo, a sintonia do plano e as instruções dos jogadores"
+    },
+    "draft": {
+      "title": "Vença o draft",
+      "paragraphs": [
+        "Toda partida começa com um draft de pick e ban. Os times banem primeiro, depois escolhem em turnos, e cada time leva um campeão para cada função. O {game} tem {champions} campeões, {championsPerRole} para cada função."
+      ],
+      "list": [
+        "**Bans**: cada time bane {bansDefault} campeões por padrão. Escolha {bansOption} bans (3 + 2) em Configurações > Partidas e cada time bane mais dois depois dos seis primeiros picks.",
+        "Bana o campeão mais forte do rival e escolha os que os seus jogadores dominam: as estrelas nas cartas de campeão mostram a maestria deles.",
+        "**Picks flex**: {flexChampions} campeões jogam em duas funções. Você escolhe a função, pode trocar o espaço deles até o fim do draft, e o rival não tem como saber em que rota eles vão jogar.",
+        "**Combos e counters**: marcadores no draft mostram picks que funcionam bem juntos e opções que quebram a força de um rival. Toque em um marcador para ver o motivo.",
+        "O técnico rival faz o draft em resposta às suas escolhas.",
+        "**O meta**: um patch chega no começo de cada split e deixa alguns campeões mais fortes e outros mais fracos. A página Campeões mostra as notas do patch e o ranking do meta."
+      ],
+      "tip": "Não sabe o que um campeão faz? Toque no campeão na página Campeões e depois em ASSISTIR: o Campo de Treino mostra as habilidades dele ao vivo.",
+      "imageAlt": "O draft no Moba Manager: os jogadores dos dois times por função, a grade de campeões com estrelas de maestria e setas do meta, e três bans por time"
+    },
+    "matchDay": {
+      "title": "Dia de jogo: tome as decisões",
+      "paragraphs": [
+        "Escolha o quanto da partida você quer assistir. Dá para trocar enquanto ela roda, e o padrão é definido nas Configurações:"
+      ],
+      "list": [
+        "**Partida completa**: a partida inteira como numa transmissão, cerca de 11 a 13 minutos.",
+        "**Melhores momentos**: os trechos importantes, cerca de 6 minutos.",
+        "**Momentos-chave**: só os maiores momentos, cerca de 4 minutos.",
+        "**Placar rápido**: o resultado em cerca de 20 segundos. O auxiliar técnico joga as cartas por você."
+      ],
+      "more": [
+        "Durante a partida, abra o botão MANAGER. Ali você define a postura (Cauteloso, Balanceado ou Agressivo) e joga cartas táticas, cada uma com a sua recarga: Ir na Aurora, Caçar Vesper, Cerco, Ataque Total, Defender e Esperar, Voltar à Base, Invadir Selva e Troca de Objetivos. Aurora, a Fênix da Alvorada, dá poder duradouro; Vesper, a Serpente do Crepúsculo, dá um bônus temporário. Quando uma carta termina, o jogo diz se ela funcionou.",
+        "Toque na carta de um jogador para mudar a instrução dele ou na carta de um inimigo para definir um alvo de foco: seu time vai primeiro atrás desse campeão nas lutas. Quando o técnico tem uma sugestão, uma DICA azul acende no botão MANAGER; toque nela e a carta fica pronta.",
+        "Você tem uma pausa técnica por partida, com três conversas para escolher:"
+      ],
+      "timeouts": [
+        "**Calma**: tilt eliminado, moral +15; os jogadores jogam com mais cautela.",
+        "**Pressionar**: moral +10 e mais vontade de lutar e de trocar.",
+        "**Foco**: moral +10 e +4% de desempenho por 60 segundos."
+      ],
+      "after": [
+        "Se você não joga nenhuma carta, seu time simplesmente segue o plano de jogo, mas o técnico rival joga cartas. Depois da partida, você vê o MVP, as estatísticas e um relatório das suas decisões de manager, e, depois de algumas partidas, encara uma coletiva de imprensa.",
+        "Uma partida de liga é um jogo único. Os confrontos de copa, de Zenith e de playoff são, na maioria, séries melhor de três ou melhor de cinco. Com o formato Profissional em Configurações > Partidas, as partidas de liga viram melhor de três e as maiores vão até melhor de sete."
+      ],
+      "tip": "Quando o jogo marca um dos seus jogadores como TILT, a pausa técnica com a conversa Calma resolve.",
+      "imageAlt": "Decisões do manager durante uma partida: a postura de Cauteloso a Agressivo, oito cartas táticas e o botão da pausa técnica"
+    },
+    "between": {
+      "title": "Entre as partidas",
+      "paragraphs": [
+        "As semanas entre as partidas são onde as temporadas são ganhas. Antes de cada dia de jogo, defina o elenco, a tática e o treino. As Mensagens reúnem propostas, pedidos de jogadores e notícias de patrocinadores e da diretoria; algumas pedem uma decisão sua."
+      ],
+      "groups": [
+        {
+          "title": "Treino",
+          "items": [
+            "Escolha o foco da semana: um atributo, Maestria de Campeão ou Descanso. Os jogadores crescem nessa área; o Descanso não dá crescimento, mas recupera energia e moral.",
+            "Defina a intensidade como Leve, Normal ou Intenso. Um treino mais duro significa crescimento mais rápido e um desgaste maior de energia, e reduz a moral dos jogadores que não são profissionais.",
+            "Jogue um scrim por semana na página Treino. O resultado é imediato; ele pode aumentar o entrosamento e a maestria, mas gasta energia."
+          ]
+        },
+        {
+          "title": "Transferências e olheiros",
+          "items": [
+            "As contratações acontecem em duas janelas. Um acordo fechado fora de uma janela vira um pré-contrato, e o jogador chega quando a janela abre.",
+            "Uma proposta abre a mesa de negociação: apresente a sua proposta ou toque em PERSUADIR e pare o ponteiro na zona verde. Se a mesa perde a paciência, o outro lado vai embora.",
+            "A diretoria define um orçamento salarial semanal todo ano, e contratações e renovações não podem passar dele. As multas rescisórias reduzem o pedido salarial de um jogador; ao vender, você pode trocar parte do valor por uma parte na revenda seguinte.",
+            "Mande olheiros em Transferências > OLHEIROS; a primeira varredura de região é grátis. Contratar um jogador do exterior exige um relatório de observação completo.",
+            "Um jogador com contrato terminando sai no fim do ano. Fique com os jogadores que você quer usando RENOVAR CONTRATO na carta deles.",
+            "Os clubes rivais ficam de olho nos seus jogadores em boa fase: primeiro vêm os rumores no app de rede social do jogo, depois as propostas durante uma janela."
+          ]
+        },
+        {
+          "title": "Academia e clube",
+          "items": [
+            "A Academia traz jovens no fim de todo ano; quanto mais alto o nível dela, mais jovens aparecem e melhores eles são. Use SUBIR AO PRINCIPAL nos que estiverem prontos, na página Elenco.",
+            "Evolua o Centro de Treinamento, a Sala de Análise, a Gaming House e a Academia na página Clube. Cada nível também aumenta a manutenção.",
+            "No início de cada ano, dois patrocinadores escrevem para você: o patrocinador seguro paga uma quantia fixa toda semana, e o patrocínio de desempenho paga menos, mas soma um bônus a cada vitória.",
+            "Os jogadores podem se lesionar nas partidas. Use DESCANSAR com um jogador de lesão leve ou JOGAR para escalá-lo com uma nota mais baixa; a Equipe Médica na Gaming House reduz o risco.",
+            "Os resultados aumentam ou reduzem a confiança da diretoria. Se ela ficar abaixo da linha de demissão mostrada na página Clube, você é demitido no fim do ano, mas clubes menores podem aparecer com propostas."
+          ]
+        }
+      ],
+      "tip": "Você não pode contratar ninguém enquanto o caixa do clube está no vermelho, então acompanhe o fluxo semanal em Clube > Finanças antes do último dia da janela.",
+      "imageAlt": "O QG do clube entre as partidas: a próxima partida, a classificação, a confiança da diretoria, a moral do time, o orçamento e os menus do clube"
+    },
+    "calendar": {
+      "title": "O calendário da temporada",
+      "paragraphs": [
+        "Um ano no {game} tem {seasonsPerYear} estações, com até 26 dias de jogo para o seu clube. O mundo tem {clubs} clubes em {regions} regiões: sua região de origem tem a Apex League e a Rising League, com 8 clubes cada, e cada uma das quatro regiões estrangeiras tem a sua própria liga."
+      ],
+      "seasons": [
+        {
+          "name": "Split Inverno",
+          "text": "Uma liga de 7 rodadas em que cada clube enfrenta todos os outros uma vez. O líder depois da rodada 7 é o campeão do Inverno. A primeira janela de transferências vai da intertemporada até as primeiras rodadas do Inverno."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "Na primavera, uma copa de mata-mata com 16 times, com os clubes da Apex League e os dois primeiros da liga de cada região estrangeira. A segunda janela de transferências abre."
+        },
+        {
+          "name": "Split Verão",
+          "text": "Mais 7 rodadas, depois os playoffs dos quatro primeiros: semifinais e final. O vencedor do playoff é o campeão do ano. A janela fecha depois das primeiras rodadas do Verão."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "No outono, o campeonato mundial: 16 times das cinco regiões em quatro grupos de quatro, depois quartas de final (melhor de três), semifinais e final (melhor de cinco)."
+        }
+      ],
+      "more": [
+        "O acesso e o rebaixamento são decididos uma vez por ano na tabela combinada dos dois splits. Na Apex League, o 8º lugar cai e o 7º joga a repescagem; na Rising League, o campeão sobe e o 2º joga a repescagem. Três times da Apex League (quatro, se um deles venceu a Continental Cup) vão para o Zenith Championship.",
+        "No fim do ano, a Noite de Gala nomeia o MVP da Temporada, a Revelação do Ano, o Técnico do Ano e o Time da Temporada. Depois vem a intertemporada: renove contratos, faça transferências, invista nas instalações e toque em INICIAR NOVA TEMPORADA. Depois do Inverno e no fim do ano, outros clubes podem oferecer um emprego a você.",
+        "Vença o Zenith Championship e o mundo reage: com a Pressão do Topo ativada, os técnicos rivais se preparam para o plano que você mais usa e os grandes clubes vão atrás das suas estrelas. Depois do seu primeiro título do Zenith, você também pode começar uma nova carreira sob um juramento. As Metas Lendárias continuam depois dos troféus, e o Legado do Manager guarda suas insígnias e seu título entre as carreiras."
+      ],
+      "trophyAlt": {
+        "split": "Troféu da Apex League",
+        "cup": "Troféu da Continental Cup",
+        "zenith": "Troféu do Zenith Championship",
+        "awards": "Troféu da Noite de Gala"
+      }
+    }
+  },
+  "next": {
+    "title": "Continue",
+    "text": "O jogo também tem o seu próprio Guia do Jogo: toque no botão \"?\" no canto superior direito do QG para ver notas curtas sobre cada sistema.",
+    "links": {
+      "faq": "Perguntas frequentes",
+      "champions": "Conheça os campeões",
+      "features": "Todos os recursos",
+      "onlineLeague": "Como funciona a Liga Online"
+    }
+  }
+}

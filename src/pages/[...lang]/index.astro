@@ -1,0 +1,44 @@
+---
+/**
+ * Home page: one per language that has src/i18n/<lang>/home.json (plus common.json).
+ * Sections live in src/components/home/; the download block (section 10) and footer come from BaseLayout.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Hero from '~/components/home/Hero.astro';
+import Ticker from '~/components/home/Ticker.astro';
+import About from '~/components/home/About.astro';
+import FeatureRows from '~/components/home/FeatureRows.astro';
+import WatchMatch from '~/components/home/WatchMatch.astro';
+import Career from '~/components/home/Career.astro';
+import Champions from '~/components/home/Champions.astro';
+import Numbers from '~/components/home/Numbers.astro';
+import Faq from '~/components/home/Faq.astro';
+import { fmt, strings, type Lang } from '~/i18n';
+import { langStaticPaths } from '~/i18n/routes';
+import { gameNode, websiteNode } from '~/lib/schema';
+
+export const getStaticPaths = () => langStaticPaths('home');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'home');
+
+const jsonLd = [websiteNode(lang), await gameNode(lang, fmt(t.meta.gameDescription), t.meta.genre)];
+---
+
+<BaseLayout lang={lang} page="home" title={t.meta.title} description={t.meta.description} jsonLd={jsonLd}>
+  <Hero lang={lang} />
+  <Ticker lang={lang} />
+  <About lang={lang} />
+  <FeatureRows lang={lang} />
+  <WatchMatch lang={lang} />
+  <Career lang={lang} />
+  <Champions lang={lang} />
+  <Numbers lang={lang} />
+  <Faq lang={lang} />
+</BaseLayout>
+
+<script>
+  import { setupCounters, setupReveal } from '~/scripts/motion';
+  setupReveal();
+  setupCounters();
+</script>

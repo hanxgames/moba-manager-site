@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Kit de imprensa do Moba Manager: dados, logos, telas e artes",
+    "description": "Kit de imprensa do Moba Manager: Coach de Esports, da HanX Games, com ficha técnica, datas de lançamento, descrições, recursos, logos, telas e artes.",
+    "heading": "Kit de imprensa",
+    "genre": ["Manager de esports", "Gestão esportiva", "Estratégia", "Simulação"]
+  },
+  "hero": {
+    "eyebrow": "Imprensa e criadores de conteúdo",
+    "title": "Kit de imprensa do {game}",
+    "intro": [
+      "Tudo o que você precisa para escrever ou fazer vídeos sobre o {gameFull}: os principais dados, descrições prontas para usar, uma lista de recursos e logos, telas e artes para baixar."
+    ]
+  },
+  "toc": {
+    "label": "Neste kit"
+  },
+  "facts": {
+    "title": "Ficha técnica",
+    "rows": {
+      "name": { "label": "Nome", "value": "{gameFull}" },
+      "developer": { "label": "Desenvolvedora", "value": "{developer}" },
+      "genre": { "label": "Gênero", "value": "Jogo de manager de esports: gestão de time de MOBA, estratégia e simulação" },
+      "platforms": { "label": "Plataformas", "value": "iOS (App Store) e Android (Google Play), jogado na horizontal" },
+      "released": { "label": "Datas de lançamento", "value": "Android: {android} · iOS: {ios}" },
+      "version": { "label": "Versão atual", "value": "Android {android} · iOS {ios} ({date})" },
+      "price": { "label": "Modelo de preço", "value": "Grátis para jogar, com anúncios. Uma compra única opcional do PRO remove os anúncios. Sem gacha, sem loot box." },
+      "languages": { "label": "Idiomas", "value": "{languages}: inglês, turco, indonésio, português do Brasil, espanhol, vietnamita, alemão e francês. Narração das partidas em inglês e turco." },
+      "modes": { "label": "Modos", "value": "Carreira (jogável offline), Liga Online e Cenários" },
+      "stores": { "label": "Links das lojas", "appStore": "App Store (ID do app {appleId})", "googlePlay": "Google Play (pacote {androidPackage})" },
+      "website": { "label": "Site" },
+      "contact": { "label": "Contato de imprensa" }
+    }
+  },
+  "descriptions": {
+    "title": "Descrições",
+    "intro": "Use qualquer um dos textos como estão. Os dois podem ser encurtados, mas mantenha o nome completo na primeira menção.",
+    "shortLabel": "Descrição curta (cerca de 50 palavras)",
+    "short": "{gameFull} é um jogo de manager de esports para iOS e Android, da {developer}. Você é o técnico de um time profissional de MOBA: monta o elenco, vence o draft de pick e ban e comanda o time; depois, assiste a cada partida 5v5 em 3D, como numa transmissão ao vivo. É grátis para jogar.",
+    "longLabel": "Descrição longa (cerca de 150 palavras)",
+    "long": [
+      "{gameFull} é um jogo de manager de esports para iOS e Android, da {developer}. Você é o técnico de um time profissional de MOBA: monta o elenco, comanda o draft de pick e ban, define o plano de jogo e toma as decisões durante a partida com cartas táticas, uma postura e uma conversa na pausa técnica. Depois, cada partida 5v5 é exibida em 3D, como numa transmissão ao vivo. Você nunca controla um campeão.",
+      "Um ano tem {seasonsPerYear} estações, do Split Inverno ao Zenith Championship, em um mundo de {clubs} clubes em {regions} regiões. Escolha entre {champions} campeões no draft, negocie transferências, treine seus jogadores, faça uma academia crescer e mantenha a diretoria do seu lado. Na Liga Online, que é separada, você enfrenta outros managers. A carreira inteira roda offline. O {game} é grátis para jogar, com anúncios, uma compra única opcional do PRO os remove, e não há gacha nem loot box."
+    ]
+  },
+  "features": {
+    "title": "Principais recursos",
+    "items": [
+      "{champions} campeões, {championsPerRole} para cada uma das {roles} funções; {flexChampions} campeões flex jogam em duas funções.",
+      "Um draft de pick e ban antes de toda partida: {bansDefault} bans por time, ou {bansOption} como opção, com counters e combos mostrados nas cartas de campeão.",
+      "Antes da partida: quatro planos de jogo, um estilo de jogo, instruções para os jogadores e Prioridade de Rota.",
+      "Durante a partida: cartas táticas com recarga, a postura, alvos de foco e uma conversa na pausa técnica.",
+      "Partidas em 3D exibidas como numa transmissão, com câmera de transmissão, câmera lenta, narração, barra de chance de vitória e minimapa ao vivo.",
+      "{viewingModes} jeitos de assistir: Partida completa, Melhores momentos, Momentos-chave ou Placar rápido.",
+      "Um ano de {seasonsPerYear} estações: Split Inverno, Continental Cup, Split Verão e o Zenith Championship de 16 times.",
+      "{clubs} clubes em {regions} regiões, com acesso, rebaixamento e playoffs.",
+      "Transferências com negociações, multas rescisórias, parte na revenda, pré-contratos e último dia da janela; olheiros no exterior; uma academia para jovens.",
+      "Metas da diretoria, coletivas de imprensa, um app de rede social do jogo e uma Noite de Gala no fim do ano.",
+      "Liga Online: crie uma liga com amigos ou entre na Liga Oficial diária; as partidas são jogadas no servidor toda noite.",
+      "Níveis de dificuldade, Começar do Zero e {scenarios} Cenários com situações já montadas.",
+      "Carreira offline, save na nuvem e {languages} idiomas de interface."
+    ]
+  },
+  "downloads": {
+    "title": "Logos, telas e artes",
+    "intro": "Selecione uma imagem para baixar o arquivo em tamanho original.",
+    "download": "Baixar",
+    "logos": {
+      "title": "Logos",
+      "wordmark": "Logo do jogo",
+      "wordmarkAlt": "Logo do {gameFull}",
+      "icon": "Ícone do app",
+      "iconAlt": "Ícone do app {game}",
+      "hanxWhite": "Logo da {developer}, branca",
+      "hanxWhiteAlt": "Logo da {developer} em branco",
+      "hanxBlack": "Logo da {developer}, preta",
+      "hanxBlackAlt": "Logo da {developer} em preto",
+      "transparent": "transparente"
+    },
+    "screens": {
+      "title": "Capturas de tela",
+      "labels": {
+        "fight": "Partida",
+        "drawer": "Decisões do manager",
+        "draft": "Draft",
+        "plan": "Plano de jogo",
+        "hub": "QG do clube",
+        "social": "App de rede social",
+        "trophy": "Troféu",
+        "moment": "Momento-chave"
+      },
+      "items": {
+        "fight": "Uma partida 5v5 em 3D com a barra de placar, a barra de chance de vitória, o minimapa ao vivo e a linha do narrador",
+        "drawer": "Decisões do manager durante uma partida: a postura, oito cartas táticas e a pausa técnica",
+        "draft": "O draft de pick e ban: os dois times por função, a grade de campeões com estrelas de maestria e os bans",
+        "plan": "O passo Plano antes de uma partida: quatro planos de jogo, o estilo de jogo e as instruções dos jogadores",
+        "hub": "O QG do clube entre as partidas: próxima partida, classificação, confiança da diretoria, moral do time e orçamento",
+        "social": "O app de rede social do jogo: pulso da torcida, um post de um técnico rival e as opções de resposta do manager",
+        "trophy": "Uma comemoração de troféu depois de vencer a Apex League",
+        "moment": "Uma partida no modo Momentos-chave: um banner EM CHAMAS, o placar e o minimapa ao vivo"
+      }
+    },
+    "art": {
+      "title": "Arte principal",
+      "alt": "{name}, {title}: arte de campeão do {game}"
+    }
+  },
+  "usage": {
+    "title": "Como usar estes materiais",
+    "text": [
+      "A imprensa e os criadores de conteúdo podem usar as descrições, os logos, as telas e as artes desta página para falar do {game}: em artigos, análises, vídeos e transmissões.",
+      "Precisa de algo que não está aqui, como mais telas, artes em outro idioma ou uma entrevista? Escreva para [{email}](email)."
+    ]
+  },
+  "contact": {
+    "title": "Contato",
+    "text": "Imprensa, criadores e parceiros: [{email}](email).",
+    "follow": "Siga a {developer}"
+  }
+}

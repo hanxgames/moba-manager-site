@@ -1,0 +1,159 @@
+---
+/**
+ * Home FAQ: native <details>, works without JS. Answers are complete sentences so they can be quoted on their own.
+ * (Visible text only: FAQ rich results are gone, so no FAQPage markup.)
+ */
+import { fmt, strings, type Lang } from '~/i18n';
+import { pageExists, pageUrl } from '~/i18n/routes';
+import Icon from '~/components/ui/Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').faq;
+const common = strings(lang, 'common');
+const faqUrl = pageExists('faq') ? pageUrl('faq', lang) : undefined;
+---
+
+<section id="faq" class="faq section" aria-labelledby="faq-title">
+  <div class="container grid">
+    <h2 id="faq-title" class="display title" data-reveal>{t.title}</h2>
+    <div class="list" data-reveal-group>
+      {
+        t.items.map((item, i) => (
+          <details class="item" data-reveal open={i === 0}>
+            <summary>
+              <h3 class="q">{item.q}</h3>
+              <span class="toggle" aria-hidden="true">
+                <Icon name="chevron-down" size={22} />
+              </span>
+            </summary>
+            <p class="a">{fmt(item.a)}</p>
+          </details>
+        ))
+      }
+      {
+        faqUrl && (
+          <p class="more">
+            <a href={faqUrl}>
+              {common.nav.faq}
+              <Icon name="arrow-right" size={18} />
+            </a>
+          </p>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq {
+    background:
+      radial-gradient(60% 50% at 0% 50%, rgb(41 64 138 / 0.3), transparent 70%),
+      var(--navy-900);
+  }
+
+  .grid {
+    display: grid;
+    gap: 28px;
+  }
+
+  .title {
+    font-size: clamp(2.3rem, 7.6vw, 4rem);
+    max-width: 12ch;
+  }
+
+  .list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .item {
+    border: 1px solid rgb(255 201 74 / 0.4);
+    border-radius: var(--radius-m);
+    background: linear-gradient(180deg, rgb(24 38 92 / 0.9), rgb(11 19 52 / 0.92));
+    transition: border-color 0.2s;
+  }
+
+  .item[open] {
+    border-color: var(--gold-400);
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 56px;
+    padding: 12px 16px;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .q {
+    font-size: 1.06rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  summary:hover .q {
+    color: var(--gold-200);
+  }
+
+  .toggle {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgb(255 201 74 / 0.5);
+    border-radius: 50%;
+    color: var(--gold-300);
+    transition: transform 0.25s var(--ease-out);
+  }
+
+  .item[open] .toggle {
+    transform: rotate(180deg);
+  }
+
+  .a {
+    padding: 0 16px 18px;
+    color: var(--text-muted);
+    max-width: 75ch;
+  }
+
+  .more a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  @media (min-width: 960px) {
+    .grid {
+      grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .title {
+      position: sticky;
+      top: calc(var(--header-h) + 32px);
+    }
+
+    summary {
+      padding: 14px 22px;
+    }
+
+    .a {
+      padding: 0 22px 20px;
+    }
+  }
+</style>

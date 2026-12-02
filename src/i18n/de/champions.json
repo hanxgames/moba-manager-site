@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Alle {champions} Champions nach Rolle | {game} Champion-Guide",
+    "description": "Alle {champions} Champions in {gameFull} nach Rolle, mit Klasse, Powerkurve, Passive und vier Fähigkeiten. Du draftest sie, deine Spieler spielen sie.",
+    "heading": "Champions"
+  },
+  "index": {
+    "eyebrow": "Champion-Guide",
+    "title": "Alle {champions} Champions",
+    "intro": [
+      "Champions in {gameFull} werden gedraftet, nicht gespielt. Du bist der Coach: Vor jedem Match bannst du die Bedrohungen und wählst fünf Champions für deine fünf Spieler, die sie dann in ein 3D-5v5-Match führen. Du steuerst nie selbst einen Champion.",
+      "Es gibt {champions} Champions, {championsPerRole} für jede der {roles} Rollen: Top, Jungle, Mid, ADC (die Schützen-Rolle) und Support. Jeder hat eine Klasse, eine Powerkurve (früh am stärksten, ausgewogen oder spät am stärksten) und ein Set aus einer Passive und vier Fähigkeiten, deren letzte die Ultimate ist.",
+      "{flexChampions} davon sind Flex-Champions. Ein Flex-Champion kann für eine von zwei Rollen gedraftet werden und spielt im Match die Rolle des Spielers, für den du ihn auswählst. Flex-Champions stehen unter ihrer Hauptrolle und werden unter ihrer zweiten Rolle noch einmal genannt."
+    ],
+    "filterLabel": "Champions nach Rolle anzeigen",
+    "allRoles": "Alle Rollen",
+    "count": "{count} Champions",
+    "alsoPlays": "Flex-Champions, die auch {role} spielen können:",
+    "flex": "Flex",
+    "flexTitle": "Flex: {role} und {role2}",
+    "showing": "{role}-Champions werden angezeigt",
+    "showingAll": "Alle {champions} Champions werden angezeigt",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | {game} Champion-Guide",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Champion",
+    "artAlt": "Key Art von {name}, {title}",
+    "facts": "Champion-Fakten",
+    "role": "Rolle",
+    "roles": "Rollen",
+    "class": "Klasse",
+    "curve": "Powerkurve",
+    "flex": "Flex",
+    "melee": "Nahkampf",
+    "ranged": "Fernkampf",
+    "attack": "Angriffsart",
+    "abilitiesTitle": "Fähigkeiten",
+    "abilitiesIntro": "{name} hat eine Passive und vier Fähigkeiten. Die Cooldowns sind die, die auf der Champion-Karte im Spiel angezeigt werden.",
+    "passive": "Passive",
+    "ultimate": "Ultimate",
+    "keyLabel": "Taste",
+    "cooldown": "Cooldown",
+    "seconds": "{n} s",
+    "secondsLong": "{n} Sekunden",
+    "iconAlt": "Symbol von {ability}",
+    "draftTitle": "{name} im Draft",
+    "draft": {
+      "single": {
+        "melee": "{name} ist ein Nahkampf-Champion der Klasse {class} für die Rolle {role}.",
+        "ranged": "{name} ist ein Fernkampf-Champion der Klasse {class} für die Rolle {role}."
+      },
+      "flex": {
+        "melee": "{name} ist ein Flex-Champion: ein Nahkampf-Champion der Klasse {class}, den du für {role} oder {role2} draften kannst. Im Match spielt {name} die Rolle des Spielers, für den du ihn auswählst.",
+        "ranged": "{name} ist ein Flex-Champion: ein Fernkampf-Champion der Klasse {class}, den du für {role} oder {role2} draften kannst. Im Match spielt {name} die Rolle des Spielers, für den du ihn auswählst."
+      },
+      "curve": {
+        "early": "{name} ist früh im Match am stärksten. Der Spielplan Früher Druck belohnt Early-Game-Champions wie {name}; Late-Game-Scaling arbeitet gegen sie.",
+        "mid": "{name} hat eine ausgewogene Powerkurve. Der Spielplan Objective-Kontrolle belohnt ausgewogene Champions wie {name}.",
+        "late": "{name} wird im Lauf des Matches immer stärker. Der Spielplan Late-Game-Scaling belohnt Late-Game-Champions wie {name}; Früher Druck arbeitet gegen sie."
+      },
+      "botLane": {
+        "adc": "Kombiniere {name} im Spielplan Fokus auf Botlane mit einem Support, dessen Powerkurve ebenfalls {curve} ist, oder mit einem ausgewogenen Support.",
+        "adcBalanced": "Kombiniere {name} im Spielplan Fokus auf Botlane mit einem ausgewogenen Support.",
+        "support": "Kombiniere {name} im Spielplan Fokus auf Botlane mit einem ADC, dessen Powerkurve ebenfalls {curve} ist.",
+        "supportBalanced": "Im Spielplan Fokus auf Botlane passt ein ausgewogener Support wie {name} zu jedem ADC."
+      },
+      "practice": "Öffne {name} im Spiel auf der Champions-Seite und tippe auf ANSEHEN, um Fähigkeiten, Counter und Combos live auf dem Übungsplatz zu sehen."
+    },
+    "sameRole": "Weitere {role}-Champions",
+    "sameRoleFlex": "Flex",
+    "pager": "Weitere Champions",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "all": "Alle {champions} Champions",
+    "cta": {
+      "title": "Draft {name} in {game}",
+      "text": "Kostenlos für iOS und Android. Pick {name}, lege den Plan fest und sieh zu, wie das Match in 3D abläuft."
+    },
+    "model": {
+      "open": "In 3D ansehen",
+      "note": "Lädt ein interaktives 3D-Modell.",
+      "loading": "3D-Modell wird geladen …",
+      "error": "Das 3D-Modell konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.",
+      "close": "3D-Ansicht schließen",
+      "label": "3D-Modell von {name}",
+      "alt": "3D-Modell von {name}, {title}. Zum Drehen ziehen, zum Zoomen scrollen oder zwei Finger auseinanderziehen.",
+      "hint": "Ziehen zum Drehen · Scrollen oder Pinch zum Zoomen",
+      "ultimate": "Ultimate abspielen",
+      "rotate": "Automatisch drehen"
+    }
+  }
+}

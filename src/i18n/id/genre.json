@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Apa Itu Game Manajer Esports? Cara Kerja Genre Ini",
+    "description": "Apa itu game manajer esports, apa bedanya dengan bermain MOBA, apa kesamaannya dengan game olahraga, cocok untuk siapa, dan posisi Moba Manager.",
+    "heading": "Game manajer esports"
+  },
+  "hero": {
+    "eyebrow": "Genre",
+    "title": "Apa itu game manajer esports?",
+    "intro": [
+      "Game manajer esports adalah game strategi dan simulasi di mana kamu mengelola tim esports profesional alih-alih memainkan sendiri laganya. Kamu memilih pemain, mempersiapkan tiap lawan, dan mengambil keputusan; game memainkan laganya dan menunjukkan ke mana pilihanmu membawa timmu."
+    ]
+  },
+  "toc": {
+    "label": "Di halaman ini"
+  },
+  "sections": {
+    "difference": {
+      "title": "Mengelola tim bukan memainkan MOBA",
+      "paragraphs": [
+        "Di MOBA kamu mengendalikan satu champion secara real time, dan kemenangan bergantung pada mekanikmu sendiri: bidikan, refleks, dan reaksi cepat. Di game manajer esports kamu sama sekali tidak mengendalikan champion. Para pemainmu punya atribut yang menentukan seberapa baik mereka menjalankan rencana, dan tugasmu adalah semua hal di sekitar laga."
+      ],
+      "compare": {
+        "playing": "Bermain MOBA",
+        "managing": "Mengelola tim MOBA",
+        "rows": [
+          { "playing": "Kamu mengendalikan satu champion", "managing": "Kamu melatih lima pemain dan tidak mengendalikan satu pun" },
+          { "playing": "Skill berarti bidikan, timing, dan refleks", "managing": "Skill berarti pilihan: skuad, draft, game plan, dan keputusan" },
+          { "playing": "Satu laga dalam satu waktu", "managing": "Satu musim penuh berisi laga, transfer, dan latihan" },
+          { "playing": "Kamu memilih champion sendiri", "managing": "Kamu menjalankan draft untuk seluruh tim, pick dan ban" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "Yang sama dengan game manajemen olahraga",
+      "paragraphs": [
+        "Kalau kamu pernah main game manajer sepak bola, sebagian besar pekerjaannya akan terasa akrab. Yang terbawa:"
+      ],
+      "carries": [
+        "Membangun skuad: rating pemain, potensi, form, moral, dan kontrak.",
+        "Transfer dan scouting: bernegosiasi, merekrut, dan menjual dalam batas anggaran.",
+        "Latihan dan pembinaan pemain muda, serta fasilitas yang meningkatkan keduanya.",
+        "Taktik yang diatur sebelum laga dan disesuaikan selama laga berlangsung.",
+        "Musim dengan liga, piala, promosi, dan degradasi, serta manajemen yang menetapkan target."
+      ],
+      "differentIntro": "Yang berbeda:",
+      "different": [
+        "Draft. Sebelum setiap laga, kedua tim mem-ban champion lalu memilih satu untuk tiap role. Draft yang bagus bisa menentukan laga sebelum dimulai.",
+        "Meta. Patch keseimbangan membuat sebagian champion lebih kuat dan sebagian lebih lemah, sehingga pick yang paling efektif berubah sepanjang musim.",
+        "Format seri. Laga besar sering berupa seri Bo3, Bo5, atau lebih panjang, di mana draft harus menyesuaikan dari game ke game.",
+        "Role tetap. Satu tim MOBA punya lima role tetap, dan setiap pemain adalah spesialis di salah satunya."
+      ]
+    },
+    "who": {
+      "title": "Cocok untuk siapa",
+      "list": [
+        "Penggemar MOBA yang menikmati strategi sebuah laga, draft, dan macro game, lebih dari mekaniknya.",
+        "Pemain yang suka merencanakan, membaca angka, dan membangun tim selama banyak musim.",
+        "Pemain game manajemen yang penasaran dengan esports.",
+        "Orang yang ingin mengikuti laga sebagai penonton dan pelatih, bukan memainkannya dengan tangan."
+      ]
+    },
+    "fit": {
+      "title": "Posisi Moba Manager",
+      "paragraphs": [
+        "{gameFull} adalah game manajer esports untuk iOS dan Android dari {developer}. Kamu melatih tim MOBA profesional dalam karier penuh dengan {seasonsPerYear} musim setahun, di dunia berisi {clubs} klub di {regions} region, dengan {champions} champion untuk di-draft. Setiap laga 5v5 disimulasikan dan ditampilkan dalam 3D seperti siaran. Berikut yang dilakukan dan tidak dilakukannya:"
+      ],
+      "imageAlt": "Laga 3D di Moba Manager: champion bertarung di samping Aurora, Phoenix Fajar, di bawah bar skor, bar peluang menang, dan minimap langsung",
+      "tableCaption": "Yang dilakukan dan tidak dilakukan Moba Manager",
+      "colFeature": "Fitur",
+      "colAnswer": "Di Moba Manager",
+      "yes": "Ya",
+      "no": "Tidak",
+      "rows": [
+        { "feature": "Kamu mengendalikan champion selama laga", "answer": "no", "note": "Kamu melatih. Laga berlangsung sendiri dari draft, game plan, dan keputusanmu." },
+        { "feature": "Setiap laga disimulasikan dan ditampilkan dalam 3D", "answer": "yes", "note": "Tonton laga penuh, sorotan, momen penting, atau hanya hasilnya." },
+        { "feature": "Draft pick dan ban sebelum setiap laga", "answer": "yes", "note": "{bansDefault} ban per tim secara default, {bansOption} sebagai opsi, dan {flexChampions} champion flex yang memainkan dua role." },
+        { "feature": "Keputusan selama laga", "answer": "yes", "note": "Sikap, kartu taktik dengan cooldown, target fokus, dan satu arahan timeout." },
+        { "feature": "Transfer, scouting, latihan, dan akademi", "answer": "yes", "note": "Negosiasi, klausul pelepasan, bursa transfer, dan anggaran gaji." },
+        { "feature": "Karier penuh dengan liga dan piala", "answer": "yes", "note": "Promosi dan degradasi, playoff, Continental Cup, dan Zenith Championship." },
+        { "feature": "Seluruh karier bisa dimainkan offline", "answer": "yes", "note": "Liga Online, simpanan cloud, iklan, dan pembelian butuh koneksi." },
+        { "feature": "Bermain melawan manajer lain", "answer": "yes", "note": "Di Liga Online, terpisah dari kariermu. Laga dimainkan di server setiap malam." },
+        { "feature": "Chat dengan pemain lain", "answer": "no", "note": "Liga Online tidak punya chat. Kamu bisa melaporkan atau memblokir manajer." },
+        { "feature": "Gacha atau loot box", "answer": "no", "note": "Gratis dengan iklan. PRO adalah pembelian sekali bayar yang opsional dan menghapus iklan." },
+        { "feature": "Langganan", "answer": "no", "note": "Tidak ada pembelian di game yang berupa langganan." }
+      ]
+    }
+  },
+  "next": {
+    "title": "Lihat sendiri",
+    "text": "Baca bagaimana musim pertama berjalan di [panduan pemula](page:guide), atau temukan jawaban cepat di [FAQ](page:faq)."
+  }
+}

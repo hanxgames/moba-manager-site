@@ -1,0 +1,159 @@
+---
+/**
+ * "What is Moba Manager?": a plain definition for people (and assistants) who have never heard of the game, next to a
+ * fact table. Dates and counts come from src/config/site.ts.
+ */
+import { GAME } from '~/config/site';
+import { fmt, formatDate, strings, type Lang } from '~/i18n';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').about;
+const f = t.facts;
+const released = fmt(f.released.value, {
+  android: formatDate(GAME.released.android, lang),
+  ios: formatDate(GAME.released.ios, lang),
+});
+
+const rows = [
+  [f.genre.label, fmt(f.genre.value)],
+  [f.platforms.label, fmt(f.platforms.value)],
+  [f.price.label, fmt(f.price.value)],
+  [f.modes.label, fmt(f.modes.value)],
+  [f.languages.label, fmt(f.languages.value)],
+  [f.developer.label, fmt(f.developer.value)],
+  [f.released.label, released],
+  [f.offline.label, fmt(f.offline.value)],
+];
+
+// Split "What is Moba Manager?" so the name can take the gold gradient.
+const title = t.title;
+const name = GAME.name;
+const at = title.indexOf(name);
+---
+
+<section id="about" class="about section" aria-labelledby="about-title">
+  <div class="container grid">
+    <div class="text" data-reveal>
+      <h2 id="about-title" class="display title">
+        {at >= 0 ? <>{title.slice(0, at)}<span class="gold">{name}</span>{title.slice(at + name.length)}</> : title}
+      </h2>
+      <PlaybookLines variant="play" class="lines" />
+      {t.paragraphs.map((p) => <p>{fmt(p)}</p>)}
+    </div>
+
+    <div class="facts panel" data-reveal>
+      <h3 class="facts-title">{t.factsTitle}</h3>
+      <dl>
+        {
+          rows.map(([term, value]) => (
+            <div class="row">
+              <dt>{term}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    background:
+      radial-gradient(70% 60% at 85% 20%, rgb(41 64 138 / 0.35), transparent 70%),
+      linear-gradient(180deg, var(--navy-950), var(--navy-900));
+  }
+
+  .grid {
+    display: grid;
+    gap: 36px;
+  }
+
+  .title {
+    font-size: clamp(2.4rem, 8vw, 4rem);
+  }
+
+  .text :global(.lines) {
+    width: 220px;
+    margin: 14px 0 6px;
+  }
+
+  .text p {
+    max-width: 62ch;
+    margin-top: 16px;
+    color: var(--text-muted);
+    font-size: 1.06rem;
+  }
+
+  .text p:first-of-type {
+    color: var(--text);
+    font-size: 1.14rem;
+  }
+
+  .facts {
+    padding: 22px 18px 10px;
+    align-self: start;
+  }
+
+  .facts-title {
+    margin-bottom: 6px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  dl {
+    margin: 0;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr);
+    gap: 14px;
+    padding: 12px 0;
+  }
+
+  .row + .row {
+    border-top: 1px solid rgb(255 201 74 / 0.2);
+  }
+
+  dt {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.02rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+  }
+
+  dd {
+    color: var(--text);
+    font-size: 0.98rem;
+    line-height: 1.45;
+  }
+
+  @media (min-width: 900px) {
+    .grid {
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .facts {
+      padding: 28px 30px 16px;
+    }
+
+    .row {
+      grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr);
+    }
+  }
+</style>

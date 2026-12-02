@@ -1,0 +1,84 @@
+---
+/**
+ * Real 404 page (GitHub Pages serves it with status 404 for any missing path). English, noindex, links built with
+ * the base path so they work at any depth.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import { DEFAULT_LANG, LANG_META, fmt, strings } from '~/i18n';
+import { pageLangs, pageUrl } from '~/i18n/routes';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+
+const lang = DEFAULT_LANG;
+const t = strings(lang, 'common').notFound;
+const homes = pageLangs('home')
+  .filter((l) => l !== lang)
+  .map((l) => ({ lang: l, href: pageUrl('home', l)! }));
+---
+
+<BaseLayout lang={lang} title={fmt(t.title)} description={fmt(t.description)} noindex>
+  <section class="nf container">
+    <PlaybookLines variant="play" class="lines" />
+    <p class="code display gold-text" aria-hidden="true">{t.eyebrow}</p>
+    <h1 class="display title">{t.heading}</h1>
+    <p class="text">{t.text}</p>
+    <a class="btn-gold" href={pageUrl('home', lang)}>{t.home}</a>
+    {
+      homes.length > 0 && (
+        <nav class="others" aria-label={t.otherLanguages}>
+          <ul role="list">
+            {homes.map((h) => (
+              <li>
+                <a href={h.href} hreflang={LANG_META[h.lang].hreflang} lang={LANG_META[h.lang].hreflang}>
+                  {LANG_META[h.lang].native}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </section>
+</BaseLayout>
+
+<style>
+  .nf {
+    display: grid;
+    justify-items: center;
+    gap: 18px;
+    padding-block: clamp(72px, 14vw, 160px);
+    text-align: center;
+  }
+
+  .nf :global(.lines) {
+    width: min(320px, 80%);
+  }
+
+  .code {
+    font-size: clamp(5rem, 22vw, 9rem);
+  }
+
+  .title {
+    font-size: clamp(2rem, 7vw, 3.4rem);
+    max-width: 18ch;
+  }
+
+  .text {
+    max-width: 46ch;
+    color: var(--text-muted);
+  }
+
+  .others ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 18px;
+    margin: 8px 0 0;
+    padding: 0;
+  }
+
+  .others a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+</style>

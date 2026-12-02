@@ -1,0 +1,205 @@
+---
+/**
+ * Eight varied champions (portrait, name, title, role) and a link to all of them once the champions page exists.
+ * Names and labels come from src/data/game/champions.json; the pick is in src/config/home.ts.
+ */
+import { Image } from 'astro:assets';
+import { HOME } from '~/config/home';
+import { fmt, strings, type Lang } from '~/i18n';
+import { pageExists, pageUrl } from '~/i18n/routes';
+import { championBySlug, championPortrait, label, loc } from '~/lib/game';
+import Icon from '~/components/ui/Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').champions;
+const allUrl = pageExists('champions') ? pageUrl('champions', lang) : undefined;
+
+const list = HOME.featuredChampions
+  .map((slug) => ({ champ: championBySlug(slug), img: championPortrait(slug) }))
+  .filter((c) => c.champ && c.img)
+  .map(({ champ, img }) => ({
+    name: champ!.name,
+    title: loc(champ!.title, lang),
+    role: label('roles', champ!.role, lang),
+    cls: label('classes', champ!.class, lang),
+    color: champ!.color,
+    img: img!,
+    // Champion pages are added by a later lane under /champions/<slug>/.
+    href: allUrl ? `${allUrl}${champ!.slug}/` : undefined,
+  }));
+---
+
+<section id="champions" class="champions section" aria-labelledby="champions-title">
+  <div class="container">
+    <header class="head" data-reveal>
+      <p class="eyebrow">{t.eyebrow}</p>
+      <h2 id="champions-title" class="display title">{t.title}</h2>
+      <p class="intro">{fmt(t.intro)}</p>
+    </header>
+
+    <ul class="grid" role="list" data-reveal-group>
+      {
+        list.map((c) => {
+          const Tag = c.href ? 'a' : 'div';
+          return (
+            <li data-reveal>
+              <Tag class="tile" href={c.href} style={`--champ:${c.color}`}>
+                <span class="art">
+                  <Image
+                    src={c.img}
+                    alt={fmt(t.portraitAlt, { name: c.name, title: c.title })}
+                    width={256}
+                    height={256}
+                    widths={[160, 256]}
+                    sizes="(min-width: 1000px) 256px, 44vw"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="name">{c.name}</span>
+                  <span class="sub">{c.title}</span>
+                  <span class="role">
+                    {c.role} · {c.cls}
+                  </span>
+                </span>
+              </Tag>
+            </li>
+          );
+        })
+      }
+    </ul>
+
+    {
+      allUrl && (
+        <p class="all">
+          <a class="btn-gold" href={allUrl}>
+            {fmt(t.all)}
+            <Icon name="arrow-right" size={20} />
+          </a>
+        </p>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .champions {
+    background:
+      radial-gradient(70% 50% at 50% 0%, rgb(41 64 138 / 0.4), transparent 70%),
+      var(--navy-950);
+  }
+
+  .head {
+    max-width: 760px;
+  }
+
+  .title {
+    margin-top: 8px;
+    font-size: clamp(2.4rem, 8vw, 4.2rem);
+  }
+
+  .intro {
+    margin-top: 14px;
+    max-width: 60ch;
+    color: var(--text-muted);
+    font-size: 1.06rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 36px 0 0;
+    padding: 0;
+  }
+
+  .tile {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius-m);
+    background: var(--panel-bg);
+    color: var(--text);
+    text-decoration: none;
+    box-shadow: var(--shadow-deep);
+    transition:
+      transform 0.25s var(--ease-out),
+      box-shadow 0.25s var(--ease-out);
+  }
+
+  a.tile:hover,
+  a.tile:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-deep), 0 0 0 2px var(--gold-400);
+  }
+
+  .art {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    background:
+      radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--champ) 55%, transparent), transparent 70%),
+      var(--navy-800);
+    border-bottom: 2px solid var(--gold-500);
+  }
+
+  .art :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s var(--ease-out);
+  }
+
+  a.tile:hover .art :global(img) {
+    transform: scale(1.05);
+  }
+
+  .meta {
+    display: grid;
+    gap: 2px;
+    padding: 10px 12px 12px;
+  }
+
+  .name {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.45rem;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .sub {
+    color: var(--gold-300);
+    font-size: 0.86rem;
+    line-height: 1.3;
+  }
+
+  .role {
+    margin-top: 4px;
+    color: var(--text-dim);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .all {
+    margin-top: 32px;
+    text-align: center;
+  }
+
+  @media (min-width: 700px) {
+    .grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+  }
+</style>

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "What Is an Esports Manager Game? How the Genre Works",
+    "description": "What an esports manager game is, how it differs from playing a MOBA, what it shares with sports management games, who it suits and where Moba Manager fits.",
+    "heading": "Esports manager games"
+  },
+  "hero": {
+    "eyebrow": "The genre",
+    "title": "What is an esports manager game?",
+    "intro": [
+      "An esports manager game is a strategy and simulation game in which you run a professional esports team instead of playing the matches yourself. You choose the players, prepare for each opponent and make the decisions; the game plays the matches out and shows you what your choices led to."
+    ]
+  },
+  "toc": {
+    "label": "On this page"
+  },
+  "sections": {
+    "difference": {
+      "title": "Managing a team is not playing a MOBA",
+      "paragraphs": [
+        "In a MOBA you control one champion in real time, and winning depends on your own mechanics: aim, reflexes and fast reactions. In an esports manager game you control no champion at all. Your players have attributes that decide how well they carry out the plan, and your job is everything around the match."
+      ],
+      "compare": {
+        "playing": "Playing a MOBA",
+        "managing": "Managing a MOBA team",
+        "rows": [
+          { "playing": "You control one champion", "managing": "You coach five players and control none" },
+          { "playing": "Skill means aim, timing and reflexes", "managing": "Skill means choices: roster, draft, plan and calls" },
+          { "playing": "One match at a time", "managing": "A whole season of matches, transfers and training" },
+          { "playing": "You pick your own champion", "managing": "You run the draft for the whole team, picks and bans" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "What it shares with sports management games",
+      "paragraphs": [
+        "If you have played football management games, much of the job will feel familiar. What carries over:"
+      ],
+      "carries": [
+        "Building a squad: player ratings, potential, form, morale and contracts.",
+        "Transfers and scouting: negotiating, signing and selling within a budget.",
+        "Training and youth development, and facilities that improve both.",
+        "Tactics set before the match and adjusted while it plays.",
+        "Seasons with leagues, cups, promotion and relegation, and a board that sets goals."
+      ],
+      "differentIntro": "What is different:",
+      "different": [
+        "The draft. Before every match, both teams ban champions and then pick one for each role. A good draft can decide a match before it starts.",
+        "The meta. Balance patches make some champions stronger and others weaker, so the best picks change during a season.",
+        "Series formats. Big matches are often best-of-three, best-of-five or longer series, where the draft has to adapt from game to game.",
+        "Fixed roles. A MOBA team has five set roles, and each player is a specialist in one of them."
+      ]
+    },
+    "who": {
+      "title": "Who it suits",
+      "list": [
+        "MOBA fans who enjoy the strategy of a match, the draft and the macro game, more than the mechanics.",
+        "Players who like planning, reading numbers and building a team over many seasons.",
+        "Management game players who are curious about esports.",
+        "People who want to follow a match like a viewer and coach, not play it with their hands."
+      ]
+    },
+    "fit": {
+      "title": "Where Moba Manager fits",
+      "paragraphs": [
+        "{gameFull} is an esports manager game for iOS and Android by {developer}. You coach a professional MOBA team through a full career of {seasonsPerYear} seasons a year, in a world of {clubs} clubs in {regions} regions, with {champions} champions to draft. Every 5v5 match is simulated and shown in 3D like a broadcast. Here is what it does and does not do:"
+      ],
+      "imageAlt": "A 3D match in Moba Manager: champions fight beside Aurora, the Dawn Phoenix, under the score bar, the win-chance bar and the live minimap",
+      "tableCaption": "What Moba Manager does and does not do",
+      "colFeature": "Feature",
+      "colAnswer": "In Moba Manager",
+      "yes": "Yes",
+      "no": "No",
+      "rows": [
+        { "feature": "You control champions during matches", "answer": "no", "note": "You coach. Matches play out on their own from your draft, plan and calls." },
+        { "feature": "Every match is simulated and shown in 3D", "answer": "yes", "note": "Watch a full match, highlights, key moments or only the result." },
+        { "feature": "A pick-and-ban draft before every match", "answer": "yes", "note": "{bansDefault} bans per team by default, {bansOption} as an option, and {flexChampions} flex champions who play two roles." },
+        { "feature": "Calls during the match", "answer": "yes", "note": "Stance, tactic cards with cooldowns, a focus target and one timeout talk." },
+        { "feature": "Transfers, scouting, training and an academy", "answer": "yes", "note": "Negotiations, release clauses, transfer windows and a wage budget." },
+        { "feature": "A full career with leagues and cups", "answer": "yes", "note": "Promotion and relegation, playoffs, the Continental Cup and the Zenith Championship." },
+        { "feature": "The whole career plays offline", "answer": "yes", "note": "The Online League, cloud save, ads and purchases need a connection." },
+        { "feature": "Play against other managers", "answer": "yes", "note": "In the Online League, separate from your career. Matches are played on the server every evening." },
+        { "feature": "Chat with other players", "answer": "no", "note": "The Online League has no chat. You can report or block managers." },
+        { "feature": "Gacha or loot boxes", "answer": "no", "note": "Free to play with ads. PRO is an optional one-time purchase that removes them." },
+        { "feature": "A subscription", "answer": "no", "note": "No purchase in the game is a subscription." }
+      ]
+    }
+  },
+  "next": {
+    "title": "See it for yourself",
+    "text": "Read how a first season goes in the [beginner's guide](page:guide), or find quick answers in the [FAQ](page:faq)."
+  }
+}

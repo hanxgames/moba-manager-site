@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Moba Manager Updates and Release Notes",
+    "description": "Every Moba Manager: Esports Coach update with its date, its Android and iOS version numbers and the full release notes, newest first.",
+    "heading": "News"
+  },
+  "hero": {
+    "eyebrow": "Updates",
+    "title": "{game} updates and release notes",
+    "intro": [
+      "Every update to {gameFull} with its release notes, newest first. The game was first released on Android on {android} and on iOS on {ios}."
+    ]
+  },
+  "how": {
+    "title": "How updates reach you",
+    "items": [
+      "Updates come through the App Store and Google Play. Android and iOS builds have their own version numbers, so each entry below lists both.",
+      "When a new version is out, the game shows a window with a button that opens the store. If your version is too old, the game asks you to update before you continue.",
+      "After some updates, What's New cards on the HQ take you straight to the new features."
+    ]
+  },
+  "latest": "Latest",
+  "updateTitle": "Update {version}",
+  "released": "Released",
+  "platforms": "Versions",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "The notes for this update are available in English only.",
+  "listLabel": "All updates",
+  "permalink": "Link to this update"
+}

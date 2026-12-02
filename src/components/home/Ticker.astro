@@ -1,0 +1,139 @@
+---
+/**
+ * "BREAKING" strip with real feature headlines scrolling sideways. The list is in the HTML once for assistive tech;
+ * a second, aria-hidden copy makes the loop seamless. Pauses on hover / focus; static and scrollable with reduced
+ * motion.
+ */
+import { fmt, strings, type Lang } from '~/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').ticker;
+const items = t.items.map((i) => fmt(i));
+---
+
+<section class="ticker" aria-label={t.label}>
+  <p class="label" aria-hidden="true"><span>{t.label}</span></p>
+  <div class="viewport" tabindex="0">
+    <div class="track">
+      <ul role="list">
+        {items.map((text) => <li>{text}</li>)}
+      </ul>
+      <ul role="list" aria-hidden="true" class="copy">
+        {items.map((text) => <li>{text}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ticker {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: stretch;
+    height: 48px;
+    background: linear-gradient(180deg, #0d1640, #0a1230);
+    border-block: 1px solid transparent;
+    border-image: var(--gold-line) 1;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+  }
+
+  .label {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    flex: none;
+    padding: 0 18px 0 14px;
+    background: linear-gradient(180deg, #ff5a68, #d61f35);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+    box-shadow: 6px 0 16px rgb(0 0 0 / 0.4);
+  }
+
+  .label span {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.15rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .viewport {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    -webkit-mask: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    mask: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  }
+
+  .track {
+    display: flex;
+    width: max-content;
+    height: 100%;
+  }
+
+  ul {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--text);
+  }
+
+  li::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    margin: 0 22px;
+    border-radius: 50%;
+    background: var(--gold-400);
+    box-shadow: 0 0 8px var(--gold-400);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .track {
+      animation: ticker 70s linear infinite;
+    }
+
+    .viewport:hover .track,
+    .viewport:focus-within .track,
+    .viewport:focus .track {
+      animation-play-state: paused;
+    }
+  }
+
+  @keyframes ticker {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .viewport {
+      overflow-x: auto;
+    }
+
+    .copy {
+      display: none;
+    }
+  }
+</style>

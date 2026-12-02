@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Ligue en ligne : coache face à de vrais managers | {game}",
+    "description": "Dans la Ligue en ligne de {gameFull}, tu crées une ligue entre amis ou tu rejoins la Ligue officielle, puis tu donnes tes consignes.",
+    "heading": "Ligue en ligne"
+  },
+  "hero": {
+    "eyebrow": "Mode en ligne",
+    "title": "Ligue en ligne",
+    "intro": [
+      "La Ligue en ligne est le mode en ligne de {gameFull}. Tu diriges un club face à de vrais managers dans une ligue de 8 ou 10 clubs. Les matchs se jouent sur le serveur chaque soir : tu prépares l'équipe, tu donnes tes consignes et tu lis le rapport de match.",
+      "Elle est indépendante de ta carrière. Tu reçois un nouveau club pour chaque ligue, et rien de ta carrière, PRO compris, n'est transféré."
+    ],
+    "chips": ["Gratuit pour participer", "8 ou 10 clubs", "Des matchs chaque soir", "Pas de chat"],
+    "imageAlt": "Illustration du jeu : l'arène du Zenith, éclairée pour un match"
+  },
+  "how": {
+    "title": "Comment se déroule une ligue",
+    "steps": [
+      {
+        "title": "Crée une ligue ou rejoins-en une",
+        "text": [
+          "Crée une ligue entre amis : choisis son nom, ses règles et l'heure des matchs, puis partage le code d'invitation à six caractères. Tes amis la rejoignent avec ce code, et l'IA dirige les clubs restés vides, si bien que la ligue peut démarrer avant d'être complète.",
+          "Ou rejoins la Ligue officielle. Dans chacune des trois régions (Europe, Asie et Amériques), une nouvelle ligue démarre chaque soir, à une heure que le jeu affiche dans ton fuseau horaire : gratuite, ouverte à tous, 8 clubs sur 9 jours."
+        ]
+      },
+      {
+        "title": "Choisis le format",
+        "text": [
+          "Une ligue entre amis compte 8 ou 10 clubs et se joue en une seule phase ou en matchs aller-retour. Les quatre premiers vont en demi-finales, puis en finale. Les heures de match s'affichent dans le fuseau horaire de chaque manager."
+        ]
+      },
+      {
+        "title": "Donne tes consignes",
+        "text": [
+          "Avant chaque journée, tu règles tes consignes en cinq étapes : étudier le rival, choisir les cinq titulaires, remplir la liste de bans et la liste de picks de la draft, choisir le plan de jeu et, si tu veux, envoyer l'équipe en bootcamp.",
+          "Tu peux modifier tes consignes jusqu'à 10 minutes avant le match. Si tu n'en donnes pas de nouvelles, les dernières sont utilisées ; sans aucune consigne, ton coach prépare le match comme l'IA."
+        ]
+      },
+      {
+        "title": "Le serveur joue le match",
+        "text": [
+          "À l'heure de match de la ligue, le serveur joue tous les matchs, que tu sois connecté ou non. La draft se déroule étape par étape à partir des consignes des deux managers, et le résultat découle de la force de l'effectif, de la maîtrise des champions, des contres et des combos de la draft, du plan de jeu et de la cohésion de l'équipe."
+        ]
+      },
+      {
+        "title": "Lis le rapport de match",
+        "text": [
+          "À ta prochaine ouverture du jeu, le rapport affiche le résultat, tes chances de victoire d'avant-match et les points que chaque facteur a apportés : la draft, l'effectif lane par lane, la maîtrise, le plan et la cohésion."
+        ]
+      },
+      {
+        "title": "Entre les journées",
+        "text": [
+          "Entraîne tes joueurs, joue des scrims contre des clubs de ta ligue (ils ne comptent pas au classement), améliore ton staff, et achète et vends des joueurs avec les autres managers. Le marché ferme 10 minutes avant chaque match. Le vainqueur de la ligue ajoute un trophée à sa salle des trophées."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Durée des ligues",
+    "caption": "Nombre de jours que dure une ligue entre amis, demi-finales et finale comprises",
+    "clubs": "Clubs",
+    "single": "Une seule phase",
+    "double": "Aller-retour",
+    "days": "{n} jours",
+    "official": "La Ligue officielle compte toujours 8 clubs et se joue en une seule phase : 9 jours."
+  },
+  "coins": {
+    "title": "Comment fonctionnent les jetons",
+    "intro": "Les jetons sont la monnaie propre à la Ligue en ligne. Ils restent sur ton compte en ligne ; ta carrière et PRO n'ont aucun effet dessus.",
+    "items": [
+      {
+        "title": "Pour bien démarrer",
+        "text": "Lie ton compte et tu reçois un cadeau de départ en jetons, une seule fois par compte. Ta première ligue est gratuite avec un compte lié, la Ligue officielle est toujours gratuite, et créer d'autres ligues coûte des jetons."
+      },
+      {
+        "title": "Gagner des jetons",
+        "text": "Invite des amis : quand un ami lie son compte et donne ses consignes sur trois jours différents, vous recevez tous les deux des jetons. Tu peux aussi regarder une publicité facultative pour des jetons quelques fois par jour, et donner tes consignes sur au moins deux jours différents d'une Ligue officielle pour gagner une récompense de classement."
+      },
+      {
+        "title": "Dépenser des jetons",
+        "text": "Les jetons paient les indemnités de transfert et des boosts facultatifs : un bootcamp qui renforce ton équipe pour un match, le huis clos qui empêche l'analyste du rival de lire tes plans ce jour-là, des scrims supplémentaires et le saut du temps d'entraînement. Les bootcamps et les huis clos sont limités par ligue."
+      },
+      {
+        "title": "Des ligues équitables",
+        "text": "Quand tu crées une ligue, tu peux désactiver n'importe quel boost pour tous ses participants. Le réglage se verrouille au lancement de la ligue."
+      },
+      {
+        "title": "Acheter des jetons",
+        "text": "Les packs de jetons sont en vente dans la boutique du jeu. Les acheter est facultatif."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Sécurité",
+    "items": [
+      { "title": "Pas de chat", "text": "Il n'y a pas de chat dans la Ligue en ligne : les managers ne peuvent pas s'envoyer de messages." },
+      { "title": "Filtre de noms", "text": "Un filtre bloque les noms offensants." },
+      { "title": "Signaler", "text": "Signale un manager ou une ligue depuis le jeu. Les signalements sont examinés." },
+      { "title": "Bloquer", "text": "Bloque n'importe quel manager. Son nom et les noms des ligues qu'il a créées sont masqués sur ton appareil ; annule le blocage dans Profil > Bloqués." }
+    ]
+  },
+  "needs": {
+    "title": "Ce qu'il te faut",
+    "items": [
+      "Une connexion internet. La carrière se joue hors ligne ; la Ligue en ligne, non.",
+      "Une version à jour du jeu.",
+      "Un profil en ligne avec le nom de manager que verront tes rivaux.",
+      "Recommandé : lie le jeu à Google Play Games sur Android ou à Game Center sur iOS. La liaison donne droit au cadeau de départ et conserve tes ligues et tes jetons sur un nouveau téléphone ou après une réinstallation.",
+      "Facultatif : les notifications de match te rappellent de donner tes consignes avant le match et t'informent des résultats et des offres de transfert. Tu peux les désactiver à tout moment dans les Paramètres."
+    ]
+  },
+  "cta": {
+    "title": "Lance ta première ligue",
+    "text": "{game} est gratuit sur iOS et Android. Crée une ligue entre amis ou rejoins la Ligue officielle de ce soir."
+  },
+  "more": {
+    "features": "Toutes les fonctionnalités",
+    "champions": "Les {champions} champions"
+  }
+}

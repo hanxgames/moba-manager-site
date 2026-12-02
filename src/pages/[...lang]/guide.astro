@@ -1,0 +1,279 @@
+---
+/**
+ * Beginner's guide: the first season in the order a new coach meets it. Copy: src/i18n/<lang>/guide.json
+ * (sources: the in-game Game Guide, docs/TASARIM.md, docs/PRO_YAPI.md and the game's own screen texts).
+ */
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/content/PageHero.astro';
+import Toc from '~/components/content/Toc.astro';
+import Tip from '~/components/content/Tip.astro';
+import Shot from '~/components/content/Shot.astro';
+import RichText from '~/components/content/RichText.astro';
+import NextLinks from '~/components/content/NextLinks.astro';
+import { plainText } from '~/components/content/rich';
+import '~/components/content/content.css';
+import { strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+import { gameImage, screen } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('guide');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'guide');
+const c = strings(lang, 'common');
+const s = t.sections;
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('guide', lang) },
+];
+
+const toc = [
+  { id: 'start', label: s.start.title },
+  { id: 'squad', label: s.squad.title },
+  { id: 'prepare', label: s.prepare.title },
+  { id: 'draft', label: s.draft.title },
+  { id: 'match-day', label: s.matchDay.title },
+  { id: 'between', label: s.between.title },
+  { id: 'calendar', label: s.calendar.title },
+];
+const num = (id: string) => String(toc.findIndex((x) => x.id === id) + 1).padStart(2, '0');
+
+const shots = {
+  plan: screen('plan', lang),
+  draft: screen('draft', lang),
+  drawer: screen('drawer', lang),
+  hub: screen('hub', lang),
+};
+
+const trophies = [
+  { img: gameImage('trophy/apex-league.png'), alt: s.calendar.trophyAlt.split },
+  { img: gameImage('trophy/continental-cup.png'), alt: s.calendar.trophyAlt.cup },
+  { img: gameImage('trophy/apex-league.png'), alt: s.calendar.trophyAlt.split },
+  { img: gameImage('trophy/zenith-championship.png'), alt: s.calendar.trophyAlt.zenith },
+];
+
+const nextLinks = [
+  { href: pageUrl('faq', lang), label: t.next.links.faq },
+  { href: pageUrl('champions', lang), label: t.next.links.champions },
+  { href: pageUrl('features', lang), label: t.next.links.features },
+  { href: pageUrl('onlineLeague', lang), label: t.next.links.onlineLeague },
+];
+---
+
+<BaseLayout lang={lang} page="guide" title={plainText(t.meta.title)} description={plainText(t.meta.description)} breadcrumbs={crumbs}>
+  <PageHero lang={lang} crumbs={crumbs} eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} bg="dawn" />
+
+  <div class="c-body">
+    <div class="container c-layout">
+      <aside class="c-aside">
+        <Toc label={t.toc.label} items={toc} />
+      </aside>
+
+      <article class="c-article">
+        <Toc label={t.toc.label} items={toc} variant="chips" class="c-toc-inline" />
+
+        <!-- 1. Start your career -->
+        <section id="start" class="c-section" aria-labelledby="start-title">
+          <h2 id="start-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('start')}</span>{s.start.title}</h2>
+          <div class="c-prose">
+            {s.start.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+            <ol class="c-steps" role="list">
+              {s.start.steps.map((p) => <RichText as="li" text={p} lang={lang} />)}
+            </ol>
+            {s.start.more.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          <Tip lang={lang} label={t.tipLabel} text={s.start.tip} />
+        </section>
+
+        <!-- 2. Squad and roles -->
+        <section id="squad" class="c-section" aria-labelledby="squad-title">
+          <h2 id="squad-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('squad')}</span>{s.squad.title}</h2>
+          <div class="c-prose">
+            {s.squad.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+            <ul class="c-list" role="list">
+              {s.squad.list.map((p) => <RichText as="li" text={p} lang={lang} />)}
+            </ul>
+          </div>
+          <Tip lang={lang} label={t.tipLabel} text={s.squad.tip} />
+        </section>
+
+        <!-- 3. Prepare for a match -->
+        <section id="prepare" class="c-section" aria-labelledby="prepare-title">
+          <h2 id="prepare-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('prepare')}</span>{s.prepare.title}</h2>
+          <div class="c-prose">
+            {s.prepare.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+            <ul class="c-list" role="list">
+              {s.prepare.list.map((p) => <RichText as="li" text={p} lang={lang} />)}
+            </ul>
+            {s.prepare.more.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          {shots.plan && <Shot src={shots.plan} alt={s.prepare.imageAlt} />}
+        </section>
+
+        <!-- 4. The draft -->
+        <section id="draft" class="c-section" aria-labelledby="draft-title">
+          <h2 id="draft-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('draft')}</span>{s.draft.title}</h2>
+          <div class="c-prose">
+            {s.draft.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+            <ul class="c-list" role="list">
+              {s.draft.list.map((p) => <RichText as="li" text={p} lang={lang} />)}
+            </ul>
+          </div>
+          {shots.draft && <Shot src={shots.draft} alt={s.draft.imageAlt} />}
+          <Tip lang={lang} label={t.tipLabel} text={s.draft.tip} />
+        </section>
+
+        <!-- 5. Match day -->
+        <section id="match-day" class="c-section" aria-labelledby="match-day-title">
+          <h2 id="match-day-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('match-day')}</span>{s.matchDay.title}</h2>
+          <div class="c-prose">
+            {s.matchDay.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+            <ul class="c-list" role="list">
+              {s.matchDay.list.map((p) => <RichText as="li" text={p} lang={lang} />)}
+            </ul>
+            {s.matchDay.more.map((p) => <RichText text={p} lang={lang} />)}
+            <ul class="c-cards c-cards--3 talks" role="list">
+              {s.matchDay.timeouts.map((p) => <RichText as="li" text={p} lang={lang} class="panel talk" />)}
+            </ul>
+            {s.matchDay.after.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          {shots.drawer && <Shot src={shots.drawer} alt={s.matchDay.imageAlt} />}
+          <Tip lang={lang} label={t.tipLabel} text={s.matchDay.tip} />
+        </section>
+
+        <!-- 6. Between matches -->
+        <section id="between" class="c-section" aria-labelledby="between-title">
+          <h2 id="between-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('between')}</span>{s.between.title}</h2>
+          <div class="c-prose">
+            {s.between.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          <div class="groups">
+            {
+              s.between.groups.map((g) => (
+                <div class="group">
+                  <h3 class="c-h3">{g.title}</h3>
+                  <ul class="c-list" role="list">
+                    {g.items.map((p) => <RichText as="li" text={p} lang={lang} />)}
+                  </ul>
+                </div>
+              ))
+            }
+          </div>
+          {shots.hub && <Shot src={shots.hub} alt={s.between.imageAlt} />}
+          <Tip lang={lang} label={t.tipLabel} text={s.between.tip} />
+        </section>
+
+        <!-- 7. The season calendar -->
+        <section id="calendar" class="c-section" aria-labelledby="calendar-title">
+          <h2 id="calendar-title" class="display c-h2"><span class="c-num gold-text" aria-hidden="true">{num('calendar')}</span>{s.calendar.title}</h2>
+          <div class="c-prose">
+            {s.calendar.paragraphs.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+          <ol class="year" role="list">
+            {
+              s.calendar.seasons.map((season, i) => (
+                <li class="season panel">
+                  {trophies[i]?.img && (
+                    <Image
+                      class="trophy"
+                      src={trophies[i].img!}
+                      alt={trophies[i].alt}
+                      width={88}
+                      densities={[1, 2]}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
+                  <span class="season-num" aria-hidden="true">{i + 1}</span>
+                  <h3 class="c-h3">{season.name}</h3>
+                  <RichText text={season.text} lang={lang} class="season-text" />
+                </li>
+              ))
+            }
+          </ol>
+          <div class="c-prose">
+            {s.calendar.more.map((p) => <RichText text={p} lang={lang} />)}
+          </div>
+        </section>
+
+        <NextLinks lang={lang} title={t.next.title} text={t.next.text} links={nextLinks} />
+      </article>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .talks {
+    margin-block: 4px;
+  }
+
+  .talks :global(.talk) {
+    padding: 14px 16px;
+    color: var(--text);
+    font-size: 0.98rem;
+  }
+
+  .groups {
+    display: grid;
+    gap: 28px;
+  }
+
+  .group {
+    display: grid;
+    gap: 12px;
+    max-width: 72ch;
+  }
+
+  .year {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .season {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 8px;
+    padding: 18px 18px 20px;
+  }
+
+  .season :global(.trophy) {
+    width: 72px;
+    height: auto;
+    filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.45));
+  }
+
+  .season-num {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 2.6rem;
+    line-height: 1;
+    color: rgb(255 201 74 / 0.22);
+  }
+
+  .season :global(.season-text) {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+  }
+
+  @media (min-width: 720px) {
+    .year {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1240px) {
+    .year {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+</style>

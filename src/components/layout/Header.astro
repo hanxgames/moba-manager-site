@@ -1,0 +1,287 @@
+---
+/**
+ * Site header: wordmark, main nav (from src/config/nav.ts), language switch, PLAY FREE.
+ * Below 960px the nav folds into a <details> menu, so it works without JS.
+ */
+import { HEADER_NAV } from '~/config/nav';
+import { fmt, strings, type Lang } from '~/i18n';
+import { pageUrl, type PageKey, type Params } from '~/i18n/routes';
+import { resolveNav } from '~/lib/nav';
+import { withBase } from '~/lib/url';
+import Icon from '~/components/ui/Icon.astro';
+import PlayFree from '~/components/ui/PlayFree.astro';
+import LangSwitch from './LangSwitch.astro';
+import Wordmark from './Wordmark.astro';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+  params?: Params;
+}
+
+const { lang, page, params } = Astro.props;
+const t = strings(lang, 'common');
+const links = resolveNav(HEADER_NAV, lang);
+const home = pageUrl('home', lang) ?? withBase('');
+---
+
+<header class="site-header">
+  <div class="bar container">
+    <a class="brand" href={home} aria-label={fmt(t.homeLink)}>
+      <Wordmark alt="" height={44} eager />
+    </a>
+
+    <nav class="nav-desktop" aria-label={t.nav.label}>
+      <ul role="list">
+        {
+          links.map((l) => (
+            <li>
+              <a href={l.href} aria-current={l.page === page ? 'page' : undefined}>
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <LangSwitch lang={lang} page={page} params={params} class="lang-header" />
+      <PlayFree lang={lang} placement="header" class="play" />
+      <details class="menu" data-dismissable>
+        <summary class="menu-btn">
+          <Icon name="menu" size={26} />
+          <span class="visually-hidden">{t.nav.menu}</span>
+        </summary>
+        <nav class="menu-panel panel" aria-label={t.nav.label}>
+          <ul role="list">
+            {
+              links.map((l) => (
+                <li>
+                  <a href={l.href} aria-current={l.page === page ? 'page' : undefined}>
+                    {l.label}
+                    <Icon name="arrow-right" size={18} />
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <LangSwitch lang={lang} page={page} params={params} variant="list" />
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: linear-gradient(180deg, rgb(8 13 38 / 0.96), rgb(10 18 48 / 0.9));
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+
+  /* Gold hairline drawn inside the header box, so the header is exactly --header-h tall. */
+  .site-header::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: var(--gold-line);
+    pointer-events: none;
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: var(--header-h);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-right: auto;
+    padding-block: 4px;
+  }
+
+  .brand :global(.wordmark) {
+    --wm-h: 40px;
+    height: 40px;
+    width: auto;
+    max-width: 130px;
+  }
+
+  .nav-desktop {
+    display: none;
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .play {
+    min-height: 40px;
+    max-width: 44vw;
+    padding-inline: 0.9em;
+    font-size: clamp(0.82rem, 3.4vw, 0.98rem);
+    margin-left: 4px;
+    text-align: center;
+  }
+
+  /* On small phones the language list lives in the menu panel. */
+  .actions :global(.lang-header) {
+    display: none;
+  }
+
+  @media (min-width: 480px) {
+    .actions :global(.lang-header) {
+      display: block;
+    }
+  }
+
+  .menu {
+    position: static;
+  }
+
+  .menu-btn {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-s);
+    list-style: none;
+    color: var(--text);
+  }
+
+  .menu-btn::-webkit-details-marker {
+    display: none;
+  }
+
+  .menu[open] .menu-btn {
+    color: var(--gold-300);
+  }
+
+  .menu-panel {
+    position: absolute;
+    left: var(--gutter);
+    right: var(--gutter);
+    top: calc(var(--header-h) + 6px);
+    padding: 8px;
+    background: linear-gradient(180deg, #17275f, #0a1230);
+    box-shadow: 0 24px 60px rgb(0 0 0 / 0.7);
+  }
+
+  .menu-panel ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-panel a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 52px;
+    padding: 0 14px;
+    border-radius: var(--radius-s);
+    color: var(--text);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .menu-panel a:hover,
+  .menu-panel a[aria-current] {
+    background: rgb(255 201 74 / 0.1);
+    color: var(--gold-300);
+  }
+
+  .menu-panel li + li {
+    border-top: 1px solid rgb(255 201 74 / 0.14);
+  }
+
+  @media (min-width: 400px) {
+    .brand :global(.wordmark) {
+      max-width: 150px;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .brand :global(.wordmark) {
+      height: 50px;
+      max-width: 170px;
+    }
+
+    .nav-desktop {
+      display: block;
+    }
+
+    .nav-desktop ul {
+      display: flex;
+      gap: 2px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-desktop a {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 44px;
+      padding: 0 12px;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    .nav-desktop a::after {
+      content: '';
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 6px;
+      height: 2px;
+      background: var(--gold-400);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .nav-desktop a:hover,
+    .nav-desktop a[aria-current] {
+      color: var(--gold-200);
+    }
+
+    .nav-desktop a:hover::after,
+    .nav-desktop a[aria-current]::after {
+      transform: scaleX(1);
+    }
+
+    .actions {
+      gap: 8px;
+      margin-left: 8px;
+    }
+
+    .menu {
+      display: none;
+    }
+
+    .play {
+      padding-inline: 1.25em;
+      font-size: 1.1rem;
+      min-height: 44px;
+    }
+  }
+</style>

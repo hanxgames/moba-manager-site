@@ -1,0 +1,106 @@
+---
+/** Numbers strip: counts from src/config/site.ts, counting up when they come into view. */
+import { COUNTS } from '~/config/site';
+import { strings, type Lang } from '~/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').numbers;
+const items = [
+  { value: COUNTS.champions, label: t.items.champions },
+  { value: COUNTS.clubs, label: t.items.clubs },
+  { value: COUNTS.regions, label: t.items.regions },
+  { value: COUNTS.seasonsPerYear, label: t.items.seasons },
+  { value: COUNTS.languages, label: t.items.languages },
+];
+---
+
+<section class="numbers" aria-labelledby="numbers-title">
+  <div class="container">
+    <h2 id="numbers-title" class="visually-hidden">{t.title}</h2>
+    <ul role="list" data-reveal-group>
+      {
+        items.map((item) => (
+          <li data-reveal>
+            <span class="value" data-count={item.value}>
+              {item.value}
+            </span>
+            <span class="label">{item.label}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .numbers {
+    position: relative;
+    padding-block: 40px;
+    background: linear-gradient(180deg, #0f1b48, #0a1230);
+    border-block: 1px solid transparent;
+    border-image: var(--gold-line) 1;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 12px;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    display: grid;
+    justify-items: center;
+    text-align: center;
+  }
+
+  li:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .value {
+    display: inline-block;
+    min-width: 2ch;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: clamp(3.2rem, 12vw, 4.6rem);
+    line-height: 0.95;
+    font-variant-numeric: tabular-nums;
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 3px 0 var(--ink));
+  }
+
+  .label {
+    margin-top: 6px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+
+  @media (min-width: 760px) {
+    ul {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    li:last-child {
+      grid-column: auto;
+    }
+
+    li + li {
+      border-left: 1px solid rgb(255 201 74 / 0.25);
+    }
+  }
+</style>

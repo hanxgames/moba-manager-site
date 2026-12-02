@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Moba Manager Press Kit: Facts, Logos, Screenshots and Art",
+    "description": "Press kit for Moba Manager: Esports Coach by HanX Games: fact sheet, release dates, short and long descriptions, features, logos, screenshots and key art.",
+    "heading": "Press kit",
+    "genre": ["Esports manager", "Sports management", "Strategy", "Simulation"]
+  },
+  "hero": {
+    "eyebrow": "Press and creators",
+    "title": "{game} press kit",
+    "intro": [
+      "Everything you need to write about or make videos about {gameFull}: the key facts, ready-to-use descriptions, a feature list, and logos, screenshots and art to download."
+    ]
+  },
+  "toc": {
+    "label": "In this kit"
+  },
+  "facts": {
+    "title": "Fact sheet",
+    "rows": {
+      "name": { "label": "Name", "value": "{gameFull}" },
+      "developer": { "label": "Developer", "value": "{developer}" },
+      "genre": { "label": "Genre", "value": "Esports manager game: MOBA team management, strategy and simulation" },
+      "platforms": { "label": "Platforms", "value": "iOS (App Store) and Android (Google Play), played in landscape" },
+      "released": { "label": "Release dates", "value": "Android: {android} · iOS: {ios}" },
+      "version": { "label": "Current version", "value": "Android {android} · iOS {ios} ({date})" },
+      "price": { "label": "Price model", "value": "Free to play with ads. An optional one-time PRO purchase removes the ads. No gacha, no loot boxes." },
+      "languages": { "label": "Languages", "value": "{languages}: English, Turkish, Indonesian, Brazilian Portuguese, Spanish, Vietnamese, German and French. Match commentary voiced in English and Turkish." },
+      "modes": { "label": "Modes", "value": "Career (playable offline), Online League and Scenarios" },
+      "stores": { "label": "Store links", "appStore": "App Store (app ID {appleId})", "googlePlay": "Google Play (package {androidPackage})" },
+      "website": { "label": "Website" },
+      "contact": { "label": "Press contact" }
+    }
+  },
+  "descriptions": {
+    "title": "Descriptions",
+    "intro": "Use either text as it is. Both can be shortened, but please keep the full name on first mention.",
+    "shortLabel": "Short description (about 50 words)",
+    "short": "{gameFull} is an esports manager game for iOS and Android by {developer}. You coach a professional MOBA team: build the roster, win the pick-and-ban draft and make the calls, then watch every 5v5 match unfold in 3D like a live broadcast. It is free to play.",
+    "longLabel": "Long description (about 150 words)",
+    "long": [
+      "{gameFull} is an esports manager game for iOS and Android by {developer}. You are the coach of a professional MOBA team: you build the roster, run the pick-and-ban draft, set the game plan and make the calls during the match with tactic cards, a stance and a timeout talk. Every 5v5 match then plays out in 3D like a live broadcast. You never control a champion.",
+      "A year has {seasonsPerYear} seasons, from the Winter Split to the Zenith Championship, in a world of {clubs} clubs in {regions} regions. Draft from {champions} champions, negotiate transfers, train your players, grow an academy and keep the board on your side. In the separate Online League you coach against other managers. The whole career plays offline. {game} is free to play with ads, an optional one-time PRO purchase removes them, and there is no gacha and no loot boxes."
+    ]
+  },
+  "features": {
+    "title": "Key features",
+    "items": [
+      "{champions} champions, {championsPerRole} for each of the {roles} roles; {flexChampions} flex champions can play two roles.",
+      "A pick-and-ban draft before every match: {bansDefault} bans per team, or {bansOption} as an option, with counters and combos shown on the champion cards.",
+      "Before the match: four game plans, a play style, player instructions and Lane Priority.",
+      "During the match: tactic cards with cooldowns, the stance, focus calls and one timeout talk.",
+      "3D matches shown like a broadcast, with a director camera, slow motion, commentary, a win-chance bar and a live minimap.",
+      "{viewingModes} ways to watch: Full Match, Extended Highlights, Key Moments or Instant Result.",
+      "A year of {seasonsPerYear} seasons: Winter Split, Continental Cup, Summer Split and the 16-team Zenith Championship.",
+      "{clubs} clubs in {regions} regions, with promotion, relegation and playoffs.",
+      "Transfers with negotiations, release clauses, sell-on fees, pre-agreements and deadline day; scouting abroad; an academy for young players.",
+      "Board goals, press conferences, an in-game social app and an end-of-year Awards Night.",
+      "Online League: create a league with friends or join the daily Official League; matches are played on the server every evening.",
+      "Difficulty levels, Start from Scratch and {scenarios} Scenarios with ready-made starts.",
+      "Offline career, cloud save and {languages} interface languages."
+    ]
+  },
+  "downloads": {
+    "title": "Logos, screenshots and art",
+    "intro": "Select an image to download the full-size file.",
+    "download": "Download",
+    "logos": {
+      "title": "Logos",
+      "wordmark": "Game logo",
+      "wordmarkAlt": "{gameFull} logo",
+      "icon": "App icon",
+      "iconAlt": "{game} app icon",
+      "hanxWhite": "{developer} logo, white",
+      "hanxWhiteAlt": "{developer} logo in white",
+      "hanxBlack": "{developer} logo, black",
+      "hanxBlackAlt": "{developer} logo in black",
+      "transparent": "transparent"
+    },
+    "screens": {
+      "title": "Screenshots",
+      "labels": {
+        "fight": "Match",
+        "drawer": "Manager decisions",
+        "draft": "Draft",
+        "plan": "Game plan",
+        "hub": "Club hub",
+        "social": "Social app",
+        "trophy": "Trophy",
+        "moment": "Key moment"
+      },
+      "items": {
+        "fight": "A 3D 5v5 match with the score bar, the win-chance bar, the live minimap and the caster line",
+        "drawer": "Manager decisions during a match: the stance, eight tactic cards and the timeout",
+        "draft": "The pick-and-ban draft: both teams by role, the champion grid with mastery stars and the bans",
+        "plan": "The Plan step before a match: four game plans, the play style and player instructions",
+        "hub": "The club hub between matches: next fixture, standing, board confidence, team morale and budget",
+        "social": "The in-game social app: fan pulse, a rival coach's post and the manager's reply options",
+        "trophy": "A trophy celebration after winning the Apex League",
+        "moment": "A match in Key Moments mode: an ON FIRE banner, the scoreboard and the live minimap"
+      }
+    },
+    "art": {
+      "title": "Key art",
+      "alt": "{name}, {title}: champion key art from {game}"
+    }
+  },
+  "usage": {
+    "title": "Using these materials",
+    "text": [
+      "Press and content creators may use the descriptions, logos, screenshots and art on this page to cover {game}: in articles, reviews, videos and streams.",
+      "Need something that is not here, such as more screenshots, art in another language or an interview? Write to [{email}](email)."
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Press, creators and partners: [{email}](email).",
+    "follow": "Follow {developer}"
+  }
+}

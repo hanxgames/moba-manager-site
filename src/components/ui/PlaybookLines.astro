@@ -1,0 +1,74 @@
+---
+/**
+ * Thin gold "playbook" marks, the coach's chalk on the page: crosses, circles and dashed arrows.
+ * Decorative only (aria-hidden). Variants:
+ *   corner  gold corner ticks for a panel (stretches to the parent box)
+ *   play    a dashed arrow from a cross to a circle, like a drawn play
+ *   loop    a dashed curve rising to a circle, for the top of the hero
+ */
+interface Props {
+  variant: 'corner' | 'play' | 'loop';
+  class?: string;
+}
+
+const { variant, class: className } = Astro.props;
+---
+
+{
+  variant === 'corner' && (
+    <svg class:list={['pb pb-corner', className]} aria-hidden="true" focusable="false" preserveAspectRatio="none" viewBox="0 0 100 100">
+      <path d="M0 14V0h14M86 0h14v14M100 86v14H86M14 100H0V86" vector-effect="non-scaling-stroke" />
+    </svg>
+  )
+}
+{
+  variant === 'play' && (
+    <svg class:list={['pb pb-play', className]} aria-hidden="true" focusable="false" viewBox="0 0 320 90">
+      <path class="x" d="M8 52l20 20m0-20L8 72" />
+      <path class="dash" d="M40 62c60-6 100-40 160-38s70 22 90 18" />
+      <path class="head" d="M276 31l15 11-17 6" />
+      <circle class="o" cx="306" cy="40" r="9" />
+    </svg>
+  )
+}
+{
+  variant === 'loop' && (
+    <svg class:list={['pb pb-loop', className]} aria-hidden="true" focusable="false" viewBox="0 0 220 120">
+      <path class="dash" d="M6 112c10-40 40-70 84-78s66-4 88-20" />
+      <path class="head" d="M166 8l17 5-10 15" />
+      <circle class="o" cx="204" cy="14" r="9" />
+    </svg>
+  )
+}
+
+<style>
+  .pb {
+    fill: none;
+    stroke: var(--gold-400);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    overflow: visible;
+  }
+
+  .pb-corner {
+    width: 100%;
+    height: 100%;
+    stroke-width: 2.5;
+    stroke: var(--gold-300);
+  }
+
+  .pb-play,
+  .pb-loop {
+    stroke-width: 2.6;
+    opacity: 0.85;
+  }
+
+  .dash {
+    stroke-dasharray: 8 9;
+  }
+
+  .o,
+  .x {
+    stroke-width: 3;
+  }
+</style>

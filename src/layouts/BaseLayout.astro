@@ -1,0 +1,82 @@
+---
+/**
+ * Page shell used by every page: <head> (via Head), skip link, header, main, download block, footer, site script.
+ */
+import '~/styles/global.css';
+import Head from '~/components/seo/Head.astro';
+import Header from '~/components/layout/Header.astro';
+import Footer from '~/components/layout/Footer.astro';
+import DownloadBlock from '~/components/ui/DownloadBlock.astro';
+import { LANG_META, strings, type Lang } from '~/i18n';
+import type { PageKey, Params } from '~/i18n/routes';
+import type { Crumb, JsonLdNode } from '~/lib/schema';
+
+interface Props {
+  lang: Lang;
+  /** Registry key; omit only for pages outside the registry (404). */
+  page?: PageKey;
+  params?: Params;
+  title: string;
+  description: string;
+  jsonLd?: JsonLdNode[];
+  breadcrumbs?: Crumb[];
+  noindex?: boolean;
+  /** Show the download block before the footer (default true). */
+  download?: boolean;
+}
+
+const { lang, page, params, title, description, jsonLd, breadcrumbs, noindex, download = true } = Astro.props;
+const t = strings(lang, 'common');
+---
+
+<!doctype html>
+<html lang={LANG_META[lang].hreflang} class="no-js" dir="ltr">
+  <head>
+    <Head
+      lang={lang}
+      page={page}
+      params={params}
+      title={title}
+      description={description}
+      jsonLd={jsonLd}
+      breadcrumbs={breadcrumbs}
+      noindex={noindex}
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.skipLink}</a>
+    <Header lang={lang} page={page} params={params} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    {download && <DownloadBlock lang={lang} />}
+    <Footer lang={lang} page={page} params={params} />
+    <script>
+      import '~/scripts/site';
+    </script>
+  </body>
+</html>
+
+<style>
+  .skip-link {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    z-index: 100;
+    padding: 10px 16px;
+    border-radius: var(--radius-s);
+    background: var(--gold-400);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    transform: translateY(-200%);
+  }
+
+  .skip-link:focus {
+    transform: none;
+  }
+
+  main:focus {
+    outline: none;
+  }
+</style>

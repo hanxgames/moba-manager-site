@@ -1,0 +1,168 @@
+---
+/**
+ * The last two features sections as panels side by side: cloud save and offline play, and how the game is paid
+ * for. Text only: no screen of either exists. Each panel is its own anchored section with an <h2>.
+ */
+import { fmt, type Lang } from '~/i18n';
+import Icon from '~/components/ui/Icon.astro';
+import { featuresCopy } from '~/components/champions/copy';
+import type { FeatureSection } from './sections';
+
+interface Props {
+  lang: Lang;
+  sections: { section: FeatureSection; index: number }[];
+}
+
+const { lang, sections } = Astro.props;
+const t = featuresCopy(lang).sections;
+const cloud = t.cloud;
+const pricing = t.pricing;
+const find = (key: FeatureSection['key']) => sections.find((s) => s.section.key === key);
+const cloudSec = find('cloud');
+const priceSec = find('pricing');
+const num = (i: number) => String(i + 1).padStart(2, '0');
+---
+
+<div class="info">
+  <div class="container grid">
+    {
+      cloudSec && (
+        <section id={cloudSec.section.id} class="panel box" aria-labelledby={`${cloudSec.section.id}-title`}>
+          <span class="num" aria-hidden="true">{num(cloudSec.index)}</span>
+          <h2 id={`${cloudSec.section.id}-title`} class="display title">{cloud.title}</h2>
+          {cloud.text.map((p) => <p>{fmt(p)}</p>)}
+          <h3 class="sub">{cloud.extrasTitle}</h3>
+          <ul class="list" role="list">
+            {cloud.extras.map((e) => (
+              <li>
+                <Icon name="check" size={18} />
+                {fmt(e)}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+    {
+      priceSec && (
+        <section id={priceSec.section.id} class="panel box" aria-labelledby={`${priceSec.section.id}-title`}>
+          <span class="num" aria-hidden="true">{num(priceSec.index)}</span>
+          <h2 id={`${priceSec.section.id}-title`} class="display title">{pricing.title}</h2>
+          <ul class="badges" role="list">
+            {pricing.points.map((p) => (
+              <li>
+                <Icon name="shield" size={16} />
+                {p}
+              </li>
+            ))}
+          </ul>
+          {pricing.text.map((p) => <p>{fmt(p)}</p>)}
+        </section>
+      )
+    }
+  </div>
+</div>
+
+<style>
+  .info {
+    padding-block: clamp(48px, 7vw, 96px);
+    background:
+      radial-gradient(60% 50% at 50% 100%, rgb(41 64 138 / 0.3), transparent 70%),
+      var(--navy-900);
+  }
+
+  .grid {
+    display: grid;
+    gap: 18px;
+  }
+
+  .box {
+    padding: 24px 22px 26px;
+    scroll-margin-top: var(--toc-space, 64px);
+  }
+
+  .num {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 2.6rem;
+    line-height: 0.9;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(255 201 74 / 0.6);
+  }
+
+  .title {
+    margin-top: 6px;
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+  }
+
+  .box p {
+    margin-top: 12px;
+    color: var(--text-muted);
+  }
+
+  .box p:first-of-type {
+    color: var(--text);
+  }
+
+  .sub {
+    margin-top: 20px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  .list {
+    display: grid;
+    gap: 6px;
+    margin: 10px 0 0;
+  }
+
+  .list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .list :global(svg) {
+    flex: none;
+    margin-top: 4px;
+    color: var(--green);
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0 4px;
+  }
+
+  .badges li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border: 1px solid var(--panel-border);
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--gold-200);
+  }
+
+  @media (min-width: 900px) {
+    .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .box {
+      padding: 32px 32px 34px;
+    }
+  }
+</style>

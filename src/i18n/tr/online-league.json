@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Online Lig: gerçek menajerlere karşı koçluk yap | {game}",
+    "description": "{gameFull} oyununda arkadaşlarınla Online Lig kurar ya da her gün açılan Resmî Lig'e katılır, talimatlarını verip maç raporunu okursun.",
+    "heading": "Online Lig"
+  },
+  "hero": {
+    "eyebrow": "Online mod",
+    "title": "Online Lig",
+    "intro": [
+      "Online Lig, {gameFull} oyununun online modudur. 8 ya da 10 kulüplü bir ligde gerçek menajerlere karşı bir kulüp yönetirsin. Maçlar her akşam sunucuda oynanır: takımı hazırlarsın, talimatlarını verirsin ve maç raporunu okursun.",
+      "Kariyerinden ayrıdır. Her lig için yeni bir kulüp alırsın ve kariyerinden hiçbir şey, PRO dahil, aktarılmaz."
+    ],
+    "chips": ["Katılmak ücretsiz", "8 ya da 10 kulüp", "Her akşam maç", "Sohbet yok"],
+    "imageAlt": "Bir maç için aydınlatılmış Zenith arenasının oyun içi görseli"
+  },
+  "how": {
+    "title": "Bir lig nasıl işler",
+    "steps": [
+      {
+        "title": "Lig kur ya da bir lige katıl",
+        "text": [
+          "Arkadaşlarınla bir lig kur: adını, kurallarını ve maç saatini seç, ardından altı karakterlik davet kodunu paylaş. Arkadaşların kodla katılır, boş kalan kulüpleri yapay zekâ yönetir; böylece lig dolmadan başlayabilir.",
+          "Ya da Resmî Lig'e katıl. Üç bölgenin her birinde (Avrupa, Asya ve Amerikalar) her akşam yenisi başlar; başlama saatini oyun kendi saat diliminde gösterir: ücretsiz, herkese açık, 8 kulüp, 9 gün."
+        ]
+      },
+      {
+        "title": "Formatı seç",
+        "text": [
+          "Arkadaş ligi 8 ya da 10 kulüplüdür ve tek ya da çift devre oynanır. İlk dört yarı finale çıkar, ardından final oynanır. Maç saatleri her menajerin kendi saat diliminde gösterilir."
+        ]
+      },
+      {
+        "title": "Talimatlarını ver",
+        "text": [
+          "Her maç gününden önce talimatlarını beş adımda verirsin: rakibi incelersin, ilk 5'i seçersin, draft için yasak listesini ve seçim listesini doldurursun, oyun planını belirlersin ve istersen takımı kampa gönderirsin.",
+          "Talimatlar maçtan 10 dakika öncesine kadar değiştirilebilir. Yeni talimat vermezsen sonuncusu kullanılır; hiç talimat yoksa koçun yapay zekâ gibi hazırlık yapar."
+        ]
+      },
+      {
+        "title": "Maçı sunucu oynar",
+        "text": [
+          "Lig maç saati geldiğinde sen online olsan da olmasan da sunucu her maçı oynar. Draft, iki menajerin talimatlarından adım adım ilerler; sonuç kadro gücünden, şampiyon ustalığından, draftta karşı hamle ve kombolardan, oyun planından ve takım uyumundan çıkar."
+        ]
+      },
+      {
+        "title": "Maç raporunu oku",
+        "text": [
+          "Oyunu bir sonraki açışında rapor sonucu, maç öncesi kazanma şansını ve her etkenin kaç puan eklediğini gösterir: draft, koridor koridor kadro, ustalık, plan ve uyum."
+        ]
+      },
+      {
+        "title": "Maç günleri arasında",
+        "text": [
+          "Oyuncularını çalıştırırsın, ligindeki kulüplerle hazırlık maçları oynarsın (puan durumuna sayılmaz), ekibini geliştirirsin ve diğer menajerlerle oyuncu alıp satarsın. Piyasa her maçtan 10 dakika önce kapanır. Lig şampiyonu, kupa dolabına bir kupa ekler."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Lig süreleri",
+    "caption": "Yarı final ve final dahil, bir arkadaş ligi kaç gün sürer",
+    "clubs": "Kulüp",
+    "single": "Tek devre",
+    "double": "Çift devre",
+    "days": "{n} gün",
+    "official": "Resmî Lig her zaman 8 kulüplüdür ve tek devre oynanır: 9 gün."
+  },
+  "coins": {
+    "title": "Jetonlar nasıl işler",
+    "intro": "Jeton, Online Lig'in kendi para birimidir. Online hesabında kalır; kariyerinin ve PRO'nun jetonlara etkisi yoktur.",
+    "items": [
+      {
+        "title": "Başlangıç",
+        "text": "Hesabını bağladığında, hesap başına bir kez, başlangıç hediyesi olarak jeton alırsın. Bağlı hesapla ilk ligin ücretsizdir, Resmî Lig her zaman ücretsizdir; daha fazla lig kurmak jetona mal olur."
+      },
+      {
+        "title": "Jeton kazanma",
+        "text": "Arkadaşlarını davet et: bir arkadaşın hesabını bağlayıp üç farklı günde talimat verdiğinde ikiniz de jeton alırsınız. Günde birkaç kez isteğe bağlı bir reklam izleyerek de jeton kazanabilirsin; bir Resmî Lig'in en az iki farklı gününde talimat verirsen sıralama ödülü alırsın."
+      },
+      {
+        "title": "Jeton harcama",
+        "text": "Jetonlar transfer bedellerini ve isteğe bağlı destekleri öder: takımını bir maç için güçlendiren kamp, rakibin analistinin o gün planlarını okumasını engelleyen kapalı kapı, ek hazırlık maçları ve antrenman süresini atlama. Kamp ve kapalı kapı için lig başına bir sınır vardır."
+      },
+      {
+        "title": "Adil ligler",
+        "text": "Bir lig kurarken, içindeki herkes için istediğin desteği kapatabilirsin. Ayar lig başladığında kilitlenir."
+      },
+      {
+        "title": "Jeton satın alma",
+        "text": "Jeton paketleri oyunun mağazasında satılır. Satın almak isteğe bağlıdır."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Güvenlik",
+    "items": [
+      { "title": "Sohbet yok", "text": "Online Lig'de sohbet yoktur; menajerler birbirine mesaj atamaz." },
+      { "title": "Ad filtresi", "text": "Uygunsuz adları bir filtre engeller." },
+      { "title": "Şikâyet", "text": "Bir menajeri ya da ligi oyun içinden şikâyet et. Şikâyetler incelenir." },
+      { "title": "Engelle", "text": "İstediğin menajeri engelle. Adı ve kurduğu liglerin adları cihazında gizlenir; Profil > Engellenenler'den geri alabilirsin." }
+    ]
+  },
+  "needs": {
+    "title": "Neler gerekir",
+    "items": [
+      "İnternet bağlantısı. Kariyer internetsiz oynanır; Online Lig oynanmaz.",
+      "Oyunun güncel sürümü.",
+      "Rakiplerin göreceği menajer adını taşıyan bir online profil.",
+      "Önerilir: oyunu Android'de Google Play Games'e, iOS'ta Game Center'a bağla. Bağlamak başlangıç hediyesini getirir ve liglerini ile jetonlarını yeni telefonda ya da yeniden kurulumdan sonra korur.",
+      "İsteğe bağlı: maç bildirimleri maçtan önce talimat vermeni hatırlatır, sonuçları ve transfer tekliflerini haber verir. Bildirimleri istediğin zaman Ayarlar'dan kapatabilirsin."
+    ]
+  },
+  "cta": {
+    "title": "İlk ligini kur",
+    "text": "{game} iOS ve Android'de ücretsiz. Arkadaşlarınla bir lig kur ya da bu akşamki Resmî Lig'e katıl."
+  },
+  "more": {
+    "features": "Tüm özellikler",
+    "champions": "{champions} şampiyon"
+  }
+}

@@ -1,0 +1,343 @@
+---
+/**
+ * Champions index: all champions grouped by main role. Every champion is in the HTML; the role chips are plain links
+ * to the groups, and the script below turns them into a filter that hides the other groups (it only narrows).
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/champions/Breadcrumbs.astro';
+import ChampionCard from '~/components/champions/ChampionCard.astro';
+import { championsCopy, crumbUrl } from '~/components/champions/copy';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+import { fmt, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+import { championData, champions, label } from '~/lib/game';
+import type { JsonLdNode } from '~/lib/schema';
+
+export const getStaticPaths = () => langStaticPaths('champions');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = championsCopy(lang);
+const ti = t.index;
+const common = strings(lang, 'common');
+
+const all = champions();
+const roleKeys = Object.keys(championData?.labels.roles ?? {});
+const groups = roleKeys.map((key) => ({
+  key,
+  id: `role-${key}`,
+  name: label('roles', key, lang),
+  list: all.filter((c) => c.roles[0] === key),
+  also: all.filter((c) => c.roles[1] === key),
+}));
+
+const breadcrumbs = [
+  { name: common.breadcrumb.home, url: crumbUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('champions', lang) },
+];
+
+const jsonLd: JsonLdNode[] = [
+  {
+    '@type': 'ItemList',
+    name: fmt(ti.title),
+    numberOfItems: all.length,
+    itemListElement: all.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      url: pageAbsoluteUrl('champion', lang, { slug: c.slug }),
+    })),
+  },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  page="champions"
+  title={fmt(t.meta.title)}
+  description={fmt(t.meta.description)}
+  breadcrumbs={breadcrumbs}
+  jsonLd={jsonLd}
+>
+  <header class="page-head">
+    <div class="container">
+      <Breadcrumbs lang={lang} crumbs={breadcrumbs} />
+      <p class="eyebrow">{ti.eyebrow}</p>
+      <h1 class="display title">{fmt(ti.title)}</h1>
+      <PlaybookLines variant="play" class="lines" />
+      <div class="intro">
+        {ti.intro.map((p) => <p>{fmt(p)}</p>)}
+      </div>
+    </div>
+  </header>
+
+  <div class="roster" data-roster>
+    <nav class="filter-bar" aria-label={ti.filterLabel}>
+      <div class="container">
+        <ul class="filter" role="list">
+          <li>
+            <a class="pill" href="#roles" data-filter="" aria-current="true">
+              {ti.allRoles}
+              <span class="n">{all.length}</span>
+            </a>
+          </li>
+          {
+            groups.map((g) => (
+              <li>
+                <a class="pill" href={`#${g.id}`} data-filter={g.key}>
+                  {g.name}
+                  <span class="n">{g.list.length}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </nav>
+    <p class="visually-hidden" role="status" data-filter-status></p>
+    <template data-status-all>{fmt(ti.showingAll)}</template>
+    <template data-status-role>{ti.showing}</template>
+
+    <div id="roles" class="container groups">
+      {
+        groups.map((g) => (
+          <section id={g.id} class="group" data-group={g.key} data-name={g.name} aria-labelledby={`${g.id}-title`}>
+            <header class="group-head">
+              <h2 id={`${g.id}-title`} class="display group-title">
+                {g.name}
+              </h2>
+              <p class="count">{fmt(ti.count, { count: g.list.length })}</p>
+            </header>
+            <ul class="grid" role="list">
+              {g.list.map((c) => (
+                <li>
+                  <ChampionCard lang={lang} champion={c} />
+                </li>
+              ))}
+            </ul>
+            {g.also.length > 0 && (
+              <p class="also">
+                {fmt(ti.alsoPlays, { role: g.name })}{' '}
+                {g.also.map((c, i) => (
+                  <>
+                    <a href={pageUrl('champion', lang, { slug: c.slug })}>{c.name}</a>
+                    {i < g.also.length - 1 ? ', ' : ''}
+                  </>
+                ))}
+              </p>
+            )}
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  /*
+   * Role filter. Without JS the chips are anchors to the role groups and every champion is visible. With JS a chip
+   * shows only its group; "All roles" shows everything. The choice is kept in the URL hash, so a link to #role-mid
+   * opens filtered.
+   */
+  const roster = document.querySelector<HTMLElement>('[data-roster]');
+  if (roster) {
+    const pills = Array.from(roster.querySelectorAll<HTMLAnchorElement>('[data-filter]'));
+    const groups = Array.from(roster.querySelectorAll<HTMLElement>('[data-group]'));
+    const status = roster.querySelector<HTMLElement>('[data-filter-status]');
+    const allText = roster.querySelector<HTMLTemplateElement>('[data-status-all]')?.content.textContent ?? '';
+    const roleText = roster.querySelector<HTMLTemplateElement>('[data-status-role]')?.content.textContent ?? '';
+    const bar = roster.querySelector<HTMLElement>('.filter-bar');
+
+    const apply = (key: string, announce: boolean) => {
+      const known = groups.some((g) => g.dataset.group === key);
+      const active = known ? key : '';
+      groups.forEach((g) => {
+        g.hidden = active !== '' && g.dataset.group !== active;
+      });
+      pills.forEach((p) => {
+        if ((p.dataset.filter ?? '') === active) p.setAttribute('aria-current', 'true');
+        else p.removeAttribute('aria-current');
+      });
+      if (announce && status) {
+        const group = groups.find((g) => g.dataset.group === active);
+        status.textContent = group ? roleText.replace('{role}', group.dataset.name ?? '') : allText;
+      }
+    };
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', (e) => {
+        e.preventDefault();
+        const key = pill.dataset.filter ?? '';
+        apply(key, true);
+        history.replaceState(null, '', key ? `#role-${key}` : location.pathname + location.search);
+        // Keep the grid in view when the bar is clicked from further down the page.
+        const top = (bar?.getBoundingClientRect().top ?? 0) + window.scrollY;
+        if (window.scrollY > top) window.scrollTo({ top, behavior: 'auto' });
+      });
+    });
+
+    const fromHash = () => (location.hash.startsWith('#role-') ? location.hash.slice(6) : '');
+    if (fromHash()) apply(fromHash(), false);
+    window.addEventListener('hashchange', () => apply(fromHash(), true));
+  }
+</script>
+
+<style>
+  .page-head {
+    padding: clamp(18px, 3vw, 32px) 0 clamp(28px, 4vw, 44px);
+    background:
+      radial-gradient(70% 60% at 85% 0%, rgb(41 64 138 / 0.45), transparent 70%),
+      var(--navy-900);
+  }
+
+  .page-head .eyebrow {
+    margin-top: 18px;
+  }
+
+  .title {
+    margin-top: 6px;
+    font-size: clamp(2.6rem, 10vw, 4.8rem);
+  }
+
+  .page-head :global(.lines) {
+    width: min(300px, 70%);
+    margin-top: 10px;
+  }
+
+  .intro {
+    display: grid;
+    gap: 12px;
+    max-width: 70ch;
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 1.05rem;
+  }
+
+  .intro p:first-child {
+    color: var(--text);
+  }
+
+  /* ---------- filter ---------- */
+
+  .filter-bar {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 20;
+    padding: 10px 0;
+    background: linear-gradient(180deg, rgb(10 18 48 / 0.97), rgb(10 18 48 / 0.92));
+    border-bottom: 1px solid rgb(255 201 74 / 0.25);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .filter {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 2px 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .filter::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 6px 14px;
+    border: 1px solid rgb(255 255 255 / 0.22);
+    border-radius: 999px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    text-decoration: none;
+    transition:
+      border-color 0.2s var(--ease-out),
+      background 0.2s var(--ease-out);
+  }
+
+  .pill:hover {
+    border-color: var(--gold-300);
+    color: var(--gold-200);
+  }
+
+  .pill[aria-current] {
+    border-color: var(--gold-100);
+    background: var(--gold-gradient);
+    color: var(--ink);
+  }
+
+  .n {
+    min-width: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.1);
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .pill[aria-current] .n {
+    background: rgb(11 7 32 / 0.15);
+  }
+
+  /* ---------- groups ---------- */
+
+  .groups {
+    display: grid;
+    gap: clamp(40px, 6vw, 64px);
+    padding-block: clamp(32px, 5vw, 56px) clamp(56px, 8vw, 96px);
+  }
+
+  .group {
+    scroll-margin-top: 64px;
+  }
+
+  .group[hidden] {
+    display: none;
+  }
+
+  .group-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(255 201 74 / 0.3);
+  }
+
+  .group-title {
+    font-size: clamp(2rem, 6vw, 2.8rem);
+  }
+
+  .count {
+    color: var(--text-dim);
+    font-weight: 600;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0 0;
+  }
+
+  .also {
+    margin-top: 16px;
+    color: var(--text-muted);
+  }
+
+  .also a {
+    font-weight: 700;
+  }
+
+  @media (min-width: 700px) {
+    .grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+  }
+</style>

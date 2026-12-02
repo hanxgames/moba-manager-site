@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Todos os {champions} campeões por função | Guia do {game}",
+    "description": "Os {champions} campeões do {gameFull} por função, com classe, curva de poder, passiva e quatro habilidades. Você faz o draft; os jogadores jogam.",
+    "heading": "Campeões"
+  },
+  "index": {
+    "eyebrow": "Guia de campeões",
+    "title": "Todos os {champions} campeões",
+    "intro": [
+      "Os campeões do {gameFull} são escolhidos no draft, não jogados. Você é o técnico: antes de cada partida, bane as ameaças e escolhe cinco campeões para os seus cinco jogadores, que os levam para uma partida 5v5 em 3D. Você nunca controla um campeão.",
+      "São {champions} campeões, {championsPerRole} para cada uma das {roles} funções: Top, Jungle, Mid, ADC (a função de atirador) e Suporte. Cada um tem uma classe, uma curva de poder (mais forte no early game, balanceado ou mais forte no late game) e um kit com uma passiva e quatro habilidades, sendo a última a ultimate.",
+      "{flexChampions} deles são campeões flex. Um campeão flex pode ser escolhido no draft para uma de duas funções e, na partida, joga a função do jogador para o qual você o escolheu. Os campeões flex aparecem na lista da função principal e são citados de novo na da segunda função."
+    ],
+    "filterLabel": "Mostrar campeões por função",
+    "allRoles": "Todas as funções",
+    "count": "{count} campeões",
+    "alsoPlays": "Campeões flex que também jogam como {role}:",
+    "flex": "Flex",
+    "flexTitle": "Flex: {role} e {role2}",
+    "showing": "Mostrando os campeões da função {role}",
+    "showingAll": "Mostrando todos os {champions} campeões",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | Campeões do {game}",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Campeão",
+    "artAlt": "Arte de {name}, {title}",
+    "facts": "Dados do campeão",
+    "role": "Função",
+    "roles": "Funções",
+    "class": "Classe",
+    "curve": "Curva de poder",
+    "flex": "Flex",
+    "melee": "Corpo a corpo",
+    "ranged": "À distância",
+    "attack": "Ataque",
+    "abilitiesTitle": "Habilidades",
+    "abilitiesIntro": "{name} tem uma passiva e quatro habilidades. As recargas são as mostradas na carta do campeão no jogo.",
+    "passive": "Passiva",
+    "ultimate": "Ultimate",
+    "keyLabel": "Tecla",
+    "cooldown": "Recarga",
+    "seconds": "{n} s",
+    "secondsLong": "{n} segundos",
+    "iconAlt": "Ícone de {ability}",
+    "draftTitle": "{name} no draft",
+    "draft": {
+      "single": {
+        "melee": "{name} é um {class} corpo a corpo para a função {role}.",
+        "ranged": "{name} é um {class} à distância para a função {role}."
+      },
+      "flex": {
+        "melee": "{name} é um campeão flex: um {class} corpo a corpo que pode ser escolhido no draft para a função {role} ou {role2}. Na partida, {name} joga a função do jogador para o qual você o escolhe.",
+        "ranged": "{name} é um campeão flex: um {class} à distância que pode ser escolhido no draft para a função {role} ou {role2}. Na partida, {name} joga a função do jogador para o qual você o escolhe."
+      },
+      "curve": {
+        "early": "{name} é mais forte no início da partida. O plano de jogo Pressão Inicial favorece campeões de early game como {name}; Scaling de Late Game joga contra eles.",
+        "mid": "{name} tem uma curva de poder balanceada. O plano de jogo Controle de Objetivos favorece campeões balanceados como {name}.",
+        "late": "{name} fica mais forte conforme a partida avança. O plano de jogo Scaling de Late Game favorece campeões de late game como {name}; Pressão Inicial joga contra eles."
+      },
+      "botLane": {
+        "adc": "Com o plano Foco na Bot Lane, combine {name} com um suporte de mesma curva de poder ({curve}) ou com um suporte balanceado.",
+        "adcBalanced": "Com o plano Foco na Bot Lane, combine {name} com um suporte balanceado.",
+        "support": "Com o plano Foco na Bot Lane, combine {name} com um ADC de mesma curva de poder ({curve}).",
+        "supportBalanced": "Com o plano Foco na Bot Lane, um suporte balanceado como {name} combina com qualquer ADC."
+      },
+      "practice": "No jogo, abra {name} na página Campeões e toque em ASSISTIR para ver as habilidades, os counters e os combos ao vivo no Campo de Treino."
+    },
+    "sameRole": "Outros campeões de {role}",
+    "sameRoleFlex": "flex",
+    "pager": "Mais campeões",
+    "prev": "Anterior",
+    "next": "Próximo",
+    "all": "Todos os {champions} campeões",
+    "cta": {
+      "title": "Faça o draft de {name} no {game}",
+      "text": "Grátis no iOS e no Android. Escolha {name}, defina o plano e veja a partida se desenrolar em 3D."
+    },
+    "model": {
+      "open": "Ver em 3D",
+      "note": "Carrega um modelo 3D interativo.",
+      "loading": "Carregando o modelo 3D…",
+      "error": "Não foi possível carregar o modelo 3D. Verifique sua conexão e tente de novo.",
+      "close": "Fechar a visualização 3D",
+      "label": "Modelo 3D de {name}",
+      "alt": "Modelo 3D de {name}, {title}. Arraste para girar; role ou use o gesto de pinça para dar zoom.",
+      "hint": "Arraste para girar · role ou use pinça para dar zoom",
+      "ultimate": "Ver a ultimate",
+      "rotate": "Giro automático"
+    }
+  }
+}

@@ -1,0 +1,527 @@
+---
+/**
+ * Press kit: fact sheet, 50- and 150-word descriptions, features, downloadable logos / screenshots / key art,
+ * usage note and contact. Copy: src/i18n/<lang>/press.json. Files: public/press/ (see src/components/content/press.ts).
+ */
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/content/PageHero.astro';
+import Toc from '~/components/content/Toc.astro';
+import RichText from '~/components/content/RichText.astro';
+import { plainText } from '~/components/content/rich';
+import { PRESS_ART, PRESS_LOGOS, PRESS_SCREENS, fileSize, resolvePressFile } from '~/components/content/press';
+import Icon from '~/components/ui/Icon.astro';
+import '~/components/content/content.css';
+import { CONTACT, GAME, SOCIAL, STORES, appStoreUrl, googlePlayUrl } from '~/config/site';
+import { LANG_META, fmt, formatDate, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl } from '~/i18n/routes';
+import { championBySlug, loc } from '~/lib/game';
+import { gameNode } from '~/lib/schema';
+
+export const getStaticPaths = () => langStaticPaths('press');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'press');
+const c = strings(lang, 'common');
+const intl = LANG_META[lang].intl;
+const f = t.facts.rows;
+const d = t.downloads;
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('press', lang) },
+];
+
+const toc = [
+  { id: 'facts', label: t.facts.title },
+  { id: 'descriptions', label: t.descriptions.title },
+  { id: 'features', label: t.features.title },
+  { id: 'downloads', label: d.title },
+  { id: 'contact', label: t.contact.title },
+];
+
+const home = pageAbsoluteUrl('home', lang);
+const facts: { label: string; value?: string; links?: { href: string; text: string }[] }[] = [
+  { label: f.name.label, value: fmt(f.name.value) },
+  { label: f.developer.label, value: fmt(f.developer.value) },
+  { label: f.genre.label, value: fmt(f.genre.value) },
+  { label: f.platforms.label, value: fmt(f.platforms.value) },
+  {
+    label: f.released.label,
+    value: fmt(f.released.value, {
+      android: formatDate(GAME.released.android, lang),
+      ios: formatDate(GAME.released.ios, lang),
+    }),
+  },
+  {
+    label: f.version.label,
+    value: fmt(f.version.value, {
+      android: GAME.liveVersion.android,
+      ios: GAME.liveVersion.ios,
+      date: formatDate(GAME.liveVersion.date, lang),
+    }),
+  },
+  { label: f.price.label, value: fmt(f.price.value) },
+  { label: f.languages.label, value: fmt(f.languages.value) },
+  { label: f.modes.label, value: fmt(f.modes.value) },
+  {
+    label: f.stores.label,
+    links: [
+      { href: STORES.appStore, text: fmt(f.stores.appStore, { appleId: GAME.appleAppId }) },
+      { href: STORES.googlePlay, text: fmt(f.stores.googlePlay, { androidPackage: GAME.androidPackage }) },
+    ],
+  },
+  { label: f.website.label, links: [{ href: home, text: home.replace(/^https?:\/\//, '').replace(/\/$/, '') }] },
+  { label: f.contact.label, links: [{ href: `mailto:${CONTACT.email}`, text: CONTACT.email }] },
+];
+
+const logoLabels = d.logos as Record<string, string>;
+const logos = PRESS_LOGOS.map((entry) => ({
+  ...resolvePressFile(entry),
+  label: fmt(logoLabels[entry.key]),
+  alt: fmt(logoLabels[`${entry.key}Alt`]),
+  light: entry.key === 'hanxBlack',
+  transparent: entry.key !== 'icon',
+}));
+const screenAlts = d.screens.items as Record<string, string>;
+const screenLabels = d.screens.labels as Record<string, string>;
+const screens = PRESS_SCREENS.map((entry) => ({
+  ...resolvePressFile(entry),
+  alt: screenAlts[entry.key],
+  label: screenLabels[entry.key],
+}));
+const arts = PRESS_ART.map((entry) => {
+  const champ = championBySlug(entry.key);
+  return {
+    ...resolvePressFile(entry),
+    name: champ?.name ?? entry.key,
+    alt: fmt(d.art.alt, { name: champ?.name ?? entry.key, title: loc(champ?.title, lang) }),
+  };
+});
+const meta = (file: { type: string; width: number; height: number; bytes: number }, extra?: string) =>
+  [file.type, `${file.width} × ${file.height}`, extra, fileSize(file.bytes, intl)].filter(Boolean).join(' · ');
+
+const jsonLd = [await gameNode(lang, plainText(t.descriptions.short), t.meta.genre)];
+const tiktok = lang === 'id' ? SOCIAL.tiktokId : SOCIAL.tiktok;
+---
+
+<BaseLayout lang={lang} page="press" title={plainText(t.meta.title)} description={plainText(t.meta.description)} breadcrumbs={crumbs} jsonLd={jsonLd}>
+  <PageHero lang={lang} crumbs={crumbs} eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} bg="night">
+    <Toc label={t.toc.label} items={toc} variant="chips" class="hero-toc" />
+  </PageHero>
+
+  <div class="c-body">
+    <div class="container c-article">
+      <div class="top">
+        <section id="facts" class="c-section facts panel" aria-labelledby="facts-title">
+          <h2 id="facts-title" class="facts-title">{t.facts.title}</h2>
+          <dl>
+            {
+              facts.map((row) => (
+                <div class="row">
+                  <dt>{row.label}</dt>
+                  <dd>
+                    {row.value}
+                    {row.links && (
+                      <ul class="dd-links" role="list">
+                        {row.links.map((l) => (
+                          <li>
+                            <a href={l.href} rel={l.href.startsWith('http') ? 'noopener' : undefined}>
+                              {l.text}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </dd>
+                </div>
+              ))
+            }
+          </dl>
+        </section>
+
+        <section id="descriptions" class="c-section" aria-labelledby="descriptions-title">
+          <h2 id="descriptions-title" class="display c-h2">{t.descriptions.title}</h2>
+          <RichText text={t.descriptions.intro} lang={lang} class="note" />
+          <figure class="desc">
+            <figcaption class="c-h3">{t.descriptions.shortLabel}</figcaption>
+            <blockquote class="quote">
+              <RichText text={t.descriptions.short} lang={lang} />
+            </blockquote>
+          </figure>
+          <figure class="desc">
+            <figcaption class="c-h3">{t.descriptions.longLabel}</figcaption>
+            <blockquote class="quote">
+              {t.descriptions.long.map((p) => <RichText text={p} lang={lang} />)}
+            </blockquote>
+          </figure>
+        </section>
+      </div>
+
+      <section id="features" class="c-section" aria-labelledby="features-title">
+        <h2 id="features-title" class="display c-h2">{t.features.title}</h2>
+        <ul class="c-list features" role="list">
+          {t.features.items.map((p) => <RichText as="li" text={p} lang={lang} />)}
+        </ul>
+      </section>
+
+      <section id="downloads" class="c-section" aria-labelledby="downloads-title">
+        <h2 id="downloads-title" class="display c-h2">{d.title}</h2>
+        <RichText text={d.intro} lang={lang} class="note" />
+
+        <h3 class="c-h3">{d.logos.title}</h3>
+        <ul class="c-cards c-cards--4 files" role="list">
+          {
+            logos.map((file) => (
+              <li class="file panel">
+                <a class="file-link" href={file.href} download={file.file}>
+                  <span class:list={['thumb', 'thumb--logo', { 'thumb--light': file.light }]}>
+                    <Image
+                      src={file.thumb}
+                      alt={file.alt}
+                      width={file.key === 'icon' ? 160 : 260}
+                      densities={[1, 2]}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="file-name">{file.label}</span>
+                  <span class="file-meta">{meta(file, file.transparent ? d.logos.transparent : undefined)}</span>
+                  <span class="file-dl">
+                    <Icon name="arrow-right" size={16} class="dl-icon" />
+                    {d.download}
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <h3 class="c-h3">{d.screens.title}</h3>
+        <ul class="c-cards c-cards--2 files" role="list">
+          {
+            screens.map((file) => (
+              <li class="file panel">
+                <a class="file-link" href={file.href} download={file.file}>
+                  <span class="thumb">
+                    <Image
+                      src={file.thumb}
+                      alt={file.alt}
+                      widths={[360, 560, 720]}
+                      sizes="(min-width: 1100px) 560px, (min-width: 720px) 45vw, 92vw"
+                      loading="lazy"
+                      decoding="async"
+                      quality={72}
+                    />
+                  </span>
+                  <span class="file-name">{file.label}</span>
+                  <span class="file-meta">{meta(file)}</span>
+                  <span class="file-dl">
+                    <Icon name="arrow-right" size={16} class="dl-icon" />
+                    {d.download}
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <h3 class="c-h3">{d.art.title}</h3>
+        <ul class="c-cards c-cards--2 files" role="list">
+          {
+            arts.map((file) => (
+              <li class="file panel">
+                <a class="file-link" href={file.href} download={file.file}>
+                  <span class="thumb">
+                    <Image
+                      src={file.thumb}
+                      alt={file.alt}
+                      widths={[360, 560, 720]}
+                      sizes="(min-width: 1100px) 560px, (min-width: 720px) 45vw, 92vw"
+                      loading="lazy"
+                      decoding="async"
+                      quality={72}
+                    />
+                  </span>
+                  <span class="file-name">{file.name}</span>
+                  <span class="file-meta">{meta(file)}</span>
+                  <span class="file-dl">
+                    <Icon name="arrow-right" size={16} class="dl-icon" />
+                    {d.download}
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <div class="c-cards c-cards--2">
+        <section id="usage" class="c-section panel c-card" aria-labelledby="usage-title">
+          <h2 id="usage-title" class="c-h3">{t.usage.title}</h2>
+          {t.usage.text.map((p) => <RichText text={p} lang={lang} class="card-text" />)}
+        </section>
+        <section id="contact" class="c-section panel c-card" aria-labelledby="contact-title">
+          <h2 id="contact-title" class="c-h3">{t.contact.title}</h2>
+          <RichText text={t.contact.text} lang={lang} class="card-text" />
+          <ul class="social" role="list" aria-label={fmt(t.contact.follow)}>
+            <li>
+              <a href={SOCIAL.instagram} rel="noopener"><Icon name="instagram" size={20} />Instagram</a>
+            </li>
+            <li>
+              <a href={tiktok} rel="noopener"><Icon name="tiktok" size={20} />TikTok</a>
+            </li>
+            <li>
+              <a href={SOCIAL.reddit} rel="noopener"><Icon name="reddit" size={20} />Reddit</a>
+            </li>
+            <li>
+              <a href={appStoreUrl('press')} rel="noopener"><Icon name="phone" size={20} />App Store</a>
+            </li>
+            <li>
+              <a href={googlePlayUrl('press')} rel="noopener"><Icon name="phone" size={20} />Google Play</a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hero-toc {
+    margin-top: 10px;
+  }
+
+  .hero-toc :global(.toc-label) {
+    display: none;
+  }
+
+  .top {
+    display: grid;
+    gap: clamp(36px, 6vw, 56px);
+  }
+
+  .facts {
+    padding: 22px 18px 10px;
+    align-self: start;
+  }
+
+  .facts-title {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  dl {
+    margin: 0;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr);
+    gap: 14px;
+    padding: 11px 0;
+  }
+
+  .row + .row {
+    border-top: 1px solid rgb(255 201 74 / 0.2);
+  }
+
+  dt {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+  }
+
+  dd {
+    color: var(--text);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .dd-links {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .dd-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+  }
+
+  .c-article :global(.note) {
+    max-width: 72ch;
+    color: var(--text-muted);
+  }
+
+  .desc {
+    display: grid;
+    gap: 10px;
+  }
+
+  .quote {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 16px 18px;
+    border-left: 4px solid var(--gold-400);
+    border-radius: 0 var(--radius-m) var(--radius-m) 0;
+    background: rgb(19 32 79 / 0.6);
+    color: var(--text);
+    font-size: 1.04rem;
+  }
+
+  .features {
+    max-width: none;
+  }
+
+  .files {
+    margin-bottom: 18px;
+  }
+
+  .file {
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .file-link {
+    display: grid;
+    gap: 4px;
+    height: 100%;
+    padding: 10px 10px 14px;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .thumb {
+    display: block;
+    overflow: hidden;
+    margin-bottom: 8px;
+    border-radius: var(--radius-s);
+    background: var(--navy-950);
+  }
+
+  .thumb :global(img) {
+    width: 100%;
+    transition: transform 0.4s var(--ease-out);
+  }
+
+  .file-link:hover .thumb :global(img) {
+    transform: scale(1.03);
+  }
+
+  .thumb--logo {
+    display: grid;
+    place-items: center;
+    height: 170px;
+    padding: 18px;
+    background:
+      repeating-conic-gradient(rgb(255 255 255 / 0.04) 0% 25%, transparent 0% 50%) 0 0 / 20px 20px,
+      var(--navy-900);
+  }
+
+  .thumb .thumb--logo :global(img),
+  .thumb--logo :global(img) {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 132px;
+    object-fit: contain;
+  }
+
+  .thumb--light {
+    background:
+      repeating-conic-gradient(rgb(0 0 0 / 0.05) 0% 25%, transparent 0% 50%) 0 0 / 20px 20px,
+      #f3f5ff;
+  }
+
+  .file-name {
+    padding-inline: 4px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .file-meta {
+    padding-inline: 4px;
+    color: var(--text-dim);
+    font-size: 0.88rem;
+  }
+
+  .file-dl {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    padding-inline: 4px;
+    color: var(--gold-300);
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .file-dl :global(.dl-icon) {
+    transform: rotate(90deg);
+  }
+
+  .file-link:hover .file-name,
+  .file-link:hover .file-dl {
+    color: var(--gold-200);
+  }
+
+  .card-text {
+    color: var(--text-muted);
+  }
+
+  .c-card :global(.card-text) {
+    color: var(--text-muted);
+  }
+
+  .social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .social a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-weight: 600;
+  }
+
+  @media (min-width: 1000px) {
+    .top {
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .facts {
+      padding: 26px 28px 14px;
+    }
+
+    .row {
+      grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
+    }
+
+    .features {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 36px;
+    }
+  }
+</style>

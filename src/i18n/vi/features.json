@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Tính năng {game}: cấm chọn, chiến thuật, trận 3D, sự nghiệp",
+    "description": "{gameFull} gồm cấm chọn với tướng đa năng, chiến thuật trực tiếp, trận 3D, chuyển nhượng và sự nghiệp {clubs} CLB. Game miễn phí, không gacha.",
+    "heading": "Tính năng"
+  },
+  "hero": {
+    "eyebrow": "Cách chơi {game}",
+    "title": "Tính năng của {game}",
+    "intro": "{gameFull} là game quản lý esports MOBA dành cho iOS và Android của {developer}. Bạn huấn luyện một đội tuyển chuyên nghiệp và không bao giờ trực tiếp điều khiển tướng. Trang này đi qua toàn bộ công việc, từ cấm chọn đến Đêm Trao Giải, kèm hình ảnh trong game.",
+    "toc": "Trong trang này"
+  },
+  "figureLabel": "Từ trong game",
+  "sections": {
+    "draft": {
+      "nav": "Cấm chọn",
+      "title": "Cấm chọn: cấm tướng, tướng đa năng, khắc chế và combo",
+      "text": [
+        "Mỗi trận đều bắt đầu bằng phần cấm chọn với quản lý đối thủ. Mỗi đội mặc định cấm {bansDefault} tướng. Bật tùy chọn {bansOption} lượt cấm trong Cài đặt thì việc cấm diễn ra hai vòng: ba lượt trước khi chọn và hai lượt sau sáu lượt chọn đầu tiên.",
+        "Cấm chọn 2.0 mang đến tướng đa năng, có thể được chọn cho một trong hai vị trí, cùng gợi ý khắc chế và combo trên thẻ tướng. Tướng có thể combo theo khống chế của đồng đội, và các quản lý đối thủ cấm chọn xoay quanh lựa chọn của bạn.",
+        "Tuyển thủ của bạn quan trọng không kém các lượt chọn: độ thông thạo một tướng của tuyển thủ lên đến năm sao và tạo ra khác biệt trong trận."
+      ],
+      "points": [
+        "{champions} tướng, mỗi vị trí {championsPerRole} tướng, trong đó {flexChampions} tướng đa năng",
+        "{bansDefault} lượt cấm mỗi đội, hoặc {bansOption} lượt chia làm hai vòng",
+        "Gợi ý khắc chế và combo trên mọi thẻ tướng",
+        "Quản lý đối thủ cấm chọn xoay quanh lựa chọn của bạn"
+      ],
+      "imageAlt": "Màn hình cấm chọn trong Moba Manager: tuyển thủ của cả hai đội, kho tướng, các lượt cấm và đồng hồ chọn tướng",
+      "link": "Xem cả {champions} tướng"
+    },
+    "tactics": {
+      "nav": "Chiến thuật",
+      "title": "Chiến thuật và quyết định trực tiếp",
+      "text": [
+        "Trước trận, bạn nghiên cứu đối thủ, chọn một trong bốn lối chơi (Áp lực sớm, Kiểm soát mục tiêu, Mạnh dần về cuối game hoặc Tập trung đường dưới), đặt lối đánh từ Thận trọng qua Cân bằng đến Tấn công, và giao chỉ đạo cùng phép bổ trợ riêng cho từng tuyển thủ. Một lối chơi hợp với biểu đồ lực của các tướng bạn chọn sẽ cộng tối đa 5% hiệu suất.",
+        "Trong trận, bạn tung các thẻ chiến thuật, mỗi thẻ có hồi chiêu riêng: Lấy Aurora, Săn Vesper, Công trụ, Tổng tấn công, Thủ & Chờ, Về nhà, Xâm lăng rừng và Đổi mục tiêu. Bạn cũng có thể chỉ định mục tiêu tập trung, nghe gợi ý của HLV và dùng một lần Hội ý mỗi trận.",
+        "Ưu tiên đường điều đội về đường trên, đường giữa hoặc đường dưới, và báo cáo sau trận cho thấy số lần gank và số trụ ở từng đường."
+      ],
+      "imageAlt": "Màn hình lối chơi trước trận: bốn lối chơi, lối đánh và chỉ đạo cùng phép bổ trợ của từng tuyển thủ",
+      "image2Alt": "Các quyết định của quản lý trong trận: thẻ chiến thuật Aurora, Vesper, Công trụ, Tấn công, Thủ, Tập hợp, Xâm lăng và Đổi mục tiêu, lối đánh và Hội ý"
+    },
+    "matches": {
+      "nav": "Trận đấu",
+      "title": "Trận đấu như một buổi phát sóng 3D, bốn cách xem",
+      "text": [
+        "Trận đấu do engine 3D của game chơi dựa trên phần cấm chọn và các quyết định của bạn. Bạn xem như một buổi phát sóng trực tiếp, với góc máy phát sóng, chiếu chậm, bình luận viên nói tiếng Anh hoặc tiếng Thổ Nhĩ Kỳ, thanh tỉ lệ thắng và minimap trực tiếp.",
+        "Bản đồ là Thung lũng Hoàng Hôn, một hòn đảo lơ lửng được dòng sông chia thành hai phía Bình Minh và Màn Đêm: ba đường, bốn khu rừng, và mỗi đội có mười một trụ, ba Phong Ấn và một nhà chính. Hai quái huyền thoại xoay chuyển các trận giao tranh: Aurora (Phượng Hoàng Bình Minh) mang lại một chồng sức mạnh lâu dài, còn Vesper (Mãng Xà Hoàng Hôn) mang lại một lợi thế kéo dài 90 giây.",
+        "Ít thời gian? Hãy chọn chế độ xem: Toàn trận (khoảng 11 đến 13 phút), Highlight dài (khoảng 6 phút), Khoảnh khắc chính (khoảng 4 phút) hoặc Kết quả nhanh (khoảng 20 giây)."
+      ],
+      "points": ["Toàn trận", "Highlight dài", "Khoảnh khắc chính", "Kết quả nhanh"],
+      "pointsLabel": "Chế độ xem",
+      "imageAlt": "Một trận 5v5 3D trong Moba Manager: thanh tỉ số, tuyển thủ của cả hai đội, Aurora (Phượng Hoàng Bình Minh) trong giao tranh và minimap trực tiếp"
+    },
+    "career": {
+      "nav": "Sự nghiệp",
+      "title": "Sự nghiệp và thế giới",
+      "text": [
+        "Thế giới gồm {clubs} CLB ở {regions} khu vực. Ở khu vực của bạn, Apex League và Rising League mỗi giải có tám CLB; bốn khu vực nước ngoài mỗi nơi có một giải sáu CLB riêng.",
+        "Một năm có {seasonsPerYear} mùa: split Mùa Đông, một giải bảy vòng; Continental Cup vào mùa xuân, một giải đấu loại trực tiếp 16 đội; split Mùa Hè, thêm bảy vòng nữa rồi playoffs top bốn với bán kết và chung kết; và Zenith Championship vào mùa thu.",
+        "Thăng hạng và xuống hạng được quyết định mỗi năm một lần, dựa trên cả hai split. CLB cuối bảng Apex League xuống hạng, còn CLB thứ bảy đánh playoffs xuống hạng; đội vô địch Rising League lên hạng, còn đội về nhì đánh playoffs.",
+        "Zenith Championship quy tụ 16 đội: ba đội từ mỗi khu vực, cộng thêm một đội cho khu vực vô địch Continental Cup. Bốn bảng bốn đội đấu các trận đơn, sau đó vòng loại trực tiếp là các loạt trận: Bo3 ở tứ kết, Bo5 ở bán kết và chung kết. Thể thức Chuyên nghiệp tùy chọn làm các loạt trận dài hơn, tối đa Bo7."
+      ],
+      "imageAlt": "Lễ trao cúp trong Moba Manager: Azure Wolves vô địch Apex League",
+      "trophies": {
+        "label": "Các chiếc cúp trong một năm",
+        "apex": "Cúp Apex League",
+        "continental": "Cúp Continental Cup",
+        "zenith": "Cúp Zenith Championship"
+      }
+    },
+    "transfers": {
+      "nav": "Chuyển nhượng",
+      "title": "Chuyển nhượng, tuyển trạch và hợp đồng",
+      "text": [
+        "Chiêu mộ tuyển thủ trong các kỳ chuyển nhượng và đàm phán lương, phí giải phóng và chia từ lần bán. Chốt thỏa thuận sơ bộ, và chạy đua với đồng hồ vào ngày cuối. Mọi bản hợp đồng phải nằm trong ngân sách lương mà ban lãnh đạo đặt ra vào đầu mỗi năm.",
+        "Tuyển trạch tài năng trong và ngoài nước. Đội hình chính có tối đa hai tuyển thủ nước ngoài.",
+        "Các CLB đối thủ nhắm tới ngôi sao của bạn, kéo theo tin đồn và yêu cầu chuyển nhượng cần xử lý. Mỗi khu vực đều có các ngôi sao 90+ điểm và những tài năng trẻ mới mỗi năm, còn các ngôi sao không còn dễ dàng gia nhập CLB nhỏ nữa."
+      ],
+      "imageAlt": "Trụ sở CLB giữa các trận: lịch đấu kế tiếp, thứ hạng, niềm tin của ban lãnh đạo, tinh thần đội, ngân sách và menu Chuyển nhượng"
+    },
+    "academy": {
+      "nav": "Học viện",
+      "title": "Học viện, cơ sở vật chất và chấn thương",
+      "text": [
+        "Đào tạo tài năng trẻ ở Học viện và lên kế hoạch luyện tập cho cả mùa: mỗi tuần bạn chọn một trọng tâm, như một chỉ số, Thông thạo tướng hoặc Nghỉ ngơi. Scrim giúp tăng độ ăn ý và độ thông thạo nhưng tốn thể lực.",
+        "Nâng cấp bốn cơ sở: Khu luyện tập, Phòng phân tích, Gaming House và Học viện, cùng Đội Y tế.",
+        "Mỗi tuyển thủ có vị trí, phong độ, tinh thần và thể lực, và phần lớn có các đặc điểm riêng. Hãy quản lý khối lượng thi đấu và chấn thương, và luôn có sẵn một dự bị: độ sâu đội hình rất quan trọng trong một năm dài."
+      ],
+      "imageAlt": "Hình ảnh trong game về một phòng luyện tập: các tuyển thủ ngồi trước màn hình, đối diện bảng chiến thuật"
+    },
+    "board": {
+      "nav": "Ban lãnh đạo và báo chí",
+      "title": "Ban lãnh đạo, báo chí và mạng xã hội",
+      "text": [
+        "Ban lãnh đạo đặt mục tiêu mỗi năm. Không đạt, bạn có thể bị sa thải; làm tốt, các CLB khác có thể gửi lời mời làm việc.",
+        "Đối mặt với báo chí ở các buổi họp báo, khẩu chiến với các HLV đối thủ, và theo dõi phản ứng của người hâm mộ và báo chí trên ứng dụng mạng xã hội trong game. Nhịp fan lên xuống theo chiến thắng, danh hiệu và những phát ngôn táo bạo."
+      ],
+      "imageAlt": "Ứng dụng mạng xã hội trong game: thang đo nhịp fan, một bài đăng của HLV đối thủ kèm các lựa chọn trả lời, và các thẻ xu hướng",
+      "image2Alt": "Hình ảnh trong game về phòng họp báo"
+    },
+    "awards": {
+      "nav": "Đêm Trao Giải",
+      "title": "Đêm Trao Giải",
+      "text": [
+        "Mỗi năm kết thúc bằng một đêm gala. MVP mùa giải, Tân binh của năm, HLV của năm và Đội hình mùa giải được công bố, và giá trị cùng yêu cầu lương của người đoạt giải sẽ tăng lên.",
+        "Nếu chính bạn giành HLV của năm, danh tiếng và niềm tin của ban lãnh đạo dành cho bạn cũng tăng theo."
+      ],
+      "imageAlt": "Hình ảnh trong game về sân khấu Đêm Trao Giải"
+    },
+    "scenarios": {
+      "nav": "Kịch bản",
+      "title": "Kịch bản",
+      "text": [
+        "Một kịch bản bắt đầu từ một tình huống có sẵn, với giới hạn thời gian và các mục tiêu huy chương đồng, bạc và vàng. Khi kịch bản kết thúc, sự nghiệp tiếp tục ở chế độ chơi tự do.",
+        "Có {scenarios} kịch bản. Đại Thoát Hiểm miễn phí; bốn kịch bản còn lại là các gói mua một lần tùy chọn."
+      ],
+      "seasons": "{n} năm",
+      "seasonsPlural": "{n} năm",
+      "free": "Miễn phí",
+      "list": {
+        "greatEscape": {
+          "name": "Đại Thoát Hiểm",
+          "text": "Đội hình yếu nhất Apex League, quỹ trống rỗng và người hâm mộ đang lo xuống hạng. Hãy trụ lại.",
+          "imageAlt": "Hình minh họa kịch bản Đại Thoát Hiểm"
+        },
+        "rockBottom": {
+          "name": "Từ Đáy Vực Lên Đỉnh Cao",
+          "text": "Đứng chót Rising League, với đội hình yếu và ngân sách eo hẹp. Đưa CLB lên đỉnh trong bốn năm.",
+          "imageAlt": "Hình minh họa kịch bản Từ Đáy Vực Lên Đỉnh Cao"
+        },
+        "academy": {
+          "name": "Cách Mạng Học Viện",
+          "text": "Ban lãnh đạo đã bán hết các ngôi sao. Bạn có các tuyển thủ trẻ và một học viện đẳng cấp cao. Hãy chiến thắng cùng họ.",
+          "imageAlt": "Hình minh họa kịch bản Cách Mạng Học Viện"
+        },
+        "fallenGiant": {
+          "name": "Gã Khổng Lồ Ngã",
+          "text": "CLB lớn nhất giải đang ngập trong nợ nần và ban lãnh đạo sắp hết kiên nhẫn. Hãy trả hết nợ và chiến thắng.",
+          "imageAlt": "Hình minh họa kịch bản Gã Khổng Lồ Ngã"
+        },
+        "crown": {
+          "name": "Bảo Vệ Ngai Vàng",
+          "text": "Bạn là nhà vô địch, nhưng hai tuyển thủ giỏi nhất đã sang các đối thủ. Ban lãnh đạo mong đợi thêm một chiếc cúp nữa.",
+          "imageAlt": "Hình minh họa kịch bản Bảo Vệ Ngai Vàng"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Luật Sự nghiệp",
+      "title": "Luật Sự nghiệp và độ khó",
+      "text": [
+        "Chọn Tiêu chuẩn, Khó hoặc Tàn khốc khi bắt đầu sự nghiệp. Luật Sự nghiệp liệt kê mọi khác biệt kèm số liệu, và bạn có thể đổi độ khó cho năm tiếp theo trong Cài đặt. Hoặc Bắt đầu từ con số 0 với một CLB ở Rising League.",
+        "Sau chức vô địch Zenith đầu tiên, New Game+ mở khóa các lời thề cho một sự nghiệp mới: Lời Thề Học Viện (chỉ dùng tuyển thủ học viện), Lời Thề Không Phí (không có phí chuyển nhượng) hoặc Lời Thề Nội Địa (không có tuyển thủ từ khu vực nước ngoài). Các cúp giành được khi có lời thề và ở độ khó cao hơn sẽ trở thành huy hiệu Di sản Quản lý.",
+        "Vô địch Apex League hoặc Zenith, và Áp Lực Đỉnh Cao bắt đầu: các HLV đối thủ chuẩn bị chống lại lối chơi quen thuộc của bạn và nhắm vào các tướng của bạn trong phần cấm chọn (Mục tiêu bị nhắm), các CLB lớn săn đuổi ngôi sao của bạn và các tuyển thủ đòi tăng lương. Các Mục tiêu Huyền thoại như Du Đấu Thế Giới, Vương Miện Nặng và Từ Số 0 Lên Đỉnh đặt ra những mục tiêu dài hạn cho sự nghiệp.",
+        "Bị sa thải không nhất thiết là hết sự nghiệp: ở Khó và Tàn khốc, một quản lý bị sa thải luôn nhận được ít nhất một lời mời làm việc."
+      ],
+      "imageAlt": "Hình ảnh trong game về một chiếc cúp mùa giải dưới mưa hoa giấy"
+    },
+    "practice": {
+      "nav": "Sân tập",
+      "title": "Sân tập",
+      "text": [
+        "Bấm XEM trên thẻ tướng ở trang Tướng để thấy trực tiếp kỹ năng, khắc chế và combo của tướng đó ở Sân tập. Đây là cách nhanh nhất để biết một tướng làm được gì trước khi bạn chọn họ."
+      ],
+      "imageAlt": "Hình minh họa chính của {name}, {title}",
+      "link": "Xem các tướng"
+    },
+    "online": {
+      "nav": "Giải Online",
+      "title": "Giải Online",
+      "text": [
+        "Giải Online hoạt động tách biệt với sự nghiệp của bạn. Lập giải cùng bạn bè bằng mã mời, hoặc tham gia Giải chính thức bắt đầu mỗi buổi tối. Các trận được chơi trên máy chủ vào mỗi buổi tối: bạn ra chỉ đạo và đọc báo cáo trận đấu."
+      ],
+      "imageAlt": "Hình ảnh trong game về đấu trường Zenith",
+      "link": "Giải Online hoạt động thế nào"
+    },
+    "cloud": {
+      "nav": "Lưu đám mây",
+      "title": "Lưu đám mây và chơi offline",
+      "text": [
+        "Toàn bộ sự nghiệp chơi được offline, từ hợp đồng đầu tiên đến Zenith Championship. Giải Online, lưu đám mây, quảng cáo và giao dịch mua cần có kết nối mạng.",
+        "Lưu đám mây giữ lại sự nghiệp của bạn và cho phép bạn tiếp tục trên điện thoại mới: qua Google Play Games trên Android, và Game Center cùng iCloud trên iOS."
+      ],
+      "extrasTitle": "Còn có trong game",
+      "extras": [
+        "Hướng dẫn game giải thích mọi hệ thống, từng tab một",
+        "Phản hồi trong Cài đặt: gửi lỗi và ý tưởng cho nhà phát triển và đọc câu trả lời ngay trong game",
+        "Tùy chỉnh cỡ giao diện",
+        "{languages} ngôn ngữ, với giọng bình luận trận đấu bằng tiếng Anh hoặc tiếng Thổ Nhĩ Kỳ"
+      ]
+    },
+    "pricing": {
+      "nav": "Giá",
+      "title": "Game được duy trì thế nào",
+      "text": [
+        "{game} miễn phí tải về và miễn phí chơi, có quảng cáo. Quảng cáo thưởng là lựa chọn của bạn: xem một quảng cáo để nhận thưởng, vài lần mỗi ngày. Ở những khu vực không có quảng cáo, phần thưởng được trao mà không cần xem. Một quảng cáo có thể xuất hiện khi bạn quay về Trụ sở sau một trận hoặc giữa các ván của một loạt trận. Không có quảng cáo biểu ngữ, và không quảng cáo nào làm gián đoạn một trận đấu, phần cấm chọn hay các lễ ký hợp đồng và trao cúp.",
+        "PRO là gói mua một lần tùy chọn, không phải gói đăng ký. PRO gỡ quảng cáo, trao thưởng mà không cần xem quảng cáo, cho phép dùng cấm chọn của HLV trong mọi trận (không có PRO thì mỗi ngày một lần), mở ba ô sự nghiệp thay vì một và cho phép bạn tạo CLB của riêng mình. PRO không mang lại lợi thế nào ở Giải Online.",
+        "Các giao dịch mua tùy chọn khác là bốn kịch bản bổ sung và các gói xu cho Giải Online. Không có gacha và không có rương ngẫu nhiên."
+      ],
+      "points": ["Miễn phí", "PRO mua một lần, không đăng ký", "Không gacha, không rương ngẫu nhiên"]
+    }
+  }
+}

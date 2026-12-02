@@ -1,0 +1,122 @@
+---
+/**
+ * Top of a content page: painterly sky, breadcrumbs, eyebrow, the page's single <h1> and an intro.
+ * The game name inside the title takes the gold gradient, as on the home page. Extra content (a CTA row, a fact)
+ * goes in the default slot under the intro.
+ */
+import { Image } from 'astro:assets';
+import { GAME } from '~/config/site';
+import { fmt, type Lang } from '~/i18n';
+import { sky } from '~/lib/game';
+import type { Crumb } from '~/lib/schema';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import RichText from './RichText.astro';
+import type { Vars } from './rich';
+
+interface Props {
+  lang: Lang;
+  crumbs: Crumb[];
+  eyebrow: string;
+  title: string;
+  intro?: string[];
+  vars?: Vars;
+  /** Background sky (default dawn). */
+  bg?: 'dawn' | 'sunset' | 'twilight' | 'night';
+}
+
+const { lang, crumbs, eyebrow, title, intro = [], vars, bg = 'dawn' } = Astro.props;
+const heading = fmt(title, vars);
+const at = heading.indexOf(GAME.name);
+const image = sky(bg);
+---
+
+<header class="hero">
+  {
+    image && (
+      <Image
+        class="hero-bg"
+        src={image}
+        alt=""
+        widths={[640, 960, 1280, 1536]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        quality={62}
+      />
+    )
+  }
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <Breadcrumbs lang={lang} crumbs={crumbs} />
+    <p class="eyebrow">{eyebrow}</p>
+    <h1 class="display hero-title">
+      {at >= 0 ? <>{heading.slice(0, at)}<span class="gold">{GAME.name}</span>{heading.slice(at + GAME.name.length)}</> : heading}
+    </h1>
+    <PlaybookLines variant="play" class="hero-lines" />
+    {intro.map((p) => <RichText text={p} lang={lang} vars={vars} class="hero-intro" />)}
+    <slot />
+  </div>
+</header>
+
+<style>
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding-block: clamp(20px, 4vw, 36px) clamp(44px, 7vw, 84px);
+    background: var(--navy-900);
+  }
+
+  .hero :global(.hero-bg) {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    opacity: 0.55;
+  }
+
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(90deg, rgb(5 9 25 / 0.92) 0%, rgb(5 9 25 / 0.7) 55%, rgb(5 9 25 / 0.35) 100%),
+      linear-gradient(180deg, rgb(5 9 25 / 0.2) 0%, rgb(5 9 25 / 0.15) 60%, var(--navy-950) 100%);
+  }
+
+  .hero-inner {
+    display: grid;
+    justify-items: start;
+    gap: 12px;
+  }
+
+  .hero-inner > :global(.crumbs) {
+    margin-bottom: clamp(12px, 3vw, 28px);
+  }
+
+  .hero-title {
+    max-width: 18ch;
+    font-size: clamp(2.3rem, 7.4vw, 4.4rem);
+  }
+
+  .hero-inner :global(.hero-lines) {
+    width: 200px;
+    margin: 4px 0 2px;
+  }
+
+  .hero-inner :global(.hero-intro) {
+    max-width: 64ch;
+    color: var(--text-muted);
+    font-size: 1.08rem;
+  }
+
+  .hero-inner :global(.hero-intro:first-of-type) {
+    color: var(--text);
+    font-size: 1.14rem;
+  }
+</style>

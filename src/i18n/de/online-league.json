@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Online-Liga: Coache gegen echte Manager | {game}",
+    "description": "Online-Liga in {gameFull}: Erstelle eine Liga mit Freunden oder tritt der täglichen Offiziellen Liga bei, gib Anweisungen, lies den Bericht.",
+    "heading": "Online-Liga"
+  },
+  "hero": {
+    "eyebrow": "Online-Modus",
+    "title": "Online-Liga",
+    "intro": [
+      "Die Online-Liga ist der Online-Modus von {gameFull}. Du führst einen Verein gegen echte Manager in einer Liga mit 8 oder 10 Vereinen. Die Matches werden jeden Abend auf dem Server gespielt: Du bereitest das Team vor, gibst deine Anweisungen und liest den Matchbericht.",
+      "Sie ist von deiner Karriere getrennt. Für jede Liga bekommst du einen neuen Verein, und nichts aus deiner Karriere wird übernommen, auch PRO nicht."
+    ],
+    "chips": ["Kostenlos beitreten", "8 oder 10 Vereine", "Matches jeden Abend", "Kein Chat"],
+    "imageAlt": "In-Game-Grafik der Zenith-Arena, für ein Match hell erleuchtet"
+  },
+  "how": {
+    "title": "So läuft eine Liga",
+    "steps": [
+      {
+        "title": "Liga erstellen oder beitreten",
+        "text": [
+          "Erstelle eine Liga mit Freunden: Wähle Name, Regeln und Matchzeit und teile dann den sechsstelligen Einladungscode. Freunde treten mit dem Code bei, und die KI führt leere Vereine, sodass die Liga starten kann, bevor sie voll ist.",
+          "Oder tritt der Offiziellen Liga bei. In jeder von drei Regionen (Europa, Asien und Amerika) startet jeden Abend eine neue, zu einer Uhrzeit, die das Spiel in deiner eigenen Zeitzone anzeigt: kostenlos, offen für alle, 8 Vereine über 9 Tage."
+        ]
+      },
+      {
+        "title": "Format wählen",
+        "text": [
+          "Eine Freundesliga hat 8 oder 10 Vereine und spielt eine einfache Runde oder eine Doppelrunde. Die Top Vier ziehen ins Halbfinale ein, danach folgt das Finale. Die Matchzeiten werden in der Zeitzone jedes Managers angezeigt."
+        ]
+      },
+      {
+        "title": "Anweisungen geben",
+        "text": [
+          "Vor jedem Spieltag legst du deine Anweisungen in fünf Schritten fest: den Gegner analysieren, die Aufstellung wählen, die Ban-Liste und die Pick-Liste für den Draft ausfüllen, den Spielplan wählen und, wenn du willst, das Team ins Bootcamp schicken.",
+          "Anweisungen lassen sich bis 10 Minuten vor dem Match ändern. Gibst du keine neuen, gelten deine letzten; ohne welche bereitet dein Coach sich vor wie die KI."
+        ]
+      },
+      {
+        "title": "Der Server spielt das Match",
+        "text": [
+          "Zur Matchzeit der Liga spielt der Server jedes Match, egal ob du online bist oder nicht. Der Draft läuft Schritt für Schritt aus den Anweisungen beider Manager ab, und das Ergebnis ergibt sich aus Kaderstärke, Champion-Mastery, Countern und Combos im Draft, dem Spielplan und der Teamchemie."
+        ]
+      },
+      {
+        "title": "Den Matchbericht lesen",
+        "text": [
+          "Beim nächsten Öffnen des Spiels zeigt der Bericht das Ergebnis, deine Siegchance vor dem Match und wie viele Punkte jeder Faktor gebracht hat: der Draft, der Kader Lane für Lane, die Mastery, der Plan und die Chemie."
+        ]
+      },
+      {
+        "title": "Zwischen den Spieltagen",
+        "text": [
+          "Trainiere deine Spieler, spiel Scrims gegen Vereine deiner Liga (sie zählen nicht für die Tabelle), baue dein Personal aus und kaufe und verkaufe Spieler mit den anderen Managern. Der Markt schließt 10 Minuten vor jedem Match. Der Ligasieger legt einen Pokal in seinen Trophäenschrank."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Ligadauer",
+    "caption": "Wie viele Tage eine Freundesliga dauert, Halbfinale und Finale eingerechnet",
+    "clubs": "Vereine",
+    "single": "Einfache Runde",
+    "double": "Doppelrunde",
+    "days": "{n} Tage",
+    "official": "Die Offizielle Liga hat immer 8 Vereine und eine einfache Runde: 9 Tage."
+  },
+  "coins": {
+    "title": "So funktionieren Coins",
+    "intro": "Coins sind die eigene Währung der Online-Liga. Sie bleiben in deinem Online-Konto; deine Karriere und PRO haben keinen Einfluss auf sie.",
+    "items": [
+      {
+        "title": "Der Einstieg",
+        "text": "Verknüpfe dein Konto und du bekommst ein Startgeschenk an Coins, einmal pro Konto. Deine erste Liga ist mit verknüpftem Konto kostenlos, die Offizielle Liga ist immer kostenlos, und weitere Ligen zu erstellen kostet Coins."
+      },
+      {
+        "title": "Coins verdienen",
+        "text": "Lade Freunde ein: Sobald ein Freund sein Konto verknüpft und an drei verschiedenen Tagen Anweisungen gibt, bekommt ihr beide Coins. Du kannst auch ein paar Mal am Tag eine optionale Werbung für Coins ansehen und in einer Offiziellen Liga an mindestens zwei verschiedenen Tagen Anweisungen geben, um eine Platzierungsbelohnung zu verdienen."
+      },
+      {
+        "title": "Coins ausgeben",
+        "text": "Mit Coins bezahlst du Ablösesummen und optionale Boosts: ein Bootcamp, das dein Team für ein Match stärkt, eine Geschlossene Tür, die den Analysten des Gegners an diesem Tag daran hindert, deine Pläne zu lesen, zusätzliche Scrims und das Überspringen von Trainingszeit. Bootcamps und Geschlossene Türen sind pro Liga begrenzt."
+      },
+      {
+        "title": "Faire Ligen",
+        "text": "Wenn du eine Liga erstellst, kannst du jeden Boost für alle darin ausschalten. Die Einstellung sperrt sich, sobald die Liga startet."
+      },
+      {
+        "title": "Coins kaufen",
+        "text": "Coin-Pakete gibt es im Shop des Spiels. Der Kauf ist optional."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Sicherheit",
+    "items": [
+      { "title": "Kein Chat", "text": "In der Online-Liga gibt es keinen Chat, sodass Manager einander keine Nachrichten schreiben können." },
+      { "title": "Namensfilter", "text": "Ein Filter blockiert anstößige Namen." },
+      { "title": "Melden", "text": "Melde einen Manager oder eine Liga direkt im Spiel. Meldungen werden geprüft." },
+      { "title": "Blockieren", "text": "Blockiere jeden Manager. Sein Name und die Namen der von ihm erstellten Ligen werden auf deinem Gerät ausgeblendet; rückgängig machst du das unter Profil > Blockiert." }
+    ]
+  },
+  "needs": {
+    "title": "Das brauchst du",
+    "items": [
+      "Eine Internetverbindung. Die Karriere läuft offline; die Online-Liga nicht.",
+      "Eine aktuelle Version des Spiels.",
+      "Ein Online-Profil mit dem Managernamen, den deine Rivalen sehen.",
+      "Empfohlen: Verknüpfe das Spiel auf Android mit Google Play Spiele oder auf iOS mit Game Center. Die Verknüpfung bringt das Startgeschenk und behält deine Ligen und Coins auf einem neuen Handy oder nach einer Neuinstallation.",
+      "Optional: Match-Mitteilungen erinnern dich vor dem Match an deine Anweisungen und informieren dich über Ergebnisse und Transferangebote. Du kannst sie jederzeit in den Optionen ausschalten."
+    ]
+  },
+  "cta": {
+    "title": "Starte deine erste Liga",
+    "text": "{game} ist kostenlos für iOS und Android. Erstelle eine Liga mit Freunden oder tritt der heutigen Offiziellen Liga bei."
+  },
+  "more": {
+    "features": "Alle Features",
+    "champions": "Die {champions} Champions"
+  }
+}

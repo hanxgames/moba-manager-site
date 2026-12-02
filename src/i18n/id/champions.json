@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Semua {champions} champion per role | Panduan champion {game}",
+    "description": "Semua {champions} champion di {gameFull} per role: class, kurva kekuatan, pasif, dan empat skill. Kamu men-draft; pemainmu yang bermain.",
+    "heading": "Champion"
+  },
+  "index": {
+    "eyebrow": "Panduan champion",
+    "title": "Semua {champions} champion",
+    "intro": [
+      "Champion di {gameFull} di-draft, bukan dimainkan. Kamu adalah pelatih: sebelum setiap laga kamu mem-ban ancaman dan memilih lima champion untuk kelima pemainmu, lalu pemainmu membawa mereka ke laga 5v5 3D. Kamu tidak pernah mengendalikan champion sendiri.",
+      "Ada {champions} champion, {championsPerRole} untuk masing-masing dari {roles} role: top, jungle, mid, ADC (role marksman), dan support. Tiap champion punya class, kurva kekuatan (terkuat di awal, seimbang, atau terkuat di akhir), dan kit berisi satu pasif dan empat skill, yang terakhir adalah ultimate.",
+      "{flexChampions} di antaranya adalah champion flex. Champion flex bisa di-draft untuk salah satu dari dua role, dan di laga memainkan role pemain yang kamu pilih untuknya. Champion flex dicantumkan di bawah role utamanya dan disebut lagi di bawah role keduanya."
+    ],
+    "filterLabel": "Tampilkan champion berdasarkan role",
+    "allRoles": "Semua role",
+    "count": "{count} champion",
+    "alsoPlays": "Champion flex yang juga bisa memainkan {role}:",
+    "flex": "Flex",
+    "flexTitle": "Flex: {role} dan {role2}",
+    "showing": "Menampilkan champion {role}",
+    "showingAll": "Menampilkan semua {champions} champion",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | Panduan champion {game}",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Champion",
+    "artAlt": "Key art {name}, {title}",
+    "facts": "Fakta champion",
+    "role": "Role",
+    "roles": "Role",
+    "class": "Class",
+    "curve": "Kurva kekuatan",
+    "flex": "Flex",
+    "melee": "Melee",
+    "ranged": "Ranged",
+    "attack": "Serangan",
+    "abilitiesTitle": "Skill",
+    "abilitiesIntro": "{name} punya satu pasif dan empat skill. Cooldown adalah angka yang tampil di kartu champion dalam game.",
+    "passive": "Pasif",
+    "ultimate": "Ultimate",
+    "keyLabel": "Tombol",
+    "cooldown": "Cooldown",
+    "seconds": "{n} dtk",
+    "secondsLong": "{n} detik",
+    "iconAlt": "Ikon {ability}",
+    "draftTitle": "{name} di draft",
+    "draft": {
+      "single": {
+        "melee": "{name} adalah {class} melee untuk role {role}.",
+        "ranged": "{name} adalah {class} ranged untuk role {role}."
+      },
+      "flex": {
+        "melee": "{name} adalah champion flex: {class} melee yang bisa di-draft untuk {role} atau {role2}. Di laga, {name} memainkan role pemain yang kamu pilih untuknya.",
+        "ranged": "{name} adalah champion flex: {class} ranged yang bisa di-draft untuk {role} atau {role2}. Di laga, {name} memainkan role pemain yang kamu pilih untuknya."
+      },
+      "curve": {
+        "early": "{name} paling kuat di awal laga. Game plan Tekanan Awal menguntungkan champion early game seperti {name}; Scaling Late Game merugikan mereka.",
+        "mid": "{name} punya kurva kekuatan seimbang. Game plan Kontrol Objektif menguntungkan champion yang seimbang seperti {name}.",
+        "late": "{name} makin kuat seiring laga berjalan. Game plan Scaling Late Game menguntungkan champion late game seperti {name}; Tekanan Awal merugikan mereka."
+      },
+      "botLane": {
+        "adc": "Dengan game plan Fokus Bot Lane, duetkan {name} dengan support yang kurva kekuatannya juga {curve}, atau dengan support yang seimbang.",
+        "adcBalanced": "Dengan game plan Fokus Bot Lane, duetkan {name} dengan support yang seimbang.",
+        "support": "Dengan game plan Fokus Bot Lane, duetkan {name} dengan ADC yang kurva kekuatannya juga {curve}.",
+        "supportBalanced": "Dengan game plan Fokus Bot Lane, support yang seimbang seperti {name} cocok dengan ADC mana pun."
+      },
+      "practice": "Di dalam game, buka {name} di halaman Champion dan ketuk TONTON untuk melihat skill, counter, dan combo secara langsung di Arena Latihan."
+    },
+    "sameRole": "Champion {role} lainnya",
+    "sameRoleFlex": "flex",
+    "pager": "Champion lainnya",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
+    "all": "Semua {champions} champion",
+    "cta": {
+      "title": "Draft {name} di {game}",
+      "text": "Gratis di iOS dan Android. Pilih {name}, atur game plan, dan tonton laga berlangsung dalam 3D."
+    },
+    "model": {
+      "open": "Lihat dalam 3D",
+      "note": "Memuat model 3D interaktif.",
+      "loading": "Memuat model 3D…",
+      "error": "Model 3D tidak bisa dimuat. Periksa koneksimu lalu coba lagi.",
+      "close": "Tutup tampilan 3D",
+      "label": "Model 3D {name}",
+      "alt": "Model 3D {name}, {title}. Seret untuk memutar, gulir atau cubit untuk zoom.",
+      "hint": "Seret untuk memutar · gulir atau cubit untuk zoom",
+      "ultimate": "Putar ultimate",
+      "rotate": "Putar otomatis"
+    }
+  }
+}

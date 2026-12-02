@@ -1,0 +1,647 @@
+---
+/**
+ * Home hero: label, h1, one sentence, store badges, fact chips; beside it (below on phones) a landscape phone whose
+ * screen cycles through real game screens, three floating dashboard cards and a champion cut-out breaking the frame.
+ *
+ * LCP: the first phone screen is a plain <img>, eager, fetchpriority="high", with srcset/sizes. The night sky behind
+ * the hero covers the whole viewport, which keeps it out of LCP.
+ */
+import { Image, getImage } from 'astro:assets';
+import { fmt, strings, type Lang } from '~/i18n';
+import { championPortrait, cutout, label, championBySlug, screen, sky, type Scene } from '~/lib/game';
+import { HOME } from '~/config/home';
+import Icon from '~/components/ui/Icon.astro';
+import StoreBadges from '~/components/ui/StoreBadges.astro';
+import PlaybookLines from '~/components/ui/PlaybookLines.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = strings(lang, 'home').hero;
+
+const bg = sky('night');
+const hero = cutout(HOME.heroCutout);
+
+// The sky is a CSS background (one size per breakpoint): a background that covers the viewport is not an LCP
+// candidate, which leaves LCP to the first phone screen.
+const skyUrls = bg
+  ? await Promise.all([640, 1024, 1536].map((width) => getImage({ src: bg, width, format: 'webp', quality: 68 })))
+  : [];
+const skyStyle = skyUrls.length
+  ? `--sky-s:url("${skyUrls[0].src}");--sky-m:url("${skyUrls[1].src}");--sky-l:url("${skyUrls[2].src}")`
+  : undefined;
+
+const screens = await Promise.all(
+  HOME.heroScreens.map(async (scene: Scene, i) => {
+    const src = screen(scene, lang);
+    if (!src) return undefined;
+    const img = await getImage({ src, width: 1280, widths: [480, 720, 960, 1280], format: 'webp', quality: 78 });
+    return { scene, img, alt: (t.screens as Record<string, string>)[scene], first: i === 0 };
+  }),
+).then((list) => list.filter((s) => s !== undefined));
+
+// Phone screen width: ~92vw on phones, ~560px beside the text on desktop.
+const sizes = '(min-width: 1100px) 600px, (min-width: 760px) 52vw, 92vw';
+
+const picks = HOME.heroPicks
+  .map((slug) => ({ slug, champ: championBySlug(slug), img: championPortrait(slug) }))
+  .filter((p) => p.champ && p.img);
+
+const chips = [
+  { icon: 'controller', text: t.chips.free },
+  { icon: 'phone', text: t.chips.platforms },
+  { icon: 'trophy', text: t.chips.modes },
+  { icon: 'globe', text: fmt(t.chips.languages) },
+] as const;
+---
+
+<section class="hero" aria-labelledby="hero-title" data-hero>
+  <div class="sky" data-parallax="0.35" style={skyStyle} aria-hidden="true"></div>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <div class="container grid">
+    <div class="copy copy-top">
+      <p class="tag"><span>{t.eyebrow}</span></p>
+      <h1 id="hero-title" class="display title">
+        {t.titleStart} <span class="gold">{t.titleAccent}</span>
+      </h1>
+      <p class="sentence">{t.sentence}</p>
+    </div>
+
+    <div class="stage" data-hero-stage>
+      <div class="lines-top" data-depth="0.4" aria-hidden="true"><PlaybookLines variant="loop" /></div>
+      <div class="lines-bottom" data-depth="0.25" aria-hidden="true"><PlaybookLines variant="play" /></div>
+
+      {
+        hero && (
+          <div class="cut" data-depth="-0.9" aria-hidden="true">
+            <Image src={hero} alt="" widths={[240, 360, 480, 640]} sizes="(min-width: 1100px) 320px, 34vw" loading="eager" decoding="async" />
+          </div>
+        )
+      }
+
+      <figure class="phone" aria-label={t.phoneLabel}>
+        <div class="bezel">
+          <span class="cam" aria-hidden="true"></span>
+          <div class="screen">
+            {
+              screens.map((s, i) => (
+                <img
+                  class:list={['shot', { first: s.first }]}
+                  style={`--i:${i}`}
+                  src={s.img.src}
+                  srcset={s.img.srcSet.attribute}
+                  sizes={sizes}
+                  width="1920"
+                  height="1080"
+                  alt={s.alt}
+                  loading={s.first ? 'eager' : 'lazy'}
+                  fetchpriority={s.first ? 'high' : 'low'}
+                  decoding={s.first ? 'sync' : 'async'}
+                />
+              ))
+            }
+          </div>
+        </div>
+      </figure>
+
+      <div class="card-wrap morale-wrap" data-depth="0.6">
+        <div class="card panel morale">
+          <p class="card-label"><Icon name="users" size={18} />{t.cards.morale}</p>
+          <p class="card-value green">{t.cards.moraleValue}</p>
+          <span class="bar" aria-hidden="true"><span class="fill green-fill" style="--w:0.82"></span></span>
+        </div>
+      </div>
+
+      <div class="card-wrap chance-wrap" data-depth="0.8">
+        <div class="card panel chance">
+          <p class="card-label"><Icon name="broadcast" size={18} />{t.cards.winChance}</p>
+          <p class="card-value gold-text">{t.cards.winChanceValue}</p>
+          <span class="bar" aria-hidden="true"><span class="fill" style="--w:0.64"></span></span>
+        </div>
+      </div>
+
+      {
+        picks.length > 0 && (
+          <div class="card-wrap pick-wrap" data-depth="1">
+            <div class="card panel pick">
+              <p class="card-label">
+                <Icon name="shield" size={18} />
+                {t.cards.yourPick}
+              </p>
+              <ul role="list">
+                {picks.map((p) => (
+                  <li>
+                    <Image src={p.img!} alt={`${p.champ!.name}, ${label('roles', p.champ!.role, lang)}`} width={72} height={72} densities={[1, 2]} loading="eager" decoding="async" />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        )
+      }
+    </div>
+
+    <div class="copy copy-bottom">
+      <StoreBadges lang={lang} placement="hero" class="badges" />
+      <ul class="chips" role="list">
+        {
+          chips.map((c) => (
+            <li>
+              <Icon name={c.icon} size={26} />
+              <span>{c.text}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    /* Pull the hero up under the sticky header so the sky starts at the top of the page. */
+    margin-top: calc(-1 * var(--header-h));
+    padding: calc(var(--header-h) + 28px) 0 56px;
+    min-height: 100svh;
+  }
+
+  .sky {
+    position: absolute;
+    inset: -8% 0 0;
+    z-index: -2;
+    background: var(--navy-900) var(--sky-s) 60% 30% / cover no-repeat;
+    will-change: transform;
+  }
+
+  @media (min-width: 640px), (min-resolution: 2dppx) {
+    .sky {
+      background-image: var(--sky-m);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .sky {
+      background-image: var(--sky-l);
+    }
+  }
+
+  .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, rgb(5 9 25 / 0.55) 0%, rgb(5 9 25 / 0.15) 22%, rgb(5 9 25 / 0.2) 60%, var(--navy-950) 100%),
+      linear-gradient(90deg, rgb(5 9 25 / 0.82) 0%, rgb(5 9 25 / 0.45) 55%, rgb(5 9 25 / 0.1) 100%);
+  }
+
+  .grid {
+    display: grid;
+    gap: 0;
+    align-items: center;
+  }
+
+  /* ---------- copy ---------- */
+
+  .tag {
+    display: inline-block;
+    padding: 6px 16px 5px;
+    border: 1px solid var(--gold-400);
+    background: linear-gradient(90deg, rgb(255 201 74 / 0.18), rgb(10 18 48 / 0.7));
+    transform: skewX(-12deg);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.35);
+  }
+
+  .tag span {
+    display: inline-block;
+    transform: skewX(12deg);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 0.98rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  .title {
+    margin-top: 16px;
+    font-size: clamp(2.7rem, 12vw, 5.6rem);
+    text-wrap: balance;
+  }
+
+  .title .gold {
+    display: inline;
+  }
+
+  .sentence {
+    margin-top: 18px;
+    max-width: 34ch;
+    font-size: clamp(1.08rem, 1.2vw + 0.8rem, 1.3rem);
+    line-height: 1.5;
+    color: var(--text);
+    text-shadow: 0 2px 10px rgb(0 0 0 / 0.6);
+  }
+
+  .copy-bottom :global(.badges) {
+    margin-top: 4px;
+  }
+
+  .chips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 26px 0 0;
+    padding: 0;
+    max-width: 560px;
+  }
+
+  .chips li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 8px 12px;
+    border: 1px solid rgb(255 201 74 / 0.35);
+    border-radius: var(--radius-s);
+    background: rgb(10 18 48 / 0.72);
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.25;
+  }
+
+  .chips :global(svg) {
+    flex: none;
+    color: var(--gold-400);
+  }
+
+  /* ---------- stage ---------- */
+
+  .stage {
+    position: relative;
+    margin: 22px -6px 0;
+    padding: 52px 0 70px;
+  }
+
+  .phone {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    padding: 6px;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #fff1bf 0%, #f2b33a 28%, #9c6212 55%, #f5c45a 78%, #fff4cf 100%);
+    box-shadow:
+      0 0 0 1px rgb(0 0 0 / 0.6),
+      0 30px 60px rgb(0 0 0 / 0.55),
+      0 0 60px rgb(255 201 74 / 0.18);
+    transform: rotate(-2deg);
+  }
+
+  .bezel {
+    position: relative;
+    padding: 10px 12px;
+    border-radius: 25px;
+    background: #05060f;
+  }
+
+  .cam {
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    width: 4px;
+    height: 34px;
+    margin-top: -17px;
+    border-radius: 4px;
+    background: #1a1c2c;
+  }
+
+  .screen {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    background: var(--navy-900);
+  }
+
+  .shot {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+  }
+
+  .shot.first {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .shot {
+      animation: screen-cycle 16s linear infinite both;
+      animation-delay: calc(var(--i) * 4s - 0.6s);
+    }
+  }
+
+  @keyframes screen-cycle {
+    0% {
+      opacity: 0;
+    }
+    3.5%,
+    25% {
+      opacity: 1;
+    }
+    28.5%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  .cut {
+    position: absolute;
+    z-index: 3;
+    right: -4%;
+    top: -10px;
+    width: 32%;
+    pointer-events: none;
+  }
+
+  .cut :global(img) {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 12px 24px rgb(0 0 0 / 0.5));
+  }
+
+  .card-wrap {
+    position: absolute;
+    z-index: 4;
+  }
+
+  .card {
+    padding: 8px 12px 10px;
+    border-radius: 10px;
+    animation: drift 6s ease-in-out infinite alternate;
+  }
+
+  .morale-wrap {
+    left: -2%;
+    top: 0;
+  }
+
+  .chance-wrap {
+    left: 34%;
+    top: -8px;
+  }
+
+  .chance-wrap .card {
+    animation-delay: -2s;
+  }
+
+  .pick-wrap {
+    right: -2%;
+    bottom: 4px;
+  }
+
+  .pick-wrap .card {
+    animation-delay: -4s;
+  }
+
+  .card-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .card-label :global(svg) {
+    color: var(--gold-400);
+  }
+
+  .card-value {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.6rem;
+    line-height: 1.05;
+  }
+
+  .green {
+    color: var(--green);
+    text-shadow: 0 2px 0 var(--ink);
+  }
+
+  .bar {
+    display: block;
+    width: 100%;
+    min-width: 96px;
+    height: 6px;
+    margin-top: 6px;
+    border-radius: 6px;
+    background: rgb(255 255 255 / 0.12);
+    overflow: hidden;
+  }
+
+  .fill {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--gold-gradient);
+    transform-origin: left;
+    transform: scaleX(var(--w));
+  }
+
+  .green-fill {
+    background: linear-gradient(90deg, #2fbf67, var(--green));
+  }
+
+  .pick ul {
+    display: flex;
+    gap: 6px;
+    margin: 6px 0 0;
+    padding: 0;
+  }
+
+  .pick :global(img) {
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--gold-400);
+    border-radius: 8px;
+    background: var(--navy-700);
+  }
+
+  .lines-top,
+  .lines-bottom {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .lines-top {
+    display: none;
+    left: 18%;
+    top: -22px;
+    width: 26%;
+  }
+
+  .lines-bottom {
+    left: 4%;
+    bottom: 0;
+    width: 52%;
+  }
+
+  @keyframes drift {
+    from {
+      transform: translateY(-4px);
+    }
+    to {
+      transform: translateY(5px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card {
+      animation: none;
+    }
+  }
+
+  /* ---------- larger screens ---------- */
+
+  @media (min-width: 560px) {
+    .chips {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+      border: 1px solid rgb(255 201 74 / 0.35);
+      border-radius: var(--radius-s);
+      background: rgb(10 18 48 / 0.72);
+    }
+
+    .chips li {
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .chips li + li {
+      border-left: 1px solid rgb(255 201 74 / 0.3);
+    }
+
+    .card-value {
+      font-size: 2rem;
+    }
+
+    .pick :global(img) {
+      width: 58px;
+      height: 58px;
+    }
+  }
+
+  @media (min-width: 760px) {
+    .hero {
+      display: grid;
+      align-items: center;
+    }
+
+    .grid {
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      grid-template-areas:
+        'top stage'
+        'bottom stage';
+      column-gap: 24px;
+      align-content: center;
+    }
+
+    .copy-top {
+      grid-area: top;
+      align-self: end;
+    }
+
+    .copy-bottom {
+      grid-area: bottom;
+      align-self: start;
+      padding-top: 26px;
+    }
+
+    .stage {
+      grid-area: stage;
+      margin: 0;
+    }
+
+    .lines-top {
+      display: block;
+    }
+
+    .scrim {
+      background:
+        linear-gradient(180deg, rgb(5 9 25 / 0.5) 0%, rgb(5 9 25 / 0.05) 22%, rgb(5 9 25 / 0.1) 70%, var(--navy-950) 100%),
+        linear-gradient(90deg, rgb(5 9 25 / 0.85) 0%, rgb(5 9 25 / 0.55) 40%, rgb(5 9 25 / 0) 75%);
+    }
+
+    .title {
+      font-size: clamp(3.2rem, 5.6vw, 5.4rem);
+    }
+
+    .stage {
+      padding: 70px 0 80px;
+    }
+
+    .cut {
+      right: -8%;
+      top: -30px;
+      width: 30%;
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .grid {
+      column-gap: 48px;
+    }
+
+    .cut {
+      right: -10%;
+      top: -40px;
+      width: 38%;
+    }
+
+    .stage {
+      margin-right: -24px;
+    }
+
+    .card {
+      padding: 10px 16px 12px;
+    }
+
+    .card-label {
+      font-size: 0.95rem;
+    }
+
+    .card-value {
+      font-size: 2.4rem;
+    }
+
+    .bar {
+      min-width: 140px;
+    }
+  }
+</style>
+
+<script>
+  import { setupHeroParallax } from '~/scripts/motion';
+  setupHeroParallax();
+</script>

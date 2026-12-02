@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Features: Draft, Taktik, 3D-Matches und Karriere | {game}",
+    "description": "{gameFull}: Draft mit Bans und Flex-Picks, Live-Taktik, 3D-Matches, Transfers und eine Karriere mit {clubs} Vereinen. Kostenlos, kein Gacha.",
+    "heading": "Features"
+  },
+  "hero": {
+    "eyebrow": "So spielt sich {game}",
+    "title": "{game} Features",
+    "intro": "{gameFull} ist ein MOBA-Esport-Managerspiel für iOS und Android von {developer}. Du coachst ein Profiteam und steuerst nie selbst einen Champion. Diese Seite geht den ganzen Job durch, vom Draft bis zur Award-Nacht, mit Screens und Grafiken aus dem Spiel.",
+    "toc": "Auf dieser Seite"
+  },
+  "figureLabel": "Aus dem Spiel",
+  "sections": {
+    "draft": {
+      "nav": "Draft",
+      "title": "Der Draft: Bans, Flex-Picks, Counter und Combos",
+      "text": [
+        "Jedes Match beginnt mit einem Pick-and-Ban-Draft gegen den gegnerischen Manager. Jedes Team bannt standardmäßig {bansDefault} Champions. Schaltest du in den Optionen die {bansOption}-Ban-Variante ein, laufen die Bans in zwei Runden: drei vor den Picks und zwei nach den ersten sechs Picks.",
+        "Draft 2.0 bringt Flex-Champions, die für eine von zwei Rollen gepickt werden können, und Counter- und Combo-Hinweise auf den Champion-Karten. Champions können mit der Crowd Control eines Mitspielers kombinieren, und gegnerische Manager draften um deine Picks herum.",
+        "Deine Spieler zählen genauso viel wie die Picks: Die Mastery eines Spielers auf einem Champion steigt auf bis zu fünf Sterne und macht im Match einen Unterschied."
+      ],
+      "points": [
+        "{champions} Champions, {championsPerRole} pro Rolle, davon {flexChampions} Flex",
+        "{bansDefault} Bans pro Team oder {bansOption} in zwei Runden",
+        "Counter- und Combo-Hinweise auf jeder Champion-Karte",
+        "Gegnerische Manager draften um deine Picks herum"
+      ],
+      "imageAlt": "Der Draft-Bildschirm in Moba Manager: die Spieler beider Teams, der Champion-Pool, Bans und der Pick-Timer",
+      "link": "Alle {champions} Champions ansehen"
+    },
+    "tactics": {
+      "nav": "Taktik",
+      "title": "Taktik und Live-Entscheidungen",
+      "text": [
+        "Vor dem Match analysierst du den Gegner, wählst einen von vier Spielplänen (Früher Druck, Objective-Kontrolle, Late-Game-Scaling oder Fokus auf Botlane), stellst den Spielstil von Vorsichtig über Ausgewogen bis Aggressiv ein und gibst jedem Spieler eigene Anweisungen und Spells. Ein Plan, der zu den Powerkurven deiner Champions passt, bringt bis zu 5 % mehr Leistung.",
+        "Im Match spielst du Taktikkarten mit jeweils eigenem Cooldown: Auf Aurora gehen, Vesper jagen, Belagerung, Großangriff, Verteidigen & Warten, Zur Basis, Invade und Objective-Tausch. Du kannst außerdem ein Fokusziel bestimmen, den Tipp deines Coaches übernehmen und pro Match eine Ansprache in der Auszeit halten.",
+        "Die Lane-Priorität lenkt dein Team auf die Top-, Mid- oder Botlane, und der Bericht nach dem Match zeigt Ganks und Türme pro Lane."
+      ],
+      "imageAlt": "Der Plan-Bildschirm vor dem Match: vier Spielpläne, der Spielstil und die Anweisungen und Spells jedes Spielers",
+      "image2Alt": "Manager-Entscheidungen während eines Matches: Taktikkarten für Aurora, Vesper, Belagerung, Angriff, Verteidigung, Sammeln, Invade und Tausch, der Spielstil und die Auszeit"
+    },
+    "matches": {
+      "nav": "Matches",
+      "title": "Matches als 3D-Übertragung, vier Arten zuzusehen",
+      "text": [
+        "Die Matches werden von der 3D-Engine des Spiels aus deinem Draft und deinen Entscheidungen gespielt. Du verfolgst sie wie eine Live-Übertragung, mit Regiekamera, Zeitlupe, einem Caster auf Englisch oder Türkisch, einem Siegchance-Balken und einer Live-Minimap.",
+        "Die Karte ist das Zwielichttal, eine schwebende Insel, die ein Fluss in die Seiten Morgenrot und Nacht teilt: drei Lanes, vier Jungle-Bereiche und für jedes Team elf Türme, drei Siegel und ein Kern. Zwei legendäre Monster entscheiden Kämpfe: Aurora, der Morgenphönix, gibt einen dauerhaften Power-Stack, und Vesper, die Dämmerschlange, gibt einen Bonus für 90 Sekunden.",
+        "Wenig Zeit? Wähle einen Ansichtsmodus: Ganzes Match (etwa 11 bis 13 Minuten), Lange Highlights (etwa 6), Schlüsselmomente (etwa 4) oder Sofortergebnis (etwa 20 Sekunden)."
+      ],
+      "points": ["Ganzes Match", "Lange Highlights", "Schlüsselmomente", "Sofortergebnis"],
+      "pointsLabel": "Ansichtsmodi",
+      "imageAlt": "Ein 3D-5v5-Match in Moba Manager: die Ergebnisleiste, die Spieler beider Teams, Aurora, der Morgenphönix, im Kampf und die Live-Minimap"
+    },
+    "career": {
+      "nav": "Karriere",
+      "title": "Die Karriere und die Welt",
+      "text": [
+        "Die Welt hat {clubs} Vereine in {regions} Regionen. In deiner Heimatregion haben die Apex League und die Rising League jeweils acht Vereine; die vier ausländischen Regionen betreiben je eine eigene Liga mit sechs Vereinen.",
+        "Ein Jahr hat {seasonsPerYear} Jahreszeiten: den Winter-Split, eine Liga mit sieben Runden; den Continental Cup im Frühling, ein K.-o.-Turnier mit 16 Teams; den Sommer-Split, sieben weitere Runden und danach Playoffs der Top Vier mit Halbfinale und Finale; und die Zenith Championship im Herbst.",
+        "Auf- und Abstieg werden einmal im Jahr über beide Splits entschieden. Der Letzte der Apex League steigt ab, der Siebte spielt die Relegation; der Sieger der Rising League steigt auf, der Zweite spielt die Relegation.",
+        "Die Zenith Championship versammelt 16 Teams: je drei aus jeder Region, dazu ein weiteres für die Region, die den Continental Cup gewonnen hat. In vier Vierergruppen werden Einzelmatches gespielt, danach sind die K.-o.-Runden Serien: Best-of-3 im Viertelfinale, Best-of-5 im Halbfinale und im Finale. Ein optionales Profi-Format macht die Serien länger, bis zu Best-of-7."
+      ],
+      "imageAlt": "Die Pokalübergabe in Moba Manager: Azure Wolves sind Meister der Apex League",
+      "trophies": {
+        "label": "Die Pokale eines Jahres",
+        "apex": "Pokal der Apex League",
+        "continental": "Pokal des Continental Cup",
+        "zenith": "Pokal der Zenith Championship"
+      }
+    },
+    "transfers": {
+      "nav": "Transfers",
+      "title": "Transfers, Scouting und Verträge",
+      "text": [
+        "Verpflichte Spieler in den Transferfenstern und verhandle Gehälter, Ausstiegsklauseln und Verkaufsanteile. Schließe Vorverträge ab und sei am Deadline Day schneller als die Uhr. Jede Verpflichtung muss in das Gehaltsbudget passen, das der Vorstand zu Beginn jedes Jahres festlegt.",
+        "Scoute Talente im In- und Ausland. Bis zu zwei ausländische Spieler dürfen in deiner Aufstellung stehen.",
+        "Rivalen jagen deine Stars, mit Gerüchten und Wechselwünschen, um die du dich kümmern musst. Jede Region hat Stars mit einer Stärke von 90+ und jedes Jahr neue junge Talente, und Stars wechseln nicht mehr so leicht zu kleinen Vereinen."
+      ],
+      "imageAlt": "Die Zentrale zwischen den Matches: nächstes Spiel, Tabelle, Vorstandsvertrauen, Teammoral, Budget und das Menü Transfers"
+    },
+    "academy": {
+      "nav": "Akademie",
+      "title": "Akademie, Einrichtungen und Verletzungen",
+      "text": [
+        "Bilde Talente in deiner Akademie aus und plane das Training für die ganze Saison: Jede Woche wählst du einen Schwerpunkt, etwa ein Attribut, Champion-Mastery oder Erholung. Scrims bauen Teamchemie und Mastery auf, kosten aber Energie.",
+        "Baue vier Einrichtungen aus: Trainingszentrum, Analyseraum, Gaming House und Akademie, dazu ein Medizin-Team.",
+        "Jeder Spieler hat eine Rolle, Form, Moral und Energie, die meisten auch Eigenschaften. Achte auf Belastung und Verletzungen und halte einen Ersatzspieler bereit: Kadertiefe zählt über ein langes Jahr."
+      ],
+      "imageAlt": "In-Game-Grafik eines Trainingsraums: Spieler an ihren Bildschirmen vor einer Taktiktafel"
+    },
+    "board": {
+      "nav": "Vorstand und Presse",
+      "title": "Der Vorstand, die Presse und der Social Feed",
+      "text": [
+        "Der Vorstand gibt jedes Jahr Ziele vor. Verfehlst du sie, kannst du entlassen werden; erreichst du sie, können Jobangebote anderer Vereine eintreffen.",
+        "Stell dich bei Pressekonferenzen den Medien, tausch Sticheleien mit gegnerischen Coaches aus und verfolge die Reaktionen von Fans und Medien in der In-Game-Social-App. Der Fan-Puls steigt und fällt mit Siegen, Pokalen und mutigen Worten."
+      ],
+      "imageAlt": "Die In-Game-Social-App: die Anzeige des Fan-Pulses, ein Beitrag eines gegnerischen Coaches mit Antwortoptionen und Trends",
+      "image2Alt": "In-Game-Grafik des Pressekonferenzraums"
+    },
+    "awards": {
+      "nav": "Award-Nacht",
+      "title": "Award-Nacht",
+      "text": [
+        "Jedes Jahr endet mit einer Gala. Saison-MVP, Rookie des Jahres, Coach des Jahres und das Team der Saison werden verkündet, und Wert und Gehaltsforderung eines Gewinners steigen.",
+        "Gewinnst du selbst Coach des Jahres, steigen auch dein Ruf und das Vertrauen des Vorstands."
+      ],
+      "imageAlt": "In-Game-Grafik der Bühne der Award-Nacht"
+    },
+    "scenarios": {
+      "nav": "Szenarien",
+      "title": "Szenarien",
+      "text": [
+        "Ein Szenario startet in einer vorgegebenen Lage, mit Zeitlimit und Zielen für Bronze-, Silber- und Goldmedaillen. Wenn es endet, läuft die Karriere als freies Spiel weiter.",
+        "Es gibt {scenarios} Szenarien. Der Klassenerhalt ist gratis; die anderen vier sind optionale Einmalkäufe."
+      ],
+      "seasons": "{n} Jahr",
+      "seasonsPlural": "{n} Jahre",
+      "free": "Gratis",
+      "list": {
+        "greatEscape": {
+          "name": "Der Klassenerhalt",
+          "text": "Der schwächste Kader der Apex League, eine leere Kasse und Fans, die sich auf den Abstieg einstellen. Bleib in der Liga.",
+          "imageAlt": "Szenario-Grafik zu Der Klassenerhalt"
+        },
+        "rockBottom": {
+          "name": "Vom Tiefpunkt an die Spitze",
+          "text": "Letzter der Rising League, mit schwachem Kader und winzigem Budget. Führe den Verein in vier Jahren an die Spitze.",
+          "imageAlt": "Szenario-Grafik zu Vom Tiefpunkt an die Spitze"
+        },
+        "academy": {
+          "name": "Akademie-Revolution",
+          "text": "Der Vorstand hat jeden Star verkauft. Du hast junge Spieler und eine Akademie auf Topniveau. Gewinne mit ihnen.",
+          "imageAlt": "Szenario-Grafik zu Akademie-Revolution"
+        },
+        "fallenGiant": {
+          "name": "Riese am Boden",
+          "text": "Der größte Verein der Liga steckt tief in Schulden, und dem Vorstand geht die Geduld aus. Tilge die Schulden und gewinne.",
+          "imageAlt": "Szenario-Grafik zu Riese am Boden"
+        },
+        "crown": {
+          "name": "Titelverteidigung",
+          "text": "Du bist Meister, aber deine beiden besten Spieler sind zu Rivalen gewechselt. Der Vorstand erwartet den nächsten Titel.",
+          "imageAlt": "Szenario-Grafik zu Titelverteidigung"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Karriere-Regeln",
+      "title": "Karriere-Regeln und Schwierigkeit",
+      "text": [
+        "Wähle zu Beginn einer Karriere Standard, Schwer oder Gnadenlos. Die Karriere-Regeln listen jeden Unterschied mit Zahlen auf, und die Schwierigkeit für das nächste Jahr kannst du in den Optionen ändern. Oder wähle „Bei null anfangen“ mit einem Verein der Rising League.",
+        "Nach deinem ersten Zenith-Pokal schaltet New Game+ Eide für eine neue Karriere frei: den Akademie-Eid (nur Akademiespieler), den Ablösefrei-Eid (keine Ablösesummen) oder den Heimat-Eid (keine Spieler aus ausländischen Regionen). Pokale, die unter Eiden und auf höheren Schwierigkeitsstufen gewonnen werden, werden zu Abzeichen im Manager-Vermächtnis.",
+        "Gewinnst du die Apex League oder den Zenith, beginnt der Gipfeldruck: Gegnerische Coaches bereiten sich auf deinen Lieblingsplan vor und nehmen deine Champions im Draft ins Visier (Zielscheibe), große Vereine jagen deine Stars, und Spieler fordern mehr Gehalt. Legenden-Ziele wie Welttournee, Schwere Krone und Von null zum Gipfel geben der Karriere langfristige Ziele.",
+        "Eine Entlassung muss nicht das Ende einer Karriere sein: Auf Schwer und Gnadenlos bekommt ein entlassener Manager immer mindestens ein Jobangebot."
+      ],
+      "imageAlt": "In-Game-Grafik eines Saison-Pokals unter fallendem Konfetti"
+    },
+    "practice": {
+      "nav": "Übungsplatz",
+      "title": "Übungsplatz",
+      "text": [
+        "Tippe auf der Champions-Seite auf ANSEHEN auf der Karte eines Champions, um dessen Fähigkeiten, Counter und Combos live auf dem Übungsplatz zu sehen. So lernst du am schnellsten, was ein Champion kann, bevor du ihn draftest."
+      ],
+      "imageAlt": "Key Art von {name}, {title}",
+      "link": "Champions durchstöbern"
+    },
+    "online": {
+      "nav": "Online-Liga",
+      "title": "Online-Liga",
+      "text": [
+        "Die Online-Liga läuft getrennt von deiner Karriere. Erstelle mit einem Einladungscode eine Liga mit Freunden oder tritt der Offiziellen Liga bei, die jeden Abend startet. Die Matches werden jeden Abend auf dem Server gespielt: Du gibst die Anweisungen und liest den Matchbericht."
+      ],
+      "imageAlt": "In-Game-Grafik der Zenith-Arena",
+      "link": "So funktioniert die Online-Liga"
+    },
+    "cloud": {
+      "nav": "Cloud-Backup",
+      "title": "Cloud-Backup und Offline-Spiel",
+      "text": [
+        "Die ganze Karriere lässt sich offline spielen, vom ersten Vertrag bis zur Zenith Championship. Die Online-Liga, das Cloud-Backup, Werbung und Käufe brauchen eine Verbindung.",
+        "Das Cloud-Backup sichert deine Karriere und lässt dich auf einem neuen Handy weiterspielen: über Google Play Spiele auf Android sowie Game Center und iCloud auf iOS."
+      ],
+      "extrasTitle": "Außerdem im Spiel",
+      "extras": [
+        "Ein Spielguide, der jedes System erklärt, Tab für Tab",
+        "Feedback in den Optionen: Schick Fehler und Ideen an den Entwickler und lies die Antwort im Spiel",
+        "Eine Einstellung für die UI-Größe",
+        "{languages} Sprachen, mit Match-Kommentar auf Englisch oder Türkisch"
+      ]
+    },
+    "pricing": {
+      "nav": "Preis",
+      "title": "Wie das Spiel sich finanziert",
+      "text": [
+        "{game} lässt sich kostenlos herunterladen und kostenlos spielen, mit Werbung. Belohnungswerbung ist deine Entscheidung: Schau dir eine an, um dir einen Bonus zu holen, ein paar Mal am Tag. In Regionen, in denen keine Werbung verfügbar ist, gibt es die Belohnung ohne. Eine Werbung kann laufen, wenn du nach einem Match in die Zentrale zurückkehrst oder zwischen den Spielen einer Serie. Es gibt keine Banner, und keine Werbung unterbricht ein Match, den Draft oder die Vertrags- und Pokalzeremonien.",
+        "PRO ist ein optionaler, einmaliger Kauf, kein Abo. Er entfernt die Werbung, gibt Belohnungen ohne Zuschauen, lässt dich in jedem Match den Draft des Coaches nutzen (ohne PRO einmal am Tag), schaltet drei Karriere-Slots statt einem frei und lässt dich einen eigenen Verein gründen. PRO bringt in der Online-Liga keinen Vorteil.",
+        "Weitere optionale Käufe sind die vier zusätzlichen Szenarien und Coin-Pakete für die Online-Liga. Es gibt kein Gacha und keine Lootboxen."
+      ],
+      "points": ["Kostenlos spielbar", "Einmaliges PRO, kein Abo", "Kein Gacha, keine Lootboxen"]
+    }
+  }
+}

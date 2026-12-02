@@ -1,0 +1,303 @@
+/*
+ * Global sheet: design tokens, base element rules and the few skins shared by many components
+ * (.container, .panel, .display, .btn-gold, .visually-hidden). Everything else is scoped to its component.
+ */
+
+:root {
+  /* Navy, from the game's panels (deep blue with a violet lean). */
+  --navy-950: #050919;
+  --navy-900: #0a1230;
+  --navy-850: #0e1840;
+  --navy-800: #13204f;
+  --navy-700: #1b2c66;
+  --navy-600: #29408a;
+  --ink: #0b0720; /* outline colour of the game's headline text */
+
+  /* Gold, from the game's buttons and frames. */
+  --gold-100: #fff6d8;
+  --gold-200: #ffeab0;
+  --gold-300: #ffdb7d;
+  --gold-400: #ffc94a;
+  --gold-500: #f2a91f;
+  --gold-600: #c97f12;
+  --gold-700: #8a520c;
+
+  --text: #f3f5ff;
+  --text-muted: #c3cbec;
+  --text-dim: #8f9acb;
+  --green: #5fe08a;
+  --red: #ff4d5e;
+  --dawn: #ffa35c;
+  --night: #8a96ff;
+
+  --gold-gradient: linear-gradient(180deg, #fff4c9 0%, #ffd669 42%, #f5a623 74%, #c47610 100%);
+  --gold-line: linear-gradient(90deg, transparent, var(--gold-400) 18%, var(--gold-300) 50%, var(--gold-400) 82%, transparent);
+  --panel-bg: linear-gradient(180deg, rgb(28 44 104 / 0.94) 0%, rgb(11 19 52 / 0.96) 100%);
+  --panel-border: rgb(255 201 74 / 0.62);
+
+  --font-display-stack: var(--font-display), 'Arial Narrow', sans-serif;
+  --font-text-stack: var(--font-text), Arial, sans-serif;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 18px;
+  --gutter: 16px;
+  --container: 1200px;
+  --header-h: 64px;
+  --section-pad: clamp(56px, 9vw, 112px);
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --shadow-deep: 0 18px 40px rgb(2 4 16 / 0.55);
+
+  color-scheme: dark;
+}
+
+@media (min-width: 720px) {
+  :root {
+    --gutter: 28px;
+    --header-h: 72px;
+  }
+}
+
+/* ---------- base ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + 12px);
+  background: var(--navy-950);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--navy-950);
+  color: var(--text);
+  font-family: var(--font-text-stack);
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg,
+video,
+picture {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  color: var(--gold-300);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  color: var(--gold-200);
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold-300);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+summary {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--gold-400);
+  color: var(--ink);
+}
+
+/* ---------- shared skins ---------- */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Navy panel with a thin gold border: the game's UI frame. */
+.panel {
+  position: relative;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-m);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.08),
+    inset 0 0 0 1px rgb(5 9 25 / 0.6),
+    var(--shadow-deep);
+}
+
+/* Condensed heavy italic headline, white with an ink outline. */
+.display {
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.92;
+  letter-spacing: -0.005em;
+  color: #fff;
+  -webkit-text-stroke: 0.07em var(--ink);
+  paint-order: stroke fill;
+  text-shadow: 0 0.06em 0 var(--ink), 0 0.12em 0.3em rgb(0 0 0 / 0.45);
+}
+
+/* Gold gradient words inside a .display heading. */
+.display .gold,
+.gold-text {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0.06em 0 var(--ink));
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+/* Gold gradient button, like the game's main buttons. */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  min-height: 44px;
+  padding: 0.55em 1.3em 0.5em;
+  border: 1px solid var(--gold-100);
+  border-radius: var(--radius-s);
+  background: var(--gold-gradient);
+  color: var(--ink);
+  font-family: var(--font-display-stack);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1.08rem;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.7),
+    0 3px 0 var(--gold-700),
+    0 8px 18px rgb(0 0 0 / 0.35);
+  transition: transform 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+}
+
+.btn-gold:hover {
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.btn-gold:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.7),
+    0 1px 0 var(--gold-700),
+    0 4px 10px rgb(0 0 0 / 0.35);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-pad);
+}
+
+/*
+ * Reveal on scroll. Content is visible by default. The motion script only arms elements that are below the fold
+ * when it runs (adds .reveal-armed), and removes it as they enter. Without JS, or with reduced motion, nothing is
+ * ever hidden.
+ */
+.reveal-armed {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.reveal-in {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.7s var(--ease-out),
+    transform 0.7s var(--ease-out);
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-armed {
+    opacity: 1;
+    transform: none;
+  }
+}

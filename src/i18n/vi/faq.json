@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Hỏi đáp Moba Manager: giá, chơi offline, lưu game và hỗ trợ",
+    "description": "Giải đáp về Moba Manager: Quản Lý Esports của HanX Games, gồm quảng cáo và PRO, chơi offline, lưu đám mây, Giải Online, phản hồi và xóa tài khoản.",
+    "heading": "Hỏi đáp"
+  },
+  "hero": {
+    "eyebrow": "Trợ giúp",
+    "title": "Câu hỏi thường gặp",
+    "intro": [
+      "Những câu trả lời thẳng thắn về {gameFull}, game quản lý esports dành cho iOS và Android của {developer}. Không tìm thấy câu hỏi của bạn? Hãy viết thư tới [{email}](email)."
+    ]
+  },
+  "toc": {
+    "label": "Chủ đề"
+  },
+  "anchorLabel": "Liên kết đến câu trả lời này",
+  "groups": [
+    {
+      "id": "game",
+      "title": "Về game",
+      "items": [
+        {
+          "id": "what-is-moba-manager",
+          "q": "Moba Manager là game gì?",
+          "a": [
+            "{gameFull} là game quản lý esports dành cho iPhone, iPad và Android, do {developer} phát triển. Bạn là HLV của một đội tuyển MOBA chuyên nghiệp: xây dựng đội hình, thắng ở khâu cấm chọn, thiết lập chiến thuật và đưa ra quyết định trong trận. Mỗi trận 5v5 sau đó diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp.",
+            "Ngoài sự nghiệp, game còn có Giải Online, nơi bạn huấn luyện đối đầu các quản lý khác, và một bộ Kịch bản với các khởi đầu có sẵn."
+          ]
+        },
+        {
+          "id": "do-i-control-champions",
+          "q": "Tôi có điều khiển tướng không?",
+          "a": [
+            "Không. Bạn không bao giờ điều khiển tướng, và không có ngắm bắn hay chơi bằng phản xạ. Bạn chọn tuyển thủ, tướng và lối chơi, và trong trận bạn đặt thế trận, tung thẻ chiến thuật và dùng một lần Hội ý. Mười tướng sau đó tự đánh hết trận, dựa trên các chỉ số của tuyển thủ và các quyết định của bạn. [Hướng dẫn cho người mới](page:guide) giải thích từng quyết định."
+          ]
+        },
+        {
+          "id": "how-many-champions",
+          "q": "Moba Manager có bao nhiêu tướng?",
+          "a": [
+            "Có {champions} tướng, mỗi vị trí trong {roles} vị trí có {championsPerRole} tướng (Đường trên, Đi rừng, Đường giữa, Xạ thủ và Hỗ trợ). Trong số đó có {flexChampions} tướng đa năng, có thể đánh hai vị trí. Mỗi tướng có một nội tại và bốn kỹ năng. Xem tất cả ở [trang tướng](page:champions)."
+          ]
+        },
+        {
+          "id": "languages",
+          "q": "Moba Manager có tiếng Việt không? Có những ngôn ngữ nào?",
+          "a": [
+            "Có. Game có {languages} ngôn ngữ: tiếng Anh, tiếng Thổ Nhĩ Kỳ, tiếng Indonesia, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Việt, tiếng Đức và tiếng Pháp. Bạn có thể đổi ngôn ngữ bất cứ lúc nào trong Cài đặt. Giọng bình luận trận đấu bằng tiếng Anh và tiếng Thổ Nhĩ Kỳ."
+          ]
+        },
+        {
+          "id": "same-as-other-moba-manager",
+          "q": "Moba Manager này có giống MOBA Manager trên Steam, mobamanager.gg hay mobamanager.net không?",
+          "a": [
+            "Không. {gameFull} là game mobile của {developer}, có trên [App Store](appStore) và [Google Play](googlePlay). Các sản phẩm có tên tương tự, như các game trên Steam, một game trình duyệt tại mobamanager.gg và một bản beta Windows tại mobamanager.net, là những sản phẩm không liên quan do người khác làm ra. {developer} không có liên hệ gì với chúng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Giá và giao dịch mua",
+      "items": [
+        {
+          "id": "is-it-free",
+          "q": "Moba Manager có miễn phí không? Có quảng cáo không?",
+          "a": [
+            "Có, game miễn phí tải về và miễn phí chơi, có quảng cáo. Quảng cáo thưởng là lựa chọn của bạn: bạn xem một quảng cáo khi muốn nhận phần thưởng của nó, như thưởng thắng nhân đôi hoặc tuyển trạch miễn phí. Một quảng cáo toàn màn hình có thể xuất hiện khi bạn quay về Trụ sở sau một trận hoặc giữa các ván của một loạt trận, nhưng không xuất hiện sau trận đầu tiên của bạn.",
+            "Không có quảng cáo biểu ngữ, và không quảng cáo nào làm gián đoạn một trận đấu, phần cấm chọn hay các lễ ký hợp đồng và trao cúp. Ở những khu vực không có quảng cáo, phần thưởng được trao mà không cần xem quảng cáo."
+          ]
+        },
+        {
+          "id": "what-is-pro",
+          "q": "Gói PRO của Moba Manager có những gì?",
+          "a": [
+            "PRO là gói mua một lần tùy chọn, không phải gói đăng ký. PRO gỡ quảng cáo, trao thưởng mà không cần xem quảng cáo, cho phép HLV cấm chọn thay bạn trong mọi trận (không có PRO thì mỗi ngày một lần), cho bạn ba ô sự nghiệp thay vì một, cho phép bạn tạo CLB riêng với tên, viết tắt và huy hiệu của mình, và thêm huy hiệu PRO."
+          ]
+        },
+        {
+          "id": "gacha-loot-boxes",
+          "q": "Moba Manager có gacha hay rương ngẫu nhiên không?",
+          "a": [
+            "Không. Không có gacha và không có rương ngẫu nhiên. Mọi giao dịch mua đều tùy chọn: PRO; các Kịch bản bổ sung (Đại Thoát Hiểm miễn phí, bốn kịch bản còn lại là các gói mua một lần tùy chọn); Gói Sáng Lập giới hạn thời gian với một ngôi sao tương lai cho học viện và một khoản ngân sách thành lập; gói Người ủng hộ chỉ thêm một huy hiệu cảm ơn; và các gói xu cho Giải Online.",
+            "PRO không mang lại lợi thế nào ở Giải Online. Giải Online đầu tiên của bạn miễn phí khi đã liên kết tài khoản, và bạn có thể nhận xu miễn phí mỗi ngày."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "Nền tảng và dữ liệu lưu",
+      "items": [
+        {
+          "id": "platforms",
+          "q": "Tôi chơi Moba Manager được trên thiết bị nào?",
+          "a": [
+            "{game} có trên iPhone và iPad qua [App Store](appStore), và trên Android qua [Google Play](googlePlay). Game chơi ở chế độ màn hình ngang."
+          ]
+        },
+        {
+          "id": "offline",
+          "q": "Moba Manager có chơi offline được không?",
+          "a": [
+            "Có. Toàn bộ sự nghiệp, từ hợp đồng đầu tiên đến Zenith Championship, đều chơi được khi không có kết nối internet. Bạn cần có kết nối cho Giải Online, lưu đám mây, quảng cáo và giao dịch mua."
+          ]
+        },
+        {
+          "id": "new-phone",
+          "q": "Làm sao giữ sự nghiệp khi đổi điện thoại?",
+          "a": [
+            "Hãy dùng lưu đám mây. Trên Android, sự nghiệp của bạn được sao lưu vào tài khoản Google Play Games; trên iPhone và iPad, game dùng Game Center và iCloud. Trên điện thoại mới, hãy đăng nhập cùng tài khoản và tiếp tục sự nghiệp từ chỗ bạn dừng lại. Lưu đám mây cần có kết nối internet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Sự nghiệp",
+      "items": [
+        {
+          "id": "season",
+          "q": "Một mùa giải trong Moba Manager diễn ra thế nào?",
+          "a": [
+            "Một năm có {seasonsPerYear} mùa: split Mùa Đông, Continental Cup, split Mùa Hè và Zenith Championship, giải vô địch thế giới của 16 đội. Thế giới có {clubs} CLB ở {regions} khu vực. Thăng hạng và xuống hạng giữa Apex League và Rising League được quyết định mỗi năm một lần. [Lịch mùa giải](page:guide#calendar) trong hướng dẫn có đầy đủ chi tiết."
+          ]
+        },
+        {
+          "id": "difficulty",
+          "q": "Tôi có thể chọn độ khó không?",
+          "a": [
+            "Có. Khi bắt đầu sự nghiệp, hãy chọn Tiêu chuẩn, Khó hoặc Tàn khốc trong cửa sổ Luật Sự nghiệp, nơi liệt kê mọi khác biệt kèm số liệu. Bạn có thể đổi độ khó cho năm tiếp theo trong Cài đặt > Sự nghiệp. Với một CLB Rising League, bạn còn có thể Bắt đầu từ con số 0: một đội hình sáu tuyển thủ trẻ, ít tiền và mọi cơ sở ở cấp 1."
+          ]
+        },
+        {
+          "id": "scenarios",
+          "q": "Kịch bản trong Moba Manager là gì?",
+          "a": [
+            "Kịch bản là các khởi đầu có sẵn: một tình huống định trước, một mục tiêu rõ ràng và các huy chương để giành. Có {scenarios} kịch bản: Đại Thoát Hiểm miễn phí, còn Từ Đáy Vực Lên Đỉnh Cao, Cách Mạng Học Viện, Gã Khổng Lồ Ngã và Bảo Vệ Ngai Vàng là các gói mua một lần tùy chọn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Giải Online",
+      "items": [
+        {
+          "id": "online-league",
+          "q": "Giải Online trong Moba Manager hoạt động thế nào?",
+          "a": [
+            "Giải Online tách biệt với sự nghiệp của bạn. Hãy lập giải cùng bạn bè bằng mã mời, hoặc tham gia Giải chính thức, mở mỗi ngày. Một giải có 8 hoặc 10 CLB và kết thúc bằng bán kết và chung kết.",
+            "Các trận được chơi trên máy chủ vào mỗi buổi tối. Trước mỗi trận bạn ra chỉ đạo, và sau trận bạn đọc phân tích. Bạn có thể bật thông báo trận đấu để nhận lời nhắc và kết quả trên điện thoại. Game không có chat, và bạn có thể báo cáo hoặc chặn các quản lý khác. Xem thêm ở [trang Giải Online](page:onlineLeague)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Hỗ trợ",
+      "items": [
+        {
+          "id": "feedback",
+          "q": "Làm sao gửi phản hồi hoặc báo lỗi?",
+          "a": [
+            "Hãy dùng biểu mẫu Phản hồi trong game: mở từ Cài đặt hoặc từ Hướng dẫn game, gửi báo cáo lỗi, đề xuất hoặc ý tưởng của bạn, rồi đọc câu trả lời của nhà phát triển ngay trong game. Biểu mẫu có từ phiên bản 2.1.1 trên Android và 1.1.1 trên iOS. Bạn cũng có thể gửi email tới [{email}](email) hoặc đăng bài trong cộng đồng [r/MobaManager](reddit) trên Reddit."
+          ]
+        },
+        {
+          "id": "delete-account",
+          "q": "Làm sao xóa tài khoản và dữ liệu của tôi?",
+          "a": [
+            "Hãy làm theo phần về xóa tài khoản và dữ liệu trong [chính sách quyền riêng tư](deleteAccount). Phần đó giải thích cách yêu cầu xóa, trong game hoặc qua email tới [{email}](email), những gì bị xóa và những gì được giữ lại."
+          ]
+        },
+        {
+          "id": "news",
+          "q": "Tôi theo dõi cập nhật và tin tức ở đâu?",
+          "a": [
+            "Mọi bản cập nhật đều được liệt kê kèm ghi chú ở [trang tin tức](page:news). {developer} cũng đăng bài trên [Instagram](instagram) và [TikTok](tiktok), và người chơi gặp nhau ở [r/MobaManager](reddit) trên Reddit."
+          ]
+        }
+      ]
+    }
+  ],
+  "more": {
+    "title": "Vẫn còn thắc mắc?",
+    "text": "Hãy viết thư tới [{email}](email) hoặc gửi từ biểu mẫu Phản hồi trong Cài đặt của game. Để biết từng phần của game hoạt động ra sao, hãy đọc [hướng dẫn cho người mới](page:guide)."
+  }
+}

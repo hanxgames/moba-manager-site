@@ -1,0 +1,179 @@
+---
+/**
+ * Language switch: lists only the languages in which the current page exists. Renders nothing when there is just
+ * one. `dropdown` is a <details> disclosure (works without JS; src/scripts/site.ts closes it on Escape / outside
+ * click); `list` is a plain list for the mobile menu.
+ */
+import { LANG_META, strings, type Lang } from '~/i18n';
+import { alternates, type PageKey, type Params } from '~/i18n/routes';
+import Icon from '~/components/ui/Icon.astro';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+  params?: Params;
+  variant?: 'dropdown' | 'list';
+  class?: string;
+}
+
+const { lang, page, params = {}, variant = 'dropdown', class: className } = Astro.props;
+const t = strings(lang, 'common');
+const options = page ? alternates(page, params).filter((a) => a.lang !== 'x-default') : [];
+---
+
+{
+  options.length > 1 && variant === 'list' && (
+    <div class:list={['lang-inline', className]}>
+      <p class="lang-inline-title">
+        <Icon name="globe" size={18} />
+        {t.language.label}
+      </p>
+      <ul role="list">
+        {options.map((o) => (
+          <li>
+            <a
+              href={new URL(o.href).pathname}
+              hreflang={o.hreflang}
+              lang={o.hreflang}
+              aria-current={o.lang === lang ? 'true' : undefined}
+            >
+              {LANG_META[o.lang as Lang].native}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+{
+  options.length > 1 && variant === 'dropdown' && (
+    <details class:list={['lang', className]} data-dismissable>
+      <summary class="lang-btn">
+        <Icon name="globe" size={20} />
+        <span class="visually-hidden">{t.language.choose}:</span>
+        <span class="code" title={LANG_META[lang].native}>{lang.toUpperCase()}</span>
+        <Icon name="chevron-down" size={16} class="chev" />
+      </summary>
+      <ul class="lang-list panel" role="list">
+        {options.map((o) => {
+          const code = o.lang as Lang;
+          return (
+            <li>
+              <a
+                href={new URL(o.href).pathname}
+                hreflang={o.hreflang}
+                lang={o.hreflang}
+                aria-current={code === lang ? 'true' : undefined}
+              >
+                <span class="code">{code.toUpperCase()}</span>
+                {LANG_META[code].native}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
+  )
+}
+
+<style>
+  .lang {
+    position: relative;
+  }
+
+  .lang-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: var(--radius-s);
+    color: var(--text);
+    font-weight: 700;
+    list-style: none;
+  }
+
+  .lang-btn::-webkit-details-marker {
+    display: none;
+  }
+
+  .lang-btn:hover {
+    color: var(--gold-300);
+  }
+
+  .lang[open] :global(.chev) {
+    transform: rotate(180deg);
+  }
+
+  .lang-list {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    z-index: 30;
+    min-width: 230px;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+  }
+
+  .lang-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: var(--radius-s);
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .lang-list a:hover,
+  .lang-list a[aria-current] {
+    background: rgb(255 201 74 / 0.12);
+    color: var(--gold-200);
+  }
+
+  .lang-list .code {
+    width: 2.2em;
+    font-weight: 700;
+    color: var(--gold-400);
+  }
+
+  .lang-inline {
+    padding: 10px 14px 6px;
+    border-top: 1px solid rgb(255 201 74 / 0.25);
+  }
+
+  .lang-inline-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--gold-300);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .lang-inline ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .lang-inline a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .lang-inline a[aria-current] {
+    color: var(--gold-300);
+    font-weight: 700;
+  }
+</style>

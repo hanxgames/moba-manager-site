@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "FAQ Moba Manager: Harga, Main Offline, Simpanan, dan Bantuan",
+    "description": "Jawaban tentang Moba Manager: Manajer Esports dari HanX Games: iklan dan PRO, main offline, simpanan cloud, Liga Online, masukan, dan penghapusan akun.",
+    "heading": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "Bantuan",
+    "title": "Pertanyaan yang sering diajukan",
+    "intro": [
+      "Jawaban lugas tentang {gameFull}, game manajer esports untuk iOS dan Android dari {developer}. Pertanyaanmu tidak ada? Tulis ke [{email}](email)."
+    ]
+  },
+  "toc": {
+    "label": "Topik"
+  },
+  "anchorLabel": "Tautan ke jawaban ini",
+  "groups": [
+    {
+      "id": "game",
+      "title": "Tentang game",
+      "items": [
+        {
+          "id": "what-is-moba-manager",
+          "q": "Apa itu Moba Manager?",
+          "a": [
+            "{gameFull} adalah game manajer esports untuk iPhone, iPad, dan Android, dibuat oleh {developer}. Kamu adalah pelatih tim MOBA profesional: kamu menyusun skuad, menang di draft, menentukan taktik, dan mengambil keputusan selama laga. Setiap laga 5v5 lalu berlangsung dalam 3D seperti siaran langsung.",
+            "Selain karier, ada Liga Online, tempat kamu melatih melawan manajer lain, dan sekumpulan Skenario dengan awal permainan yang sudah disiapkan."
+          ]
+        },
+        {
+          "id": "do-i-control-champions",
+          "q": "Apakah champion dikendalikan langsung di Moba Manager?",
+          "a": [
+            "Tidak. Kamu tidak pernah mengendalikan champion, dan tidak ada bidikan atau adu refleks. Kamu memilih pemain, champion, dan game plan, dan selama laga kamu mengatur sikap, memainkan kartu taktik, dan memakai satu timeout. Kesepuluh champion lalu memainkan laga dengan sendirinya, digerakkan oleh atribut pemainmu dan keputusanmu. [Panduan pemula](page:guide) menjelaskan setiap keputusan."
+          ]
+        },
+        {
+          "id": "how-many-champions",
+          "q": "Ada berapa champion di Moba Manager?",
+          "a": [
+            "Ada {champions} champion, {championsPerRole} untuk masing-masing dari {roles} role (Top, Jungle, Mid, ADC, dan Support). {flexChampions} di antaranya adalah champion flex yang bisa memainkan dua role. Setiap champion punya satu pasif dan empat skill. Lihat semuanya di [halaman champion](page:champions)."
+          ]
+        },
+        {
+          "id": "languages",
+          "q": "Moba Manager ada dalam bahasa apa saja?",
+          "a": [
+            "Game ini tersedia dalam {languages} bahasa: Inggris, Turki, Indonesia, Portugis (Brasil), Spanyol, Vietnam, Jerman, dan Prancis. Kamu bisa mengganti bahasa kapan saja di Pengaturan. Komentar laga disuarakan dalam bahasa Inggris dan Turki."
+          ]
+        },
+        {
+          "id": "same-as-other-moba-manager",
+          "q": "Apakah ini game yang sama dengan MOBA Manager di Steam, mobamanager.gg, atau mobamanager.net?",
+          "a": [
+            "Bukan. {gameFull} adalah game mobile dari {developer}, tersedia di [App Store](appStore) dan [Google Play](googlePlay). Produk dengan nama yang mirip, seperti game di Steam, game browser di mobamanager.gg, dan beta Windows di mobamanager.net, adalah produk lain yang dibuat orang lain. {developer} tidak berhubungan dengan mereka."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Harga dan pembelian",
+      "items": [
+        {
+          "id": "is-it-free",
+          "q": "Apakah Moba Manager gratis? Ada iklannya?",
+          "a": [
+            "Ya, gratis diunduh dan gratis dimainkan, dengan iklan. Iklan berhadiah adalah pilihanmu: kamu menontonnya saat menginginkan hadiahnya, seperti bonus kemenangan ganda atau scouting gratis. Iklan layar penuh bisa muncul saat kamu kembali ke Markas setelah laga atau di antara game dalam satu seri, tetapi tidak setelah laga pertamamu.",
+            "Tidak ada iklan banner, dan tidak ada iklan yang menyela laga, draft, atau upacara penandatanganan dan trofi. Di region yang tidak mendukung iklan, hadiah diberikan tanpa iklan."
+          ]
+        },
+        {
+          "id": "what-is-pro",
+          "q": "Apa saja isi PRO di Moba Manager?",
+          "a": [
+            "PRO adalah pembelian sekali bayar yang opsional, bukan langganan. PRO menghapus iklan, memberimu hadiah tanpa menonton iklan, membuat pelatihmu men-draft untukmu di setiap laga (sekali sehari tanpa PRO), memberimu tiga slot karier alih-alih satu, memungkinkanmu membuat klub sendiri dengan nama, singkatan, dan lambang sendiri, dan menambahkan lencana PRO."
+          ]
+        },
+        {
+          "id": "gacha-loot-boxes",
+          "q": "Apakah Moba Manager ada gacha atau loot box?",
+          "a": [
+            "Tidak. Tidak ada gacha dan tidak ada loot box. Setiap pembelian bersifat opsional: PRO; Skenario tambahan (Pelarian Besar gratis, empat lainnya adalah pembelian sekali bayar yang opsional); Paket Pendiri dengan waktu terbatas berisi calon bintang untuk akademimu dan anggaran pendirian; paket Pendukung yang hanya menambah lencana terima kasih; dan paket koin untuk Liga Online.",
+            "PRO tidak memberi keuntungan di Liga Online. Liga Online pertamamu gratis dengan akun yang tertaut, dan kamu bisa mendapat koin gratis setiap hari."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "Platform dan simpanan",
+      "items": [
+        {
+          "id": "platforms",
+          "q": "Moba Manager bisa dimainkan di perangkat apa saja?",
+          "a": [
+            "{game} tersedia di iPhone dan iPad lewat [App Store](appStore) dan di Android lewat [Google Play](googlePlay). Game ini dimainkan secara landscape."
+          ]
+        },
+        {
+          "id": "offline",
+          "q": "Apakah Moba Manager bisa dimainkan offline?",
+          "a": [
+            "Bisa. Seluruh karier, dari kontrak pertamamu sampai Zenith Championship, bisa dimainkan tanpa koneksi internet. Kamu butuh koneksi untuk Liga Online, simpanan cloud, iklan, dan pembelian."
+          ]
+        },
+        {
+          "id": "new-phone",
+          "q": "Bagaimana cara memindahkan karier Moba Manager ke HP baru?",
+          "a": [
+            "Pakai simpanan cloud. Di Android kariermu dicadangkan ke akun Google Play Games-mu; di iPhone dan iPad memakai Game Center dan iCloud. Di ponsel barumu, masuk ke akun yang sama dan lanjutkan kariermu dari titik terakhir. Simpanan cloud butuh koneksi internet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Karier",
+      "items": [
+        {
+          "id": "season",
+          "q": "Bagaimana cara kerja satu musim di Moba Manager?",
+          "a": [
+            "Satu tahun berisi {seasonsPerYear} musim: Split Musim Dingin, Continental Cup, Split Musim Panas, dan Zenith Championship, kejuaraan dunia 16 tim. Dunianya berisi {clubs} klub di {regions} region. Promosi dan degradasi antara Apex League dan Rising League ditentukan setahun sekali. [Kalender musim](page:guide#calendar) di panduan berisi rinciannya."
+          ]
+        },
+        {
+          "id": "difficulty",
+          "q": "Bisakah memilih tingkat kesulitan di Moba Manager?",
+          "a": [
+            "Bisa. Saat memulai karier, pilih Standar, Sulit, atau Brutal di jendela Aturan Karier, yang mencantumkan setiap perbedaan beserta angkanya. Kamu bisa mengubah tingkat kesulitan untuk tahun berikutnya di Pengaturan > Karier. Dengan klub Rising League kamu juga bisa Mulai dari Nol: skuad berisi enam pemain muda, uang sedikit, dan setiap fasilitas di level 1."
+          ]
+        },
+        {
+          "id": "scenarios",
+          "q": "Apa itu Skenario di Moba Manager?",
+          "a": [
+            "Skenario adalah awal permainan yang sudah disiapkan: situasi tertentu, target yang jelas, dan medali untuk diraih. Ada {scenarios} skenario: Pelarian Besar gratis, dan Dari Dasar ke Puncak, Revolusi Akademi, Raksasa yang Jatuh, serta Mempertahankan Mahkota adalah pembelian sekali bayar yang opsional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Liga Online",
+      "items": [
+        {
+          "id": "online-league",
+          "q": "Bagaimana cara kerja Liga Online di Moba Manager?",
+          "a": [
+            "Liga Online terpisah dari kariermu. Buat liga bareng teman dengan kode undangan, atau ikut Liga Resmi yang dibuka setiap hari. Satu liga berisi 8 atau 10 klub dan berakhir dengan semifinal dan final.",
+            "Laga dimainkan di server setiap malam. Sebelum tiap laga kamu memberi instruksi, dan sesudahnya kamu membaca analisis laga. Kamu bisa menyalakan notifikasi laga untuk mendapat pengingat dan hasilnya di ponselmu. Tidak ada chat, dan kamu bisa melaporkan atau memblokir manajer lain. Selengkapnya di [halaman Liga Online](page:onlineLeague)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Bantuan",
+      "items": [
+        {
+          "id": "feedback",
+          "q": "Bagaimana cara mengirim masukan atau melaporkan bug Moba Manager?",
+          "a": [
+            "Pakai formulir Masukan di dalam game: buka dari Pengaturan atau dari Panduan Game, kirim laporan bug, saran, atau idemu, dan baca balasan developer di dalam game. Formulirnya tersedia mulai versi 2.1.1 di Android dan 1.1.1 di iOS. Kamu juga bisa mengirim email ke [{email}](email) atau memposting di komunitas [r/MobaManager](reddit) di Reddit."
+          ]
+        },
+        {
+          "id": "delete-account",
+          "q": "Bagaimana cara menghapus akun dan data Moba Manager?",
+          "a": [
+            "Ikuti bagian tentang menghapus akun dan data di [kebijakan privasi](deleteAccount). Bagian itu menjelaskan cara meminta penghapusan, di dalam game atau lewat email ke [{email}](email), apa yang dihapus, dan apa yang disimpan."
+          ]
+        },
+        {
+          "id": "news",
+          "q": "Di mana bisa mengikuti update dan berita Moba Manager?",
+          "a": [
+            "Setiap update tercantum beserta catatannya di [halaman berita](page:news). {developer} juga memposting di [Instagram](instagram) dan [TikTok](tiktok), dan para pemain berkumpul di [r/MobaManager](reddit) di Reddit."
+          ]
+        }
+      ]
+    }
+  ],
+  "more": {
+    "title": "Masih ada pertanyaan?",
+    "text": "Tulis ke [{email}](email) atau kirim lewat formulir Masukan di Pengaturan game. Untuk cara kerja tiap bagian game, baca [panduan pemula](page:guide)."
+  }
+}

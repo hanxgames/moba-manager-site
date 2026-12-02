@@ -1,0 +1,34 @@
+---
+/**
+ * One copy string with {placeholders} filled and `[text](key)` links rendered (see ./rich.ts).
+ */
+import type { Lang } from '~/i18n';
+import { richParts, type Vars } from './rich';
+
+interface Props {
+  text: string;
+  lang: Lang;
+  vars?: Vars;
+  /** Wrapping element (default p). */
+  as?: 'p' | 'span' | 'li' | 'div' | 'dd' | 'td' | 'blockquote';
+  class?: string;
+  /** Store-link placement for the Play referrer. */
+  placement?: string;
+  id?: string;
+}
+
+const { text, lang, vars, as: Tag = 'p', class: className, placement, id } = Astro.props;
+const parts = richParts(text, lang, vars, placement);
+---
+
+<Tag class={className} id={id}>{
+  parts.map((p) =>
+    p.href ? (
+      <a href={p.href} rel={p.external && !p.href.startsWith('mailto:') ? 'noopener' : undefined}>{p.text}</a>
+    ) : p.strong ? (
+      <strong>{p.text}</strong>
+    ) : (
+      p.text
+    ),
+  )
+}</Tag>

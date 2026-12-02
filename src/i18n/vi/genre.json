@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Game esports manager là gì? Thể loại này hoạt động thế nào",
+    "description": "Tìm hiểu game quản lý esports là gì, khác gì so với chơi MOBA, giống gì game quản lý thể thao, hợp với ai và Moba Manager nằm ở đâu trong thể loại này.",
+    "heading": "Game quản lý esports"
+  },
+  "hero": {
+    "eyebrow": "Thể loại",
+    "title": "Game quản lý esports là gì?",
+    "intro": [
+      "Game quản lý esports là game chiến thuật và mô phỏng, trong đó bạn điều hành một đội esports chuyên nghiệp thay vì tự chơi các trận đấu. Bạn chọn tuyển thủ, chuẩn bị cho từng đối thủ và đưa ra quyết định; game chơi các trận đấu và cho bạn thấy lựa chọn của mình dẫn đến đâu."
+    ]
+  },
+  "toc": {
+    "label": "Trong trang này"
+  },
+  "sections": {
+    "difference": {
+      "title": "Quản lý một đội không phải là chơi MOBA",
+      "paragraphs": [
+        "Trong một game MOBA, bạn điều khiển một tướng theo thời gian thực, và chiến thắng phụ thuộc vào thao tác của chính bạn: ngắm bắn, phản xạ và phản ứng nhanh. Trong một game quản lý esports, bạn hoàn toàn không điều khiển tướng nào. Tuyển thủ của bạn có các chỉ số quyết định họ thực hiện kế hoạch tốt đến đâu, và công việc của bạn là mọi thứ xung quanh trận đấu."
+      ],
+      "compare": {
+        "playing": "Chơi một game MOBA",
+        "managing": "Quản lý một đội MOBA",
+        "rows": [
+          { "playing": "Bạn điều khiển một tướng", "managing": "Bạn huấn luyện năm tuyển thủ và không điều khiển ai" },
+          { "playing": "Kỹ năng là ngắm bắn, canh thời điểm và phản xạ", "managing": "Kỹ năng là các lựa chọn: đội hình, cấm chọn, lối chơi và quyết định" },
+          { "playing": "Mỗi lần một trận", "managing": "Cả một mùa giải với các trận đấu, chuyển nhượng và luyện tập" },
+          { "playing": "Bạn tự chọn tướng của mình", "managing": "Bạn điều hành phần cấm chọn cho cả đội, gồm cả chọn và cấm" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "Điểm chung với game quản lý thể thao",
+      "paragraphs": [
+        "Nếu bạn từng chơi các game quản lý bóng đá, phần lớn công việc sẽ quen thuộc. Những gì được mang sang:"
+      ],
+      "carries": [
+        "Xây dựng đội hình: sức mạnh, tiềm năng, phong độ, tinh thần và hợp đồng của tuyển thủ.",
+        "Chuyển nhượng và tuyển trạch: đàm phán, mua và bán trong giới hạn ngân sách.",
+        "Luyện tập và đào tạo tài năng trẻ, cùng các cơ sở giúp cải thiện cả hai.",
+        "Chiến thuật đặt trước trận và điều chỉnh trong lúc trận diễn ra.",
+        "Các mùa giải với giải đấu, cúp, thăng hạng và xuống hạng, và một ban lãnh đạo đặt mục tiêu."
+      ],
+      "differentIntro": "Điểm khác biệt:",
+      "different": [
+        "Cấm chọn. Trước mỗi trận, cả hai đội cấm tướng rồi chọn một tướng cho mỗi vị trí. Một phần cấm chọn tốt có thể quyết định trận đấu trước khi nó bắt đầu.",
+        "Meta. Các bản patch cân bằng làm một số tướng mạnh hơn và số khác yếu đi, nên những lựa chọn tốt nhất thay đổi trong một mùa giải.",
+        "Thể thức loạt trận. Các trận lớn thường là loạt Bo3, Bo5 hoặc dài hơn, nơi phần cấm chọn phải thích nghi từ ván này sang ván khác.",
+        "Vị trí cố định. Một đội MOBA có năm vị trí cố định, và mỗi tuyển thủ là chuyên gia ở một trong số đó."
+      ]
+    },
+    "who": {
+      "title": "Game hợp với ai",
+      "list": [
+        "Fan MOBA thích chiến thuật của một trận đấu, phần cấm chọn và lối chơi tổng thể (macro) hơn là thao tác.",
+        "Người chơi thích lập kế hoạch, đọc các con số và xây dựng một đội qua nhiều mùa giải.",
+        "Người chơi game quản lý tò mò về esports.",
+        "Những ai muốn theo dõi một trận như khán giả kiêm HLV, chứ không phải chơi bằng tay."
+      ]
+    },
+    "fit": {
+      "title": "Moba Manager nằm ở đâu",
+      "paragraphs": [
+        "{gameFull} là game quản lý esports dành cho iOS và Android của {developer}. Bạn huấn luyện một đội tuyển MOBA chuyên nghiệp qua một sự nghiệp trọn vẹn với {seasonsPerYear} mùa mỗi năm, trong một thế giới {clubs} CLB ở {regions} khu vực, với {champions} tướng để cấm chọn. Mỗi trận 5v5 được mô phỏng và hiển thị bằng đồ họa 3D như một buổi phát sóng. Dưới đây là những gì game làm và không làm:"
+      ],
+      "imageAlt": "Một trận 3D trong Moba Manager: các tướng giao tranh bên cạnh Aurora (Phượng Hoàng Bình Minh), dưới thanh tỉ số, thanh tỉ lệ thắng và minimap trực tiếp",
+      "tableCaption": "Những gì Moba Manager làm và không làm",
+      "colFeature": "Tính năng",
+      "colAnswer": "Trong Moba Manager",
+      "yes": "Có",
+      "no": "Không",
+      "rows": [
+        { "feature": "Bạn điều khiển tướng trong trận", "answer": "no", "note": "Bạn huấn luyện. Các trận tự diễn ra dựa trên phần cấm chọn, lối chơi và quyết định của bạn." },
+        { "feature": "Mỗi trận được mô phỏng và hiển thị bằng đồ họa 3D", "answer": "yes", "note": "Xem toàn trận, highlight, khoảnh khắc chính hoặc chỉ kết quả." },
+        { "feature": "Cấm chọn trước mỗi trận", "answer": "yes", "note": "{bansDefault} lượt cấm mỗi đội theo mặc định, {bansOption} lượt như một tùy chọn, và {flexChampions} tướng đa năng đánh được hai vị trí." },
+        { "feature": "Quyết định trong trận", "answer": "yes", "note": "Thế trận, thẻ chiến thuật có hồi chiêu, mục tiêu tập trung và một lần Hội ý." },
+        { "feature": "Chuyển nhượng, tuyển trạch, luyện tập và học viện", "answer": "yes", "note": "Đàm phán, phí giải phóng, kỳ chuyển nhượng và ngân sách lương." },
+        { "feature": "Một sự nghiệp trọn vẹn với giải đấu và cúp", "answer": "yes", "note": "Thăng hạng và xuống hạng, playoffs, Continental Cup và Zenith Championship." },
+        { "feature": "Toàn bộ sự nghiệp chơi được offline", "answer": "yes", "note": "Giải Online, lưu đám mây, quảng cáo và giao dịch mua cần có kết nối." },
+        { "feature": "Đấu với các quản lý khác", "answer": "yes", "note": "Ở Giải Online, tách biệt với sự nghiệp của bạn. Các trận được chơi trên máy chủ vào mỗi buổi tối." },
+        { "feature": "Chat với người chơi khác", "answer": "no", "note": "Giải Online không có chat. Bạn có thể báo cáo hoặc chặn các quản lý." },
+        { "feature": "Gacha hoặc rương ngẫu nhiên", "answer": "no", "note": "Miễn phí, có quảng cáo. PRO là gói mua một lần tùy chọn để gỡ quảng cáo." },
+        { "feature": "Gói đăng ký", "answer": "no", "note": "Không giao dịch mua nào trong game là gói đăng ký." }
+      ]
+    }
+  },
+  "next": {
+    "title": "Tự mình trải nghiệm",
+    "text": "Hãy đọc mùa giải đầu tiên diễn ra thế nào trong [hướng dẫn cho người mới](page:guide), hoặc tìm câu trả lời nhanh trong [phần hỏi đáp](page:faq)."
+  }
+}

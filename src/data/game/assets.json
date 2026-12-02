@@ -1,0 +1,482 @@
+{
+  "generated": "2026-12-02",
+  "badges": {
+    "app-store": {
+      "en": [
+        "badges/app-store-en.png",
+        "badges/app-store-en.svg"
+      ],
+      "tr": [
+        "badges/app-store-tr.svg"
+      ]
+    },
+    "google-play": {
+      "en": [
+        "badges/google-play-en.png"
+      ],
+      "tr": [
+        "badges/google-play-tr.png"
+      ]
+    }
+  },
+  "badgeFallback": "en",
+  "bg": [
+    "bg/dawn.webp",
+    "bg/sunset.webp",
+    "bg/twilight.webp",
+    "bg/night.webp",
+    "bg/island.jpg",
+    "bg/castle-lake.jpg",
+    "bg/valley.jpg",
+    "bg/phoenix.jpg",
+    "bg/serpent.jpg",
+    "bg/stag.jpg",
+    "bg/owl.jpg",
+    "bg/zenith-arena.jpg",
+    "bg/continental-arena.jpg",
+    "bg/awards-stage.jpg",
+    "bg/press-room.jpg",
+    "bg/boardroom.jpg",
+    "bg/war-table.jpg",
+    "bg/season-trophy.jpg",
+    "bg/map.jpg",
+    "bg/scenario-great-escape.jpg",
+    "bg/scenario-rock-bottom.jpg",
+    "bg/scenario-academy.jpg",
+    "bg/scenario-fallen-giant.jpg",
+    "bg/scenario-crown.jpg"
+  ],
+  "cut": [
+    "cut/aegra.webp",
+    "cut/aurora.webp",
+    "cut/cardina.webp",
+    "cut/coach.webp",
+    "cut/fenrik.webp",
+    "cut/kestrel.webp",
+    "cut/nyxa.webp",
+    "cut/rivet.webp",
+    "cut/torvak.webp",
+    "cut/vesper.webp",
+    "cut/zarina.webp"
+  ],
+  "trophy": [
+    "trophy/apex-league.png",
+    "trophy/continental-cup.png",
+    "trophy/zenith-championship.png",
+    "trophy/awards.png"
+  ],
+  "og": {
+    "en": "/og/en.jpg",
+    "tr": "/og/tr.jpg",
+    "id": "/og/id.jpg",
+    "pt": "/og/pt.jpg",
+    "es": "/og/es.jpg",
+    "vi": "/og/vi.jpg",
+    "de": "/og/de.jpg",
+    "fr": "/og/fr.jpg"
+  },
+  "models": {
+    "torvak": {
+      "path": "/models/torvak.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "cardina": {
+      "path": "/models/cardina.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "bash",
+        "cast_e",
+        "cast_r",
+        "cast_r_end"
+      ],
+      "suggested": "cast_r"
+    },
+    "gorrum": {
+      "path": "/models/gorrum.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "brumir": {
+      "path": "/models/brumir.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "khamsin": {
+      "path": "/models/khamsin.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "fenrik": {
+      "path": "/models/fenrik.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "nyxa": {
+      "path": "/models/nyxa.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "kestrel": {
+      "path": "/models/kestrel.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "hornak": {
+      "path": "/models/hornak.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "cervina": {
+      "path": "/models/cervina.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "vega": {
+      "path": "/models/vega.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "pyrran": {
+      "path": "/models/pyrran.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "tengra": {
+      "path": "/models/tengra.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "ophira": {
+      "path": "/models/ophira.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "azuron": {
+      "path": "/models/azuron.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "zarina": {
+      "path": "/models/zarina.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "rivet": {
+      "path": "/models/rivet.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "danika": {
+      "path": "/models/danika.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "maren": {
+      "path": "/models/maren.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "kirra": {
+      "path": "/models/kirra.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "lumen": {
+      "path": "/models/lumen.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "aegra": {
+      "path": "/models/aegra.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "ilyra": {
+      "path": "/models/ilyra.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "ferron": {
+      "path": "/models/ferron.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "avelle": {
+      "path": "/models/avelle.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "corvane": {
+      "path": "/models/corvane.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "mykka": {
+      "path": "/models/mykka.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "velisse": {
+      "path": "/models/velisse.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "zimra": {
+      "path": "/models/zimra.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "tavi": {
+      "path": "/models/tavi.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "bastren": {
+      "path": "/models/bastren.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "vorrik": {
+      "path": "/models/vorrik.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "caldris": {
+      "path": "/models/caldris.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "halvar": {
+      "path": "/models/halvar.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "edrath": {
+      "path": "/models/edrath.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "scintia": {
+      "path": "/models/scintia.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "tirelle": {
+      "path": "/models/tirelle.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "campanor": {
+      "path": "/models/campanor.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "valtiero": {
+      "path": "/models/valtiero.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    },
+    "ridello": {
+      "path": "/models/ridello.glb",
+      "animations": [
+        "cast_q",
+        "cast_w",
+        "cast_e",
+        "cast_r"
+      ],
+      "suggested": "cast_r"
+    }
+  }
+}

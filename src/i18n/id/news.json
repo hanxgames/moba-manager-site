@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Update dan Catatan Rilis Moba Manager",
+    "description": "Setiap update Moba Manager: Manajer Esports beserta tanggalnya, nomor versi Android dan iOS, dan catatan rilis lengkap, dari yang terbaru.",
+    "heading": "Berita"
+  },
+  "hero": {
+    "eyebrow": "Update",
+    "title": "Update dan catatan rilis {game}",
+    "intro": [
+      "Setiap update {gameFull} beserta catatan rilisnya, dari yang terbaru. Game ini pertama kali dirilis di Android pada {android} dan di iOS pada {ios}."
+    ]
+  },
+  "how": {
+    "title": "Cara update sampai ke kamu",
+    "items": [
+      "Update datang lewat App Store dan Google Play. Build Android dan iOS punya nomor versi sendiri, jadi setiap entri di bawah mencantumkan keduanya.",
+      "Saat versi baru keluar, game menampilkan jendela dengan tombol yang membuka toko. Jika versimu terlalu lama, game memintamu memperbarui sebelum melanjutkan.",
+      "Setelah beberapa update, kartu Yang Baru di Markas langsung mengarahkanmu ke fitur-fitur baru."
+    ]
+  },
+  "latest": "Terbaru",
+  "updateTitle": "Update {version}",
+  "released": "Dirilis",
+  "platforms": "Versi",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "Catatan untuk update ini hanya tersedia dalam bahasa Inggris.",
+  "listLabel": "Semua update",
+  "permalink": "Tautan ke update ini"
+}

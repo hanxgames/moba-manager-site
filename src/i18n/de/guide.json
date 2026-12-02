@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "So spielst du Moba Manager: Anleitung für Einsteiger",
+    "description": "Deine erste Saison in Moba Manager: Esport-Coach, Schritt für Schritt: Karriere starten, Kader aufstellen, Draft gewinnen, Spieltag meistern, Jahr planen.",
+    "heading": "Einsteiger-Guide"
+  },
+  "hero": {
+    "eyebrow": "Einsteiger-Guide",
+    "title": "So spielst du {game}: ein Einsteiger-Guide",
+    "intro": [
+      "Dieser Guide führt dich durch deine erste Saison in {gameFull}, in der Reihenfolge, in der du die Dinge im Spiel triffst: den ersten Vertrag unterschreiben, den Kader kennenlernen, ein Match vorbereiten, der Draft, der Spieltag, die Wochen zwischen den Matches und der Aufbau des Jahres.",
+      "Du steuerst nie einen Champion. Du bist der Coach: Du wählst die Spieler, die Champions und den Plan und triffst die Entscheidungen, während das Match in 3D abläuft. Alles Folgende dreht sich um diese Entscheidungen."
+    ]
+  },
+  "toc": {
+    "label": "In diesem Guide"
+  },
+  "tipLabel": "Tipp vom Coach",
+  "sections": {
+    "start": {
+      "title": "Starte deine Karriere",
+      "paragraphs": [
+        "Eine neue Karriere beginnt mit der Manager-Laufbahn, fünf Schritten, die mit deiner ersten Pressekonferenz enden."
+      ],
+      "steps": [
+        "Erstelle deinen Manager: einen Namen, ein Porträt, einen Hintergrund wie Ex-Profi oder Datenanalyst, der deinen Start-Ruf bestimmt, und eine Coaching-Philosophie. Jede Philosophie passt zu einem Spielplan, und wenn du deinen eigenen Plan spielst, bringt das deinem Team +1 % Leistung.",
+        "Sieh nach, welche Vereine sich für dich interessieren. Je nach deinem Ruf ist jeder Verein mit „Angebot liegt vor“, „Gesprächsbereit“ oder „Hartes Interview“ markiert.",
+        "Bestehe das Vorstandsinterview. Der Präsident stellt drei Fragen (bei einem schwierigen Verein vier), und ein Zufriedenheitsbalken muss die Schwelle des Vereins erreichen. Das Ziel, das du versprichst, wird zu deinem Saisonziel, wenn es ehrgeiziger ist als das des Vorstands.",
+        "Verhandle den Vertrag. Der Vorstand bietet drei Pakete an: sofort Geld für Verpflichtungen, einen geduldigen Vorstand, der dir Zeit gibt, oder Investitionen in die Einrichtungen.",
+        "Unterschreibe bei der Vertragsunterzeichnung und stell dich dann zum ersten Mal der Presse."
+      ],
+      "more": [
+        "Du kannst einen Verein in der Apex League übernehmen, der höchsten Liga, oder in der Rising League, der zweiten Liga, in der das Budget klein und das Ziel der Aufstieg ist. Mit PRO kannst du auch einen eigenen Verein mit eigenem Namen, Kürzel und Wappen gründen.",
+        "Beim Start legt das Fenster Karriere-Regeln die Schwierigkeit fest: Standard, Schwer oder Gnadenlos. Jeder Unterschied steht dort mit Zahlen, und die Schwierigkeit für das nächste Jahr kannst du unter Optionen > Karriere ändern. Mit einem Verein der Rising League kannst du außerdem „Bei null anfangen“ wählen: Der Kader wird um sechs junge Spieler neu aufgebaut, das Geld ist knapp, jede Einrichtung startet auf Stufe 1, und das erste Jahr hat kein Ziel."
+      ],
+      "tip": "In einer neuen Karriere führt dich die Leiste des Co-Trainers auf der Startseite in vier Schritten durch deine erste Woche: Sponsor wählen, Trainingsschwerpunkt festlegen, einen Spielplan wählen und den Kader kennenlernen."
+    },
+    "squad": {
+      "title": "Dein Kader und die fünf Rollen",
+      "paragraphs": [
+        "Ein Team spielt mit fünf Spielern, einer pro Rolle: Top, Jungle, Mid, ADC (der Schütze der Botlane) und Support. Lege deine Aufstellung auf der Seite Kader fest. Ein Spieler, der außerhalb seiner Rolle eingesetzt wird, verliert bei jedem Attribut 3 Punkte, also besetze jede Rolle mit einem Spezialisten."
+      ],
+      "list": [
+        "Die Stärke ist das heutige Level eines Spielers, das Potenzial die Obergrenze, bis zu der er wachsen kann. Junge Spieler entwickeln sich in Richtung ihres Potenzials. Mit dem Alter lässt die Mechanik nach, und ab 30 kann ein Spieler zurücktreten.",
+        "Es gibt sechs Attribute: Mechanik, Entscheidungen, Teamplay, Nervenstärke, Aggressivität und Kartenübersicht. Aggressivität ist ein Stil, also ist mehr nicht immer besser.",
+        "Die Moral steigt mit Siegen und Spielzeit und sinkt mit Niederlagen und Zeit auf der Bank. Ein Spieler mit niedriger Moral spielt schlechter.",
+        "Matches und Training kosten Energie. Unter 40 Energie wird ein Spieler schwächer und verletzt sich eher; Erholung und das Gaming House stellen sie wieder her.",
+        "Die Teamchemie wächst, solange dieselben fünf zusammenspielen. Häufige Wechsel in der Aufstellung senken sie, und neue Verpflichtungen starten mit niedriger Chemie.",
+        "Jeder Spieler hat auf jedem Champion seiner Rolle ein Mastery-Level von 1 bis 5 Sternen, und die Mastery macht im Match einen Unterschied.",
+        "Höchstens 2 Spieler aus ausländischen Regionen dürfen in deiner Aufstellung stehen."
+      ],
+      "tip": "Halte eine eingespielte Aufstellung, solange die Chemie wächst, und rotiere nur, wenn Energie oder Verletzungen dich dazu zwingen."
+    },
+    "prepare": {
+      "title": "Ein Match vorbereiten",
+      "paragraphs": [
+        "Tippe auf der Startseite auf MATCH VORBEREITEN, wenn Kader, Taktik und Training stehen. Ein Spieltag hat vier Schritte: Rivale, Draft, Plan und Ansehen.",
+        "Rivale zeigt Scouting-Notizen zum Gegner. Mit dem Analyseraum auf Stufe 3 siehst du vor dem Match auch den Spielplan des Gegners. Gehst du mit dem Konterplan hinein, den dein Analyst vorschlägt, bekommt dein Team +3 % Leistung.",
+        "Im Schritt Plan wählst du einen von vier Spielplänen und einen Spielstil:"
+      ],
+      "list": [
+        "**Früher Druck**: Jungle-Invades und häufige Ganks. Baue früh eine Führung auf und beende das Spiel schnell.",
+        "**Objective-Kontrolle**: Aurora und Vesper kommen zuerst. Gruppiert euch vor den Objectives und kontrolliert das Gebiet.",
+        "**Late-Game-Scaling**: Farme sicher, vermeide unnötige Kämpfe und werde stark fürs Late Game.",
+        "**Fokus auf Botlane**: Jungler und Mid helfen der Botlane, und der ADC carryt."
+      ],
+      "more": [
+        "Der Spielstil reicht von Vorsichtig über Ausgewogen bis Aggressiv. Der Plan-Fit zeigt, wie gut deine Champions zum Plan passen: Early-Game-Champions glänzen mit Früher Druck, Late-Game-Champions mit Late-Game-Scaling.",
+        "Du kannst außerdem jedem Spieler eine Anweisung geben (Frei, Aggressiv, Vorsichtig, Lane pushen oder Roamen), seinen zweiten Summoner-Spell wählen und mit der Lane-Priorität festlegen, auf welche Lane (Top, Mid oder Bot) das Team Hilfe schickt. Die Lane-Priorität lässt sich auch während des Matches ändern."
+      ],
+      "imageAlt": "Der Schritt Plan vor einem Match: die vier Spielpläne, der Spielstil von Vorsichtig bis Aggressiv, der Plan-Fit und die Spieleranweisungen"
+    },
+    "draft": {
+      "title": "Gewinn den Draft",
+      "paragraphs": [
+        "Jedes Match beginnt mit einem Pick-and-Ban-Draft. Zuerst bannen die Teams, dann picken sie abwechselnd, und jedes Team nimmt einen Champion pro Rolle. {game} hat {champions} Champions, {championsPerRole} pro Rolle."
+      ],
+      "list": [
+        "**Bans**: Jedes Team bannt standardmäßig {bansDefault} Champions. Wähle in Optionen > Matches {bansOption} Bans (3 + 2), dann bannt jedes Team nach den ersten sechs Picks zwei weitere.",
+        "Banne den stärksten Champion des Gegners und pick die, auf denen deine Spieler Mastery haben: Die Sterne auf den Champion-Karten zeigen ihre Mastery.",
+        "**Flex-Picks**: {flexChampions} Champions können zwei Rollen spielen. Du wählst die Rolle, kannst ihren Slot bis zum Ende des Drafts tauschen, und der Gegner kann nicht sicher sein, auf welcher Lane sie spielen werden.",
+        "**Combos und Counter**: Markierungen im Draft zeigen Picks, die gut zusammenpassen, und Werkzeuge, die die Stärke eines Gegners brechen. Tippe auf eine Markierung, um zu sehen, warum.",
+        "Der gegnerische Manager draftet passend zu deinen Picks.",
+        "**Die Meta**: Zu Beginn jedes Splits kommt ein Patch, der einige Champions stärker und andere schwächer macht. Die Champions-Seite zeigt die Patch-Notes und das Meta-Ranking."
+      ],
+      "tip": "Du weißt nicht, was ein Champion kann? Tippe auf der Champions-Seite auf den Champion und dann auf ANSEHEN: Der Übungsplatz zeigt seine Fähigkeiten live.",
+      "imageAlt": "Der Draft in Moba Manager: die Spieler beider Teams nach Rolle, das Champion-Raster mit Mastery-Sternen und Meta-Pfeilen und drei Bans pro Team"
+    },
+    "matchDay": {
+      "title": "Spieltag: Triff die Entscheidungen",
+      "paragraphs": [
+        "Wähle, wie viel vom Match du sehen willst. Du kannst während des Matches wechseln und den Standard in den Optionen festlegen:"
+      ],
+      "list": [
+        "**Ganzes Match**: das ganze Match als Übertragung, etwa 11 bis 13 Minuten.",
+        "**Lange Highlights**: die wichtigen Abschnitte, etwa 6 Minuten.",
+        "**Schlüsselmomente**: nur die größten Momente, etwa 4 Minuten.",
+        "**Sofortergebnis**: das Ergebnis in etwa 20 Sekunden. Dein Co-Trainer spielt die Karten für dich."
+      ],
+      "more": [
+        "Öffne während des Matches den Button MANAGER. Dort stellst du die Haltung (Vorsichtig, Ausgewogen oder Aggressiv) ein und spielst Taktikkarten mit jeweils eigenem Cooldown: Auf Aurora gehen, Vesper jagen, Belagerung, Großangriff, Verteidigen & Warten, Zur Basis, Invade und Objective-Tausch. Aurora, der Morgenphönix, gibt dauerhafte Stärke; Vesper, die Dämmerschlange, einen zeitlich begrenzten Bonus. Wenn eine Karte endet, sagt dir das Spiel, ob sie gewirkt hat.",
+        "Tippe auf die Karte eines Spielers, um seine Anweisung zu ändern, oder auf die Karte eines Gegners, um ein Fokusziel zu setzen: Dein Team geht in Kämpfen zuerst auf diesen Champion los. Hat der Coach einen Vorschlag, leuchtet auf dem Button MANAGER ein blauer TIPP auf; tippe darauf, und die Karte ist bereit.",
+        "Du hast pro Match eine Auszeit mit drei Ansprachen zur Auswahl:"
+      ],
+      "timeouts": [
+        "**Ruhe**: Tilt aufgehoben, Moral +15; die Spieler spielen vorsichtiger.",
+        "**Druck machen**: Moral +10 und mehr Lust auf Kämpfe und Trades.",
+        "**Fokus**: Moral +10 und +4 % Leistung für 60 Sekunden."
+      ],
+      "after": [
+        "Spielst du keine Karten, folgt dein Team einfach deinem Spielplan, aber der gegnerische Manager spielt sehr wohl Karten. Nach dem Match siehst du den MVP, die Statistiken und einen Bericht über deine Manager-Entscheidungen, und nach manchen Matches stellst du dich einer Pressekonferenz.",
+        "Ein Ligamatch ist ein einzelnes Spiel. Pokal-, Zenith- und Playoff-Duelle sind meist Best-of-3- oder Best-of-5-Serien. Mit dem Profi-Format in Optionen > Matches werden Ligamatches zu Best-of-3, und die größten Matches gehen bis Best-of-7."
+      ],
+      "tip": "Markiert das Spiel einen deiner Spieler mit TILT, hebt die Auszeit-Ansprache Ruhe ihn auf.",
+      "imageAlt": "Manager-Entscheidungen während eines Matches: die Haltung von Vorsichtig bis Aggressiv, acht Taktikkarten und der Auszeit-Button"
+    },
+    "between": {
+      "title": "Zwischen den Matches",
+      "paragraphs": [
+        "In den Wochen zwischen den Matches werden Saisons gewonnen. Lege vor jedem Spieltag Kader, Taktik und Training fest. Das Postfach sammelt Angebote, Spielerwünsche und Neuigkeiten von Sponsoren und vom Vorstand; manche brauchen deine Entscheidung."
+      ],
+      "groups": [
+        {
+          "title": "Training",
+          "items": [
+            "Wähle den Schwerpunkt der Woche: ein Attribut, Champion-Mastery oder Erholung. Die Spieler wachsen in diesem Bereich; Erholung bringt kein Wachstum, stellt aber Energie und Moral wieder her.",
+            "Stelle die Intensität auf Leicht, Normal oder Hart. Härteres Training bedeutet schnelleres Wachstum und mehr Energieverlust und senkt die Moral von Spielern, die nicht die Eigenschaft Profi haben.",
+            "Spiel einmal pro Woche auf der Trainingsseite ein Scrim. Das Ergebnis steht sofort fest; es kann Chemie und Mastery aufbauen, kostet aber Energie."
+          ]
+        },
+        {
+          "title": "Transfers und Scouting",
+          "items": [
+            "Verpflichtungen laufen in zwei Fenstern. Ein Deal, der außerhalb eines Fensters vereinbart wird, wird zum Vorvertrag, und der Spieler kommt, wenn das Fenster öffnet.",
+            "Ein Angebot öffnet den Verhandlungstisch: Mach dein Angebot oder tippe auf ÜBERZEUGEN und stoppe die Nadel in der grünen Zone. Wenn dem Tisch die Geduld ausgeht, bricht die Gegenseite ab.",
+            "Der Vorstand legt jedes Jahr ein wöchentliches Gehaltsbudget fest, das Verpflichtungen und Verlängerungen nicht überschreiten dürfen. Ausstiegsklauseln senken die Gehaltsforderung eines Spielers; wenn du verkaufst, kannst du einen Teil der Ablöse gegen einen Anteil am nächsten Verkauf tauschen.",
+            "Schick Scouts über Transfers > SCOUTING los; der erste Regions-Scan ist gratis. Für die Verpflichtung eines Spielers aus dem Ausland brauchst du einen vollständigen Scouting-Bericht.",
+            "Ein Spieler, dessen Vertrag ausläuft, verlässt dich am Jahresende. Halte die Spieler, die du willst, mit VERTRAG VERLÄNGERN auf ihrer Karte.",
+            "Rivalisierende Vereine beobachten deine Spieler in Topform: Zuerst kommen Gerüchte in der In-Game-Social-App, dann Gebote während eines Fensters."
+          ]
+        },
+        {
+          "title": "Akademie und Verein",
+          "items": [
+            "Die Akademie bringt am Ende jedes Jahres junge Spieler; je höher ihre Stufe, desto mehr und desto bessere sind es. Mit INS HAUPTTEAM holst du die Talente, die bereit sind, auf der Kader-Seite ins erste Team.",
+            "Baue Trainingszentrum, Analyseraum, Gaming House und Akademie auf der Vereinsseite aus. Jede Stufe erhöht auch die Unterhaltskosten.",
+            "Zu Beginn jedes Jahres schreiben dir zwei Sponsoren: Der Sichere Sponsor zahlt jede Woche eine feste Summe, der Leistungssponsor zahlt weniger, legt aber für jeden Sieg einen Bonus drauf.",
+            "Spieler können sich in Matches verletzen. Schick einen leicht verletzten Spieler zum ERHOLEN oder lass ihn mit geringerer Stärke SPIELEN; das Medizin-Team im Gaming House senkt das Risiko.",
+            "Ergebnisse erhöhen oder senken das Vertrauen des Vorstands. Bleibt es unter der Entlassungsgrenze, die auf der Vereinsseite angezeigt wird, wirst du am Jahresende entlassen, auch wenn kleinere Vereine mit Angeboten kommen können."
+          ]
+        }
+      ],
+      "tip": "Du kannst niemanden verpflichten, solange die Kasse des Vereins im Minus ist, also behalte vor dem Deadline Day den wöchentlichen Geldfluss unter Verein > Finanzen im Blick.",
+      "imageAlt": "Die Zentrale zwischen den Matches: das nächste Spiel, die Tabelle, das Vorstandsvertrauen, die Teammoral, das Budget und die Menüs des Vereins"
+    },
+    "calendar": {
+      "title": "Der Saisonkalender",
+      "paragraphs": [
+        "Ein Jahr in {game} hat {seasonsPerYear} Jahreszeiten, mit bis zu 26 Spieltagen für deinen Verein. Die Welt hat {clubs} Vereine in {regions} Regionen: Deine Heimatregion hat die Apex League und die Rising League mit je 8 Vereinen, und jede der vier ausländischen Regionen betreibt eine eigene Liga."
+      ],
+      "seasons": [
+        {
+          "name": "Winter-Split",
+          "text": "Eine Liga mit 7 Runden, in der jeder Verein einmal gegen jeden anderen spielt. Der Erste nach Runde 7 ist Winter-Meister. Das erste Transferfenster läuft von der Saisonpause bis in die ersten Winter-Runden."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "Im Frühling ein K.-o.-Pokal mit 16 Teams, mit den Vereinen der Apex League und den besten zwei der Liga jeder ausländischen Region. Das zweite Transferfenster öffnet."
+        },
+        {
+          "name": "Sommer-Split",
+          "text": "Weitere 7 Runden, dann Playoffs für die Top Vier: Halbfinale und Finale. Der Playoff-Sieger ist der Meister des Jahres. Das Fenster schließt nach den ersten Sommer-Runden."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "Im Herbst die Weltmeisterschaft: 16 Teams aus allen fünf Regionen in vier Vierergruppen, danach Viertelfinale (Best-of-3), Halbfinale und Finale (Best-of-5)."
+        }
+      ],
+      "more": [
+        "Auf- und Abstieg werden einmal im Jahr über die kombinierte Tabelle beider Splits entschieden. In der Apex League steigt der 8. Platz ab, und der 7. spielt eine Relegation; in der Rising League steigt der Sieger auf, und der 2. spielt die Relegation. Drei Teams der Apex League (vier, wenn eines den Continental Cup gewonnen hat) spielen bei der Zenith Championship.",
+        "Am Jahresende zeichnet die Award-Nacht den Saison-MVP, den Rookie des Jahres, den Coach des Jahres und das Team der Saison aus. Danach folgt die Saisonpause: Verträge verlängern, Transfers machen, in Einrichtungen investieren und NEUE SAISON STARTEN antippen. Nach dem Winter und am Jahresende können andere Vereine dir einen Job anbieten.",
+        "Gewinnst du die Zenith Championship, reagiert die Welt: Mit Gipfeldruck bereiten sich gegnerische Coaches auf den Plan vor, den du am häufigsten nutzt, und große Vereine jagen deine Stars. Nach deinem ersten Zenith-Titel kannst du außerdem eine neue Karriere unter einem Eid starten. Legenden-Ziele laufen nach den Pokalen weiter, und das Manager-Vermächtnis behält deine Abzeichen und deinen Titel über Karrieren hinweg."
+      ],
+      "trophyAlt": {
+        "split": "Pokal der Apex League",
+        "cup": "Pokal des Continental Cup",
+        "zenith": "Pokal der Zenith Championship",
+        "awards": "Pokal der Award-Nacht"
+      }
+    }
+  },
+  "next": {
+    "title": "Mach weiter",
+    "text": "Das Spiel hat auch einen eigenen Spielguide: Tippe oben rechts in der Zentrale auf den Button „?“ für kurze Hinweise zu jedem System.",
+    "links": {
+      "faq": "Häufige Fragen",
+      "champions": "Lern die Champions kennen",
+      "features": "Alle Features",
+      "onlineLeague": "So funktioniert die Online-Liga"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "E-spor Menajerlik Oyunu Nedir? Tür Nasıl İşler",
+    "description": "E-spor menajerlik oyunu nedir, MOBA oynamaktan farkı ne, spor yönetimi oyunlarıyla neleri ortak, kime uygun ve Moba Manager bu türde nerede duruyor.",
+    "heading": "E-spor menajerlik oyunları"
+  },
+  "hero": {
+    "eyebrow": "Tür",
+    "title": "E-spor menajerlik oyunu nedir?",
+    "intro": [
+      "E-spor menajerlik oyunu, maçları kendin oynamak yerine profesyonel bir e-spor takımını yönettiğin bir strateji ve simülasyon oyunudur. Oyuncuları seçersin, her rakibe hazırlanırsın ve kararları verirsin; maçları oyun oynar ve seçimlerinin nereye vardığını sana gösterir."
+    ]
+  },
+  "toc": {
+    "label": "Bu sayfada"
+  },
+  "sections": {
+    "difference": {
+      "title": "Bir takımı yönetmek MOBA oynamak değildir",
+      "paragraphs": [
+        "Bir MOBA'da gerçek zamanlı olarak tek bir şampiyonu yönetirsin ve kazanmak kendi mekaniğine bağlıdır: nişan, refleks ve hızlı tepki. Bir e-spor menajerlik oyununda hiçbir şampiyonu yönetmezsin. Oyuncularının, planı ne kadar iyi uygulayacaklarını belirleyen nitelikleri vardır; senin işin maçın etrafındaki her şeydir."
+      ],
+      "compare": {
+        "playing": "MOBA oynamak",
+        "managing": "Bir MOBA takımını yönetmek",
+        "rows": [
+          { "playing": "Tek bir şampiyonu sen yönetirsin", "managing": "Beş oyuncuya koçluk yaparsın, hiçbirini oynamazsın" },
+          { "playing": "Beceri; nişan, zamanlama ve reflekstir", "managing": "Beceri; seçimlerdir: kadro, draft, plan ve kararlar" },
+          { "playing": "Her seferinde tek bir maç", "managing": "Maçlar, transferler ve antrenmanla dolu koca bir sezon" },
+          { "playing": "Kendi şampiyonunu seçersin", "managing": "Tüm takım için draftı yönetirsin, seçimler ve yasaklar" }
+        ]
+      }
+    },
+    "sports": {
+      "title": "Spor yönetimi oyunlarıyla ortak yönleri",
+      "paragraphs": [
+        "Futbol menajerlik oyunları oynadıysan işin büyük bölümü tanıdık gelir. Ortak olanlar:"
+      ],
+      "carries": [
+        "Kadro kurmak: oyuncu notları, potansiyel, form, moral ve sözleşmeler.",
+        "Transfer ve gözlem: bütçe içinde pazarlık etmek, oyuncu almak ve satmak.",
+        "Antrenman ve genç oyuncu gelişimi; ikisini de geliştiren tesisler.",
+        "Maçtan önce belirlenen ve maç sürerken ayarlanan taktikler.",
+        "Ligler, kupalar, yükselme ve küme düşme ile hedef koyan bir yönetim içeren sezonlar."
+      ],
+      "differentIntro": "Farklı olanlar:",
+      "different": [
+        "Draft. Her maçtan önce iki takım da şampiyon yasaklar, ardından her rol için bir şampiyon seçer. İyi bir draft, maçı başlamadan belirleyebilir.",
+        "Meta. Denge yamaları bazı şampiyonları güçlendirir, bazılarını zayıflatır; bu yüzden en iyi seçimler sezon boyunca değişir.",
+        "Seri formatları. Büyük maçlar çoğunlukla BO3, BO5 ya da daha uzun serilerdir; draftın oyundan oyuna uyum sağlaması gerekir.",
+        "Sabit roller. Bir MOBA takımının beş sabit rolü vardır ve her oyuncu bunlardan birinin uzmanıdır."
+      ]
+    },
+    "who": {
+      "title": "Kime uygun",
+      "list": [
+        "Mekanikten çok bir maçın stratejisini, draftı ve makro oyunu seven MOBA severler.",
+        "Planlamayı, sayıları okumayı ve birçok sezon boyunca bir takım kurmayı seven oyuncular.",
+        "E-sporu merak eden menajerlik oyunu oyuncuları.",
+        "Bir maçı elleriyle oynamak yerine izleyici ve koç gibi takip etmek isteyenler."
+      ]
+    },
+    "fit": {
+      "title": "Moba Manager bu türde nerede duruyor",
+      "paragraphs": [
+        "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir e-spor menajerlik oyunudur. Profesyonel bir MOBA takımına, yılda {seasonsPerYear} mevsimlik tam bir kariyer boyunca, {regions} bölgede {clubs} kulüplü bir dünyada ve draft edilecek {champions} şampiyonla koçluk yaparsın. Her 5v5 maç simüle edilir ve yayın gibi 3D olarak gösterilir. Oyunun yaptıkları ve yapmadıkları şunlar:"
+      ],
+      "imageAlt": "Moba Manager'da 3D bir maç: şampiyonlar, skor çubuğunun, kazanma şansı çubuğunun ve canlı mini haritanın altında Şafak Ankası Aurora'nın yanında dövüşüyor",
+      "tableCaption": "Moba Manager'ın yaptıkları ve yapmadıkları",
+      "colFeature": "Özellik",
+      "colAnswer": "Moba Manager'da",
+      "yes": "Evet",
+      "no": "Hayır",
+      "rows": [
+        { "feature": "Maçlar sırasında şampiyonları sen yönetirsin", "answer": "no", "note": "Koçluk yaparsın. Maçlar draftından, planından ve kararlarından yola çıkarak kendi kendine oynanır." },
+        { "feature": "Her maç simüle edilir ve 3D gösterilir", "answer": "yes", "note": "Tam maçı, özetleri, önemli anları ya da yalnızca sonucu izle." },
+        { "feature": "Her maçtan önce seçim ve yasaklama draftı", "answer": "yes", "note": "Varsayılan olarak takım başına {bansDefault} yasak, seçenek olarak {bansOption}; iki rolde oynayan {flexChampions} esnek şampiyon." },
+        { "feature": "Maç sırasında kararlar", "answer": "yes", "note": "Duruş, bekleme süreli taktik kartları, bir odak hedefi ve bir mola konuşması." },
+        { "feature": "Transfer, gözlem, antrenman ve akademi", "answer": "yes", "note": "Pazarlıklar, serbest kalma bedelleri, transfer dönemleri ve maaş bütçesi." },
+        { "feature": "Ligler ve kupalarla tam bir kariyer", "answer": "yes", "note": "Yükselme ve küme düşme, play-off'lar, Continental Cup ve Zenith Championship." },
+        { "feature": "Tüm kariyer internetsiz oynanır", "answer": "yes", "note": "Online Lig, bulut kaydı, reklamlar ve satın alımlar için bağlantı gerekir." },
+        { "feature": "Diğer menajerlere karşı oyna", "answer": "yes", "note": "Kariyerinden ayrı olan Online Lig'de. Maçlar her akşam sunucuda oynanır." },
+        { "feature": "Diğer oyuncularla sohbet", "answer": "no", "note": "Online Lig'de sohbet yoktur. Menajerleri şikâyet edebilir ya da engelleyebilirsin." },
+        { "feature": "Gacha ya da kasa açma", "answer": "no", "note": "Reklamlarla ücretsiz. PRO, reklamları kaldıran isteğe bağlı, tek seferlik bir satın alımdır." },
+        { "feature": "Abonelik", "answer": "no", "note": "Oyundaki hiçbir satın alım abonelik değildir." }
+      ]
+    }
+  },
+  "next": {
+    "title": "Kendin gör",
+    "text": "İlk sezonun nasıl geçtiğini [yeni başlayanlar rehberinde](page:guide) oku ya da hızlı yanıtları [SSS'de](page:faq) bul."
+  }
+}

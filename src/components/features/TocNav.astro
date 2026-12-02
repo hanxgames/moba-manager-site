@@ -1,0 +1,130 @@
+---
+/**
+ * "On this page" chips, sticky under the header. Plain anchor links; with JS the chip of the section in view is
+ * marked and scrolled into sight inside the bar.
+ */
+interface Props {
+  label: string;
+  items: { id: string; text: string }[];
+}
+
+const { label, items } = Astro.props;
+---
+
+<nav class="toc" aria-label={label} data-toc>
+  <div class="container">
+    <ul role="list">
+      {
+        items.map((i) => (
+          <li>
+            <a class="pill" href={`#${i.id}`}>
+              {i.text}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</nav>
+
+<script>
+  const toc = document.querySelector<HTMLElement>('[data-toc]');
+  if (toc && 'IntersectionObserver' in window) {
+    const links = Array.from(toc.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+    const byId = new Map(links.map((a) => [a.hash.slice(1), a]));
+    const visible = new Set<string>();
+    const mark = () => {
+      // The first section (in page order) that is in the reading band wins.
+      const current = links.find((a) => visible.has(a.hash.slice(1)));
+      links.forEach((a) => {
+        if (a === current) {
+          if (a.getAttribute('aria-current') !== 'location') {
+            a.setAttribute('aria-current', 'location');
+            const bar = a.closest('ul');
+            if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: a.offsetLeft - 16, behavior: 'auto' });
+          }
+        } else a.removeAttribute('aria-current');
+      });
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => (e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)));
+        mark();
+      },
+      { rootMargin: '-35% 0px -55% 0px' },
+    );
+    byId.forEach((_, id) => {
+      const el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+  }
+</script>
+
+<style>
+  .toc {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 20;
+    padding: 10px 0;
+    background: linear-gradient(180deg, rgb(10 18 48 / 0.97), rgb(10 18 48 / 0.92));
+    border-bottom: 1px solid rgb(255 201 74 / 0.25);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 2px 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 14px;
+    border: 1px solid rgb(255 255 255 / 0.22);
+    border-radius: 999px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.92rem;
+    white-space: nowrap;
+    text-decoration: none;
+    transition:
+      border-color 0.2s var(--ease-out),
+      background 0.2s var(--ease-out);
+  }
+
+  .pill:hover {
+    border-color: var(--gold-300);
+    color: var(--gold-200);
+  }
+
+  .pill[aria-current] {
+    border-color: var(--gold-100);
+    background: var(--gold-gradient);
+    color: var(--ink);
+  }
+
+  /* Wide screens: every chip in view, on up to two rows. */
+  @media (min-width: 900px) {
+    ul {
+      flex-wrap: wrap;
+      gap: 6px;
+      overflow: visible;
+    }
+
+    .pill {
+      min-height: 36px;
+      padding: 4px 12px;
+      font-size: 0.86rem;
+    }
+  }
+</style>

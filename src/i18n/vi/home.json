@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Moba Manager: Quản Lý Esports | Game Esports Manager Mobile",
+    "description": "Moba Manager: Quản Lý Esports là game esports manager miễn phí cho iOS và Android của HanX Games: xây đội MOBA, thắng ở khâu cấm chọn và xem trận 5v5 3D.",
+    "gameDescription": "{gameFull} là game quản lý esports MOBA. Bạn là HLV của một đội tuyển chuyên nghiệp: xây dựng đội hình, thắng ở khâu cấm chọn và đưa ra mọi quyết định, rồi theo dõi từng trận 5v5 diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp. Bạn không bao giờ trực tiếp điều khiển tướng.",
+    "genre": ["Quản lý esports", "Quản lý thể thao", "Chiến thuật", "Mô phỏng"]
+  },
+  "hero": {
+    "eyebrow": "Game quản lý esports MOBA",
+    "titleStart": "Quản lý đội tuyển",
+    "titleAccent": "esports MOBA của riêng bạn",
+    "sentence": "Xây dựng đội hình, thắng ở khâu cấm chọn và đưa ra mọi quyết định, rồi theo dõi từng trận 5v5 diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp.",
+    "chips": {
+      "free": "Miễn phí",
+      "platforms": "iOS và Android",
+      "modes": "Sự nghiệp và Giải Online",
+      "languages": "{languages} ngôn ngữ"
+    },
+    "phoneLabel": "Hình ảnh trong game",
+    "screens": {
+      "fight": "Một trận 5v5 3D trong Moba Manager, với thanh tỉ số, thanh tỉ lệ thắng và minimap trực tiếp",
+      "draft": "Màn hình cấm chọn, với các tướng được chọn và bị cấm của cả hai đội",
+      "hub": "Trụ sở CLB giữa các trận, với lịch đấu kế tiếp và các menu của CLB",
+      "plan": "Màn hình chiến thuật trước trận, nơi bạn chọn lối chơi và thế trận"
+    },
+    "cards": {
+      "morale": "Tinh thần đội",
+      "moraleValue": "Cao",
+      "winChance": "Tỉ lệ thắng",
+      "winChanceValue": "64%",
+      "yourPick": "Tướng bạn chọn"
+    }
+  },
+  "ticker": {
+    "label": "Tin nóng",
+    "items": [
+      "Giải Online đã mở: lập giải cùng bạn bè hoặc tham gia Giải chính thức mỗi ngày",
+      "The Masquerade bổ sung năm tướng đa năng và Cấm chọn 2.0",
+      "Hiện có {champions} tướng, mỗi vị trí {championsPerRole} tướng",
+      "Ưu tiên đường: điều đội xuống đường trên, đường giữa hoặc đường dưới",
+      "Sân tập: xem trực tiếp kỹ năng, khắc chế và combo của mọi tướng",
+      "Mới ở bản 2.1.1: gửi phản hồi cho nhà phát triển từ Cài đặt và đọc câu trả lời ngay trong game",
+      "Luật Sự nghiệp: chơi ở mức Tiêu chuẩn, Khó hoặc Tàn khốc, hoặc Bắt đầu từ con số 0 ở Rising League",
+      "Áp Lực Đỉnh Cao: vô địch Apex League hoặc Zenith, các HLV đối thủ sẽ bắt đầu chuẩn bị chống lại lối chơi bạn hay dùng nhất"
+    ]
+  },
+  "about": {
+    "title": "Moba Manager là game gì?",
+    "paragraphs": [
+      "{gameFull} là game quản lý esports dành cho iOS và Android, do {developer} phát triển. Bạn là HLV của một đội tuyển MOBA chuyên nghiệp: xây dựng đội hình, điều hành phần cấm chọn, thiết lập chiến thuật và đưa ra quyết định ngay trong trận. Mỗi trận 5v5 sau đó diễn ra bằng đồ họa 3D như một buổi phát sóng trực tiếp.",
+      "Bạn không bao giờ điều khiển tướng. Không có ngắm bắn, không cần phản xạ: kết quả đến từ các quyết định của bạn trước và trong trận, giống như trong các game quản lý bóng đá. Một năm có {seasonsPerYear} mùa, từ split Mùa Đông đến Zenith Championship. Thế giới gồm {clubs} CLB ở {regions} khu vực, và bạn có thể chơi toàn bộ sự nghiệp offline.",
+      "{game} dành cho fan MOBA thích chiến thuật và quản lý đội hơn là thao tác. Game miễn phí, có quảng cáo, và một gói PRO mua một lần (tùy chọn) sẽ gỡ quảng cáo. Không có gacha, không có rương ngẫu nhiên."
+    ],
+    "factsTitle": "Thông tin game",
+    "facts": {
+      "genre": { "label": "Thể loại", "value": "Game quản lý esports: quản lý đội MOBA, chiến thuật và mô phỏng" },
+      "platforms": { "label": "Nền tảng", "value": "iOS (App Store) và Android (Google Play), chơi ở chế độ màn hình ngang" },
+      "price": { "label": "Giá", "value": "Miễn phí, có quảng cáo; một gói PRO mua một lần (tùy chọn) sẽ gỡ quảng cáo" },
+      "modes": { "label": "Chế độ", "value": "Sự nghiệp, Giải Online và Kịch bản" },
+      "languages": { "label": "Ngôn ngữ", "value": "{languages}: tiếng Anh, tiếng Thổ Nhĩ Kỳ, tiếng Indonesia, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Việt, tiếng Đức và tiếng Pháp" },
+      "developer": { "label": "Nhà phát triển", "value": "{developer}" },
+      "released": { "label": "Phát hành lần đầu", "value": "Android: {android} · iOS: {ios}" },
+      "offline": { "label": "Chơi offline", "value": "Có, toàn bộ sự nghiệp. Giải Online, lưu đám mây, quảng cáo và giao dịch mua cần có kết nối mạng." }
+    }
+  },
+  "features": {
+    "eyebrow": "Cách chơi",
+    "title": "Game quản lý esports nơi mọi quyết định đều do bạn",
+    "intro": "Năm phần việc của một HLV, từ cấm chọn đến Giải Online. Bạn huấn luyện; các tuyển thủ thi đấu.",
+    "more": "Tìm hiểu thêm",
+    "rows": {
+      "draft": {
+        "title": "Cấm chọn và cấm tướng",
+        "text": [
+          "Mỗi trận đều bắt đầu bằng phần cấm chọn. Mỗi đội mặc định cấm {bansDefault} tướng, hoặc {bansOption} tướng nếu bạn bật tùy chọn này trong Cài đặt.",
+          "Ở Cấm chọn 2.0, tướng đa năng có thể đánh hai vị trí, thẻ tướng hiển thị khắc chế và combo, còn quản lý đối thủ sẽ cấm chọn đáp trả theo lựa chọn của bạn."
+        ],
+        "imageAlt": "Màn hình cấm chọn trong Moba Manager: các tướng được chọn, tướng bị cấm và kho tướng",
+        "cards": {
+          "bans": "Cấm",
+          "banned": "Bị cấm",
+          "counter": "Tướng counter",
+          "counterValue": "Mạnh khi gặp đường giữa của họ"
+        }
+      },
+      "tactics": {
+        "title": "Đưa ra chiến thuật",
+        "text": [
+          "Trước trận, bạn chọn một lối chơi (Áp lực sớm, Kiểm soát mục tiêu, Mạnh dần về cuối game hoặc Tập trung đường dưới) và đặt thế trận từ Thận trọng đến Tấn công.",
+          "Trong trận, bạn tung các thẻ chiến thuật như Lấy Aurora, Săn Vesper hay Tổng tấn công, chỉ định mục tiêu tập trung, dùng Ưu tiên đường và có một lần Hội ý."
+        ],
+        "imageAlt": "Các quyết định của quản lý trong một trận Moba Manager: thẻ chiến thuật như Aurora, Vesper và Công trụ, thế trận và Hội ý",
+        "cards": {
+          "plan": "Lối chơi",
+          "plans": ["Áp lực sớm", "Kiểm soát mục tiêu", "Mạnh dần về cuối game", "Tập trung đường dưới"],
+          "stance": "Thế trận",
+          "stances": ["Thận trọng", "Cân bằng", "Tấn công"]
+        }
+      },
+      "broadcast": {
+        "title": "Xem như một buổi phát sóng",
+        "text": [
+          "Trận đấu diễn ra bằng đồ họa 3D với góc máy phát sóng, chiếu chậm, bình luận viên nói tiếng Anh hoặc tiếng Thổ Nhĩ Kỳ, thanh tỉ lệ thắng và minimap trực tiếp.",
+          "Bạn chọn xem nhiều hay ít: Toàn trận, Highlight dài, Khoảnh khắc chính hoặc Kết quả nhanh."
+        ],
+        "imageAlt": "Một trận Moba Manager đang diễn ra: các tướng giao tranh bằng đồ họa 3D cùng lớp hiển thị phát sóng",
+        "cards": {
+          "winChance": "Tỉ lệ thắng",
+          "dawn": "Bình Minh",
+          "night": "Màn Đêm",
+          "mode": "Chế độ xem",
+          "modes": ["Toàn trận", "Highlight dài", "Khoảnh khắc chính", "Kết quả nhanh"]
+        }
+      },
+      "transfers": {
+        "title": "Làm chủ thị trường chuyển nhượng",
+        "text": [
+          "Đàm phán lương, phí giải phóng và chia từ lần bán, chốt thỏa thuận sơ bộ và chạy đua với ngày cuối của mỗi kỳ chuyển nhượng, tất cả trong giới hạn ngân sách lương.",
+          "Tuyển trạch tài năng ở nước ngoài, đào tạo tài năng trẻ ở Học viện và để mắt đến các CLB đối thủ đang nhắm tới ngôi sao của bạn."
+        ],
+        "imageAlt": "Trụ sở CLB trong Moba Manager: trận kế tiếp, thứ hạng, niềm tin của ban lãnh đạo, tinh thần đội, ngân sách và menu Chuyển nhượng",
+        "cards": {
+          "window": "Kỳ chuyển nhượng",
+          "deadline": "Ngày cuối",
+          "precontract": "Đã thỏa thuận sơ bộ",
+          "foreign": "Tuyển thủ nước ngoài trong đội hình chính",
+          "foreignValue": "Tối đa 2"
+        }
+      },
+      "online": {
+        "title": "Leo hạng ở Giải Online",
+        "text": [
+          "Giải Online hoạt động tách biệt với sự nghiệp của bạn. Lập giải cùng bạn bè bằng mã mời, hoặc tham gia Giải chính thức mở mỗi ngày.",
+          "Mỗi giải có 8 hoặc 10 CLB và kết thúc bằng bán kết và chung kết. Các trận được chơi trên máy chủ vào mỗi buổi tối: bạn ra chỉ đạo trước trận và đọc phân tích sau trận."
+        ],
+        "imageAlt": "Một đấu trường giải đấu, hình ảnh trong game Moba Manager",
+        "cards": {
+          "invite": "Mã mời",
+          "inviteValue": "Chia sẻ với bạn bè",
+          "tonight": "Ngày đấu kế tiếp",
+          "tonightValue": "Thi đấu tối nay"
+        }
+      }
+    }
+  },
+  "watch": {
+    "eyebrow": "Ngày thi đấu",
+    "title": "Xem một trận đấu",
+    "intro": "Sáu khoảnh khắc theo thứ tự từ một trận Moba Manager. Trận đấu do engine 3D của game chơi dựa trên phần cấm chọn và các quyết định của bạn.",
+    "live": "Live",
+    "dawn": "Bình Minh",
+    "night": "Màn Đêm",
+    "frameAlt": "Khoảnh khắc {n} trên 6 của một trận Moba Manager",
+    "caster": "Bình luận viên",
+    "casterLines": [
+      "Cả hai đội đã rời nhà. Cấm chọn đã xong, giờ là lúc xem lối chơi có giữ vững được hay không.",
+      "Cuộc đụng độ đầu tiên ở sông. Không bên nào muốn nhường lợi thế đầu game.",
+      "Người đi rừng tiến về đường giữa. Đây chính là pha gank mà HLV đã yêu cầu.",
+      "Aurora đã xuất hiện. Đội nào hạ Phượng Hoàng Bình Minh sẽ có lợi thế lâu dài.",
+      "Giao tranh tại trụ. Thanh tỉ lệ thắng dao động theo từng lần hồi chiêu.",
+      "Nhà chính đã mở. Một đợt đẩy cuối cùng sẽ quyết định trận đấu."
+    ],
+    "play": "Xem trailer",
+    "playLabel": "Xem trailer {game} trên YouTube",
+    "consent": "Video phát từ YouTube. Tải video sẽ kết nối đến YouTube."
+  },
+  "career": {
+    "eyebrow": "Sự nghiệp của bạn",
+    "title": "Từ hợp đồng đầu tiên đến chiếc cúp",
+    "intro": "Một năm trong {game} có {seasonsPerYear} mùa: split Mùa Đông, Continental Cup, split Mùa Hè và Zenith Championship.",
+    "steps": [
+      { "title": "Ký hợp đồng", "text": "Tiếp quản một CLB ở Apex League, hoặc Bắt đầu từ con số 0 ở Rising League và giành suất thăng hạng. Ban lãnh đạo đặt mục tiêu cho cả năm." },
+      { "title": "Chọn năm tướng của bạn", "text": "Chọn năm tướng cho năm vị trí, cấm những mối đe dọa và đọc xem quản lý đối thủ đang tính gì." },
+      { "title": "Ngày thi đấu", "text": "Đặt lối chơi, tung thẻ chiến thuật đúng lúc và xem trận đấu diễn ra bằng đồ họa 3D." },
+      { "title": "Kỳ chuyển nhượng", "text": "Đàm phán, mua và bán trước ngày cuối. Các CLB đối thủ nhắm tới ngôi sao của bạn, và những CLB khác có thể gửi lời mời làm việc." },
+      { "title": "Giải Online", "text": "Đưa tài huấn luyện của bạn lên mạng: lập giải cùng bạn bè hoặc tham gia Giải chính thức, với các trận diễn ra mỗi buổi tối." },
+      { "title": "Nâng cao chiếc cúp", "text": "Vô địch Zenith Championship, rồi xem ai giành MVP và HLV của năm." }
+    ]
+  },
+  "champions": {
+    "eyebrow": "Tướng",
+    "title": "Gặp gỡ các tướng",
+    "intro": "{champions} tướng ở {roles} vị trí, mỗi vị trí {championsPerRole} tướng. Trong đó có {flexChampions} tướng đa năng, có thể đánh hai vị trí. Mỗi tướng có một nội tại và bốn kỹ năng.",
+    "all": "Xem cả {champions} tướng",
+    "portraitAlt": "{name}, {title}"
+  },
+  "numbers": {
+    "title": "Moba Manager qua các con số",
+    "items": {
+      "champions": "Tướng",
+      "clubs": "CLB",
+      "regions": "Khu vực",
+      "seasons": "Mùa mỗi năm",
+      "languages": "Ngôn ngữ"
+    }
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "Moba Manager là game gì?",
+        "a": "{gameFull} là game quản lý esports MOBA dành cho iOS và Android của {developer}. Bạn huấn luyện một đội tuyển chuyên nghiệp: xây dựng đội hình, cấm chọn tướng, thiết lập chiến thuật và đưa ra quyết định, còn mỗi trận 5v5 diễn ra bằng đồ họa 3D như một buổi phát sóng. Bạn không bao giờ trực tiếp điều khiển tướng."
+      },
+      {
+        "q": "Moba Manager có miễn phí không?",
+        "a": "Có. {game} miễn phí tải về và miễn phí chơi, có quảng cáo. Gói PRO mua một lần (tùy chọn) sẽ gỡ quảng cáo và thêm các tính năng như ba ô sự nghiệp và tạo CLB riêng. PRO không phải gói đăng ký."
+      },
+      {
+        "q": "Moba Manager có trên nền tảng nào?",
+        "a": "{game} có trên iPhone và iPad qua App Store, và trên Android qua Google Play. Đây là game mobile, chơi ở chế độ màn hình ngang."
+      },
+      {
+        "q": "Moba Manager có chơi offline được không?",
+        "a": "Có. Toàn bộ sự nghiệp, từ hợp đồng đầu tiên đến Zenith Championship, đều chơi được khi không có kết nối internet. Bạn cần có kết nối cho Giải Online, lưu đám mây, quảng cáo và giao dịch mua."
+      },
+      {
+        "q": "Moba Manager có pay-to-win không? Có gacha hay rương ngẫu nhiên không?",
+        "a": "Không có gacha và không có rương ngẫu nhiên. Mọi giao dịch mua đều tùy chọn, gồm PRO (gỡ quảng cáo), các kịch bản bổ sung và các gói xu cho Giải Online. Giải Online đầu tiên của bạn miễn phí khi đã liên kết tài khoản, bạn có thể nhận xu miễn phí mỗi ngày, và PRO không mang lại lợi thế nào ở Giải Online."
+      },
+      {
+        "q": "Moba Manager có những ngôn ngữ nào?",
+        "a": "Game có {languages} ngôn ngữ: tiếng Anh, tiếng Thổ Nhĩ Kỳ, tiếng Indonesia, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Việt, tiếng Đức và tiếng Pháp. Giọng bình luận trận đấu bằng tiếng Anh hoặc tiếng Thổ Nhĩ Kỳ."
+      },
+      {
+        "q": "Giải Online trong Moba Manager hoạt động thế nào?",
+        "a": "Giải Online tách biệt với sự nghiệp của bạn. Bạn lập giải cùng bạn bè bằng mã mời, hoặc tham gia Giải chính thức, mở mỗi ngày. Một giải có 8 hoặc 10 CLB và kết thúc bằng bán kết và chung kết. Các trận được chơi trên máy chủ vào mỗi buổi tối; trước mỗi trận bạn ra chỉ đạo, và sau trận bạn có thể đọc phân tích. Game không có chat, và bạn có thể báo cáo hoặc chặn các quản lý khác."
+      },
+      {
+        "q": "Moba Manager này có giống các game khác cùng tên không?",
+        "a": "Không. {gameFull} là game mobile của {developer}, chỉ có trên App Store và Google Play. Các sản phẩm khác dùng tên tương tự. Chúng không do {developer} làm ra và không liên quan đến game này."
+      }
+    ]
+  }
+}

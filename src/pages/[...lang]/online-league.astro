@@ -1,0 +1,545 @@
+---
+/**
+ * Online League page: what it is, how a league runs, league lengths, the plan circle, coins in words (no prices),
+ * safety and requirements. Exists in every language that has src/i18n/<lang>/online-league.json.
+ */
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/features/PageHero.astro';
+import { crumbUrl, onlineCopy } from '~/components/champions/copy';
+import Icon, { type IconName } from '~/components/ui/Icon.astro';
+import StoreBadges from '~/components/ui/StoreBadges.astro';
+import { fmt, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl, pageUrl } from '~/i18n/routes';
+import { gameImage } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('onlineLeague');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = onlineCopy(lang);
+const common = strings(lang, 'common');
+
+const breadcrumbs = [
+  { name: common.breadcrumb.home, url: crumbUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('onlineLeague', lang) },
+];
+
+// Days per friends' league: league rounds + semi-finals + final (the game's league setup screen).
+const lengths = [
+  { clubs: 8, single: 9, double: 16 },
+  { clubs: 10, single: 11, double: 20 },
+];
+
+const stepIcons: IconName[] = ['users', 'clipboard', 'whistle', 'broadcast', 'trophy', 'swap'];
+const safetyIcons: IconName[] = ['ban', 'shield', 'mail', 'users'];
+const arena = gameImage('bg/continental-arena.jpg');
+const featuresUrl = pageUrl('features', lang);
+const championsUrl = pageUrl('champions', lang);
+---
+
+<BaseLayout
+  lang={lang}
+  page="onlineLeague"
+  title={fmt(t.meta.title)}
+  description={fmt(t.meta.description)}
+  breadcrumbs={breadcrumbs}
+>
+  <PageHero
+    lang={lang}
+    crumbs={breadcrumbs}
+    eyebrow={t.hero.eyebrow}
+    title={t.hero.title}
+    intro={t.hero.intro.map((p) => fmt(p))}
+    image={gameImage('bg/zenith-arena.jpg')}
+    chips={t.hero.chips}
+  />
+
+  <section class="section how" aria-labelledby="how-title">
+    <div class="container">
+      <h2 id="how-title" class="display h2">{t.how.title}</h2>
+      <ol class="steps" role="list">
+        {
+          t.how.steps.map((s, i) => (
+            <li class="step">
+              <span class="marker" aria-hidden="true">
+                <Icon name={stepIcons[i] ?? 'check'} size={22} />
+              </span>
+              <div class="step-body">
+                <p class="step-num" aria-hidden="true">
+                  {String(i + 1).padStart(2, '0')}
+                </p>
+                <h3 class="step-title">{s.title}</h3>
+                {s.text.map((p) => (
+                  <p>{fmt(p)}</p>
+                ))}
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section format" aria-labelledby="format-title">
+    <div class="container format-grid">
+      <div>
+        <h2 id="format-title" class="display h2">{t.format.title}</h2>
+        <div class="table-wrap panel">
+          <table>
+            <caption>{t.format.caption}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{t.format.clubs}</th>
+                <th scope="col">{t.format.single}</th>
+                <th scope="col">{t.format.double}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                lengths.map((r) => (
+                  <tr>
+                    <th scope="row">{r.clubs}</th>
+                    <td>{fmt(t.format.days, { n: r.single })}</td>
+                    <td>{fmt(t.format.days, { n: r.double })}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+        <p class="note">{t.format.official}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section coins" aria-labelledby="coins-title">
+    {arena && <Image class="coins-bg" src={arena} alt="" widths={[768, 1280, 1536]} sizes="100vw" loading="lazy" decoding="async" quality={62} />}
+    <div class="coins-scrim" aria-hidden="true"></div>
+    <div class="container">
+      <h2 id="coins-title" class="display h2">{t.coins.title}</h2>
+      <p class="lead">{t.coins.intro}</p>
+      <ul class="coin-grid" role="list">
+        {
+          t.coins.items.map((c) => (
+            <li class="panel coin">
+              <h3 class="coin-title">
+                <span class="coin-dot" aria-hidden="true" />
+                {c.title}
+              </h3>
+              <p>{c.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section safety" aria-labelledby="safety-title">
+    <div class="container safety-grid">
+      <div>
+        <h2 id="safety-title" class="display h2">{t.safety.title}</h2>
+        <ul class="safe-list" role="list">
+          {
+            t.safety.items.map((s, i) => (
+              <li>
+                <span class="safe-icon" aria-hidden="true">
+                  <Icon name={safetyIcons[i] ?? 'shield'} size={22} />
+                </span>
+                <div>
+                  <h3 class="safe-title">{s.title}</h3>
+                  <p>{s.text}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div>
+        <h2 id="needs-title" class="display h2">{t.needs.title}</h2>
+        <ul class="needs" role="list" aria-labelledby="needs-title">
+          {
+            t.needs.items.map((n) => (
+              <li>
+                <Icon name="check" size={18} />
+                {n}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="ol-cta-title">
+    <div class="container cta panel">
+      <div>
+        <h2 id="ol-cta-title" class="display cta-title">{t.cta.title}</h2>
+        <p>{fmt(t.cta.text)}</p>
+        <p class="links">
+          {
+            featuresUrl && (
+              <a href={featuresUrl}>
+                {t.more.features}
+                <Icon name="arrow-right" size={16} />
+              </a>
+            )
+          }
+          {
+            championsUrl && (
+              <a href={championsUrl}>
+                {fmt(t.more.champions)}
+                <Icon name="arrow-right" size={16} />
+              </a>
+            )
+          }
+        </p>
+      </div>
+      <StoreBadges lang={lang} placement="online-league" />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .h2 {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .lead {
+    max-width: 62ch;
+    margin-top: 12px;
+    font-size: 1.06rem;
+  }
+
+  /* ---------- steps ---------- */
+
+  .how {
+    background: var(--navy-950);
+  }
+
+  .steps {
+    position: relative;
+    display: grid;
+    gap: 26px;
+    margin: 34px 0 0;
+  }
+
+  .steps::before {
+    content: '';
+    position: absolute;
+    left: 21px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--gold-400), rgb(255 201 74 / 0.15));
+  }
+
+  .step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .marker {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--gold-100);
+    border-radius: 50%;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    box-shadow: 0 0 0 5px var(--navy-950), 0 6px 18px rgb(0 0 0 / 0.4);
+  }
+
+  .step-num {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 0.95rem;
+    color: var(--gold-400);
+    letter-spacing: 0.08em;
+  }
+
+  .step-title {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: clamp(1.4rem, 4.4vw, 1.8rem);
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .step-body p:not(.step-num) {
+    max-width: 66ch;
+    margin-top: 8px;
+    color: var(--text-muted);
+  }
+
+  /* ---------- format ---------- */
+
+  .format {
+    background:
+      radial-gradient(60% 60% at 100% 0%, rgb(41 64 138 / 0.3), transparent 70%),
+      var(--navy-900);
+  }
+
+  .format-grid {
+    display: grid;
+    gap: 48px;
+  }
+
+  /* The table stands alone: keep it at a readable width instead of stretching across the page. */
+  .format-grid > div {
+    max-width: 760px;
+  }
+
+  .table-wrap {
+    margin-top: 22px;
+    padding: 6px 4px;
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  caption {
+    padding: 10px 14px 6px;
+    text-align: left;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid rgb(255 255 255 / 0.08);
+  }
+
+  tbody tr:last-child th,
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  thead th {
+    color: var(--gold-300);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  tbody th {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.4rem;
+  }
+
+  td {
+    font-weight: 700;
+  }
+
+  .note {
+    margin-top: 14px;
+    color: var(--text-muted);
+  }
+
+  /* ---------- coins ---------- */
+
+  .coins {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .coins-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .coins-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, var(--navy-900) 0%, rgb(5 9 25 / 0.82) 25%, rgb(5 9 25 / 0.88) 75%, var(--navy-950) 100%);
+  }
+
+  .coin-grid {
+    display: grid;
+    gap: 14px;
+    margin: 30px 0 0;
+  }
+
+  .coin {
+    padding: 18px 18px 20px;
+  }
+
+  .coin-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .coin-dot {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff4c9, #ffc94a 45%, #c47610 100%);
+    box-shadow: inset 0 0 0 2px rgb(138 82 12 / 0.6), 0 0 10px rgb(255 201 74 / 0.4);
+  }
+
+  .coin p {
+    margin-top: 8px;
+    color: var(--text-muted);
+  }
+
+  /* ---------- safety + needs ---------- */
+
+  .safety {
+    background: var(--navy-950);
+  }
+
+  .safety-grid {
+    display: grid;
+    gap: 48px;
+  }
+
+  .safe-list {
+    display: grid;
+    gap: 18px;
+    margin: 26px 0 0;
+  }
+
+  .safe-list li {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .safe-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    background: var(--panel-bg);
+    color: var(--gold-300);
+  }
+
+  .safe-title {
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+
+  .safe-list p {
+    margin-top: 2px;
+    color: var(--text-muted);
+  }
+
+  .needs {
+    display: grid;
+    gap: 12px;
+    margin: 26px 0 0;
+  }
+
+  .needs li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .needs :global(svg) {
+    flex: none;
+    margin-top: 4px;
+    color: var(--green);
+  }
+
+  /* ---------- CTA ---------- */
+
+  .cta-band {
+    padding-block: clamp(32px, 5vw, 56px) clamp(48px, 7vw, 88px);
+    background: var(--navy-950);
+  }
+
+  .cta {
+    display: grid;
+    gap: 18px;
+    padding: 24px 22px;
+  }
+
+  .cta-title {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+  }
+
+  .cta p {
+    margin-top: 8px;
+    color: var(--text-muted);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  @media (min-width: 700px) {
+    .coin-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cta {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      padding: 28px 32px;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .steps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 34px 48px;
+    }
+
+    .steps::before {
+      display: none;
+    }
+
+    .safety-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 64px;
+      align-items: start;
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .coin-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>

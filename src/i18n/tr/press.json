@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Moba Manager Basın Kiti: Logolar, Ekran Görüntüleri, Bilgiler",
+    "description": "HanX Games'in Moba Manager: Espor Menajeri basın kiti: bilgi formu, çıkış tarihleri, tanıtım metinleri, özellikler, logolar, ekran görüntüleri ve görseller.",
+    "heading": "Basın kiti",
+    "genre": ["E-spor menajerliği", "Spor yönetimi", "Strateji", "Simülasyon"]
+  },
+  "hero": {
+    "eyebrow": "Basın ve içerik üreticileri",
+    "title": "{game} basın kiti",
+    "intro": [
+      "{gameFull} hakkında yazı yazmak ya da video yapmak için ihtiyacın olan her şey: temel bilgiler, hazır kullanabileceğin tanıtım metinleri, bir özellik listesi ve indirebileceğin logolar, ekran görüntüleri ve görseller."
+    ]
+  },
+  "toc": {
+    "label": "Bu kitte"
+  },
+  "facts": {
+    "title": "Bilgi formu",
+    "rows": {
+      "name": { "label": "Ad", "value": "{gameFull}" },
+      "developer": { "label": "Geliştirici", "value": "{developer}" },
+      "genre": { "label": "Tür", "value": "E-spor menajerlik oyunu: MOBA takım yönetimi, strateji ve simülasyon" },
+      "platforms": { "label": "Platformlar", "value": "iOS (App Store) ve Android (Google Play), yatay modda oynanır" },
+      "released": { "label": "Çıkış tarihleri", "value": "Android: {android} · iOS: {ios}" },
+      "version": { "label": "Güncel sürüm", "value": "Android {android} · iOS {ios} ({date})" },
+      "price": { "label": "Fiyat modeli", "value": "Reklamlarla ücretsiz. İsteğe bağlı, tek seferlik bir PRO satın alımı reklamları kaldırır. Gacha yok, kasa açma yok." },
+      "languages": { "label": "Diller", "value": "{languages}: Türkçe, İngilizce, Endonezce, Brezilya Portekizcesi, İspanyolca, Vietnamca, Almanca ve Fransızca. Maç spikerinin sesi Türkçe ve İngilizce." },
+      "modes": { "label": "Modlar", "value": "Kariyer (internetsiz oynanabilir), Online Lig ve Senaryolar" },
+      "stores": { "label": "Mağaza bağlantıları", "appStore": "App Store (uygulama kimliği {appleId})", "googlePlay": "Google Play (paket {androidPackage})" },
+      "website": { "label": "Web sitesi" },
+      "contact": { "label": "Basın iletişimi" }
+    }
+  },
+  "descriptions": {
+    "title": "Tanıtım metinleri",
+    "intro": "İki metinden birini olduğu gibi kullanabilirsin. İkisi de kısaltılabilir, ama lütfen ilk anışta tam adı koru.",
+    "shortLabel": "Kısa metin (yaklaşık 50 sözcük)",
+    "short": "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir e-spor menajerlik oyunudur. Profesyonel bir MOBA takımına koçluk yaparsın: kadroyu kurar, seçim ve yasaklama draftını kazanır ve kararları verirsin; ardından her 5v5 maçı 3D olarak canlı yayın gibi izlersin. Oynaması ücretsizdir.",
+    "longLabel": "Uzun metin (yaklaşık 150 sözcük)",
+    "long": [
+      "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir e-spor menajerlik oyunudur. Profesyonel bir MOBA takımının koçusun: kadroyu kurar, seçim ve yasaklama draftını yönetir, oyun planını belirler ve maç sırasında taktik kartları, bir duruş ve bir mola konuşmasıyla kararları verirsin. Ardından her 5v5 maç 3D olarak canlı yayın gibi oynanır. Şampiyonları asla sen oynamazsın.",
+      "Bir yıl {seasonsPerYear} mevsimden oluşur, Kış Dönemi'nden Zenith Championship'e kadar; dünyada {regions} bölgede {clubs} kulüp var. {champions} şampiyon arasından draft edersin, transferler için pazarlık eder, oyuncularını çalıştırır, bir akademi büyütür ve yönetimi yanında tutarsın. Ayrı bir mod olan Online Lig'de diğer menajerlere karşı koçluk yaparsın. Tüm kariyer internetsiz oynanır. {game} reklamlarla ücretsiz oynanır, isteğe bağlı, tek seferlik bir PRO satın alımı reklamları kaldırır; gacha yok, kasa açma yok."
+    ]
+  },
+  "features": {
+    "title": "Öne çıkan özellikler",
+    "items": [
+      "{roles} rolün her birinde {championsPerRole} olmak üzere {champions} şampiyon; {flexChampions} esnek şampiyon iki rolde oynayabilir.",
+      "Her maçtan önce seçim ve yasaklama draftı: takım başına {bansDefault} yasak, seçenek olarak {bansOption}; şampiyon kartlarında karşı hamleler ve kombolar gösterilir.",
+      "Maçtan önce: dört oyun planı, bir oyun tarzı, oyuncu talimatları ve Koridor Önceliği.",
+      "Maç sırasında: bekleme süreli taktik kartları, duruş, odak çağrıları ve bir mola konuşması.",
+      "Yayın gibi gösterilen 3D maçlar: yönetmen kamerası, ağır çekim, spiker anlatımı, kazanma şansı çubuğu ve canlı mini harita.",
+      "{viewingModes} izleme biçimi: Tam Maç, Geniş Özet, Önemli Anlar ya da Hızlı Sonuç.",
+      "{seasonsPerYear} mevsimlik bir yıl: Kış Dönemi, Continental Cup, Yaz Dönemi ve 16 takımlı Zenith Championship.",
+      "{regions} bölgede {clubs} kulüp; yükselme, küme düşme ve play-off'larla.",
+      "Pazarlıklı transferler, serbest kalma bedelleri, satıştan pay, ön anlaşmalar ve son gün; yurt dışında gözlem; genç oyuncular için akademi.",
+      "Yönetim hedefleri, basın toplantıları, oyun içi bir sosyal uygulama ve yıl sonu Ödül Gecesi.",
+      "Online Lig: arkadaşlarınla lig kur ya da her gün açılan Resmî Lig'e katıl; maçlar her akşam sunucuda oynanır.",
+      "Zorluk seviyeleri, Sıfırdan Başla ve hazır başlangıçlı {scenarios} Senaryo.",
+      "İnternetsiz kariyer, bulut kaydı ve {languages} arayüz dili."
+    ]
+  },
+  "downloads": {
+    "title": "Logolar, ekran görüntüleri ve görseller",
+    "intro": "Tam boyutlu dosyayı indirmek için bir görsele dokun.",
+    "download": "İndir",
+    "logos": {
+      "title": "Logolar",
+      "wordmark": "Oyun logosu",
+      "wordmarkAlt": "{gameFull} logosu",
+      "icon": "Uygulama simgesi",
+      "iconAlt": "{game} uygulama simgesi",
+      "hanxWhite": "{developer} logosu, beyaz",
+      "hanxWhiteAlt": "Beyaz {developer} logosu",
+      "hanxBlack": "{developer} logosu, siyah",
+      "hanxBlackAlt": "Siyah {developer} logosu",
+      "transparent": "şeffaf"
+    },
+    "screens": {
+      "title": "Ekran görüntüleri",
+      "labels": {
+        "fight": "Maç",
+        "drawer": "Menajer kararları",
+        "draft": "Draft",
+        "plan": "Oyun planı",
+        "hub": "Karargâh",
+        "social": "Sosyal uygulama",
+        "trophy": "Kupa",
+        "moment": "Önemli an"
+      },
+      "items": {
+        "fight": "Skor çubuğu, kazanma şansı çubuğu, canlı mini harita ve spiker satırıyla 3D bir 5v5 maç",
+        "drawer": "Maç sırasında menajer kararları: duruş, sekiz taktik kartı ve mola",
+        "draft": "Seçim ve yasaklama draftı: iki takım role göre, ustalık yıldızlı şampiyon ızgarası ve yasaklar",
+        "plan": "Maç öncesi Plan adımı: dört oyun planı, oyun tarzı ve oyuncu talimatları",
+        "hub": "Maçlar arasındaki Karargâh ekranı: sıradaki maç, lig durumu, yönetim güveni, takım morali ve bütçe",
+        "social": "Oyun içi sosyal uygulama: taraftar nabzı, bir rakip koçun gönderisi ve menajerin yanıt seçenekleri",
+        "trophy": "Apex League'i kazandıktan sonra bir kupa kutlaması",
+        "moment": "Önemli Anlar modunda bir maç: ALEV ALDI bandı, skor tablosu ve canlı mini harita"
+      }
+    },
+    "art": {
+      "title": "Ana görseller",
+      "alt": "{name}, {title}: {game} oyunundan şampiyon tanıtım görseli"
+    }
+  },
+  "usage": {
+    "title": "Bu materyalleri kullanma",
+    "text": [
+      "Basın ve içerik üreticileri, bu sayfadaki tanıtım metinlerini, logoları, ekran görüntülerini ve görselleri {game} hakkında yazı, inceleme, video ve yayınlarda kullanabilir.",
+      "Burada olmayan bir şeye, örneğin daha fazla ekran görüntüsüne, başka dilde bir görsele ya da bir röportaja mı ihtiyacın var? [{email}](email) adresine yaz."
+    ]
+  },
+  "contact": {
+    "title": "İletişim",
+    "text": "Basın, içerik üreticileri ve ortaklar: [{email}](email).",
+    "follow": "Takip et: {developer}"
+  }
+}

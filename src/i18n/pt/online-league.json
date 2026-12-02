@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Liga Online: dispute contra managers reais | {game}",
+    "description": "Na Liga Online do {gameFull}, crie uma liga com amigos ou entre na Liga Oficial diária, dê as instruções e leia o relatório da partida.",
+    "heading": "Liga Online"
+  },
+  "hero": {
+    "eyebrow": "Modo online",
+    "title": "Liga Online",
+    "intro": [
+      "A Liga Online é o modo online do {gameFull}. Você comanda um clube contra managers reais em uma liga de 8 ou 10 clubes. As partidas são jogadas no servidor toda noite: você prepara o time, dá as suas instruções e lê o relatório da partida.",
+      "Ela é separada da sua carreira. Você recebe um clube novo para cada liga, e nada da sua carreira, nem mesmo o PRO, vem junto."
+    ],
+    "chips": ["Grátis para entrar", "8 ou 10 clubes", "Partidas toda noite", "Sem chat"],
+    "imageAlt": "Arte do jogo da arena do Zenith, iluminada para uma partida"
+  },
+  "how": {
+    "title": "Como funciona uma liga",
+    "steps": [
+      {
+        "title": "Crie uma liga ou entre em uma",
+        "text": [
+          "Crie uma liga com amigos: escolha o nome, as regras e o horário das partidas e compartilhe o código de convite de seis caracteres. Os amigos entram com o código, e a IA comanda os clubes vazios, então a liga pode começar antes de lotar.",
+          "Ou entre na Liga Oficial. Em cada uma das três regiões (Europa, Ásia e Américas), uma nova começa toda noite, em um horário que o jogo mostra no seu fuso horário: grátis, aberta a todos, com 8 clubes em 9 dias."
+        ]
+      },
+      {
+        "title": "Escolha o formato",
+        "text": [
+          "Uma liga de amigos tem 8 ou 10 clubes e joga em turno único ou em turno e returno. Os quatro primeiros vão às semifinais, depois à final. Os horários das partidas aparecem no fuso horário de cada manager."
+        ]
+      },
+      {
+        "title": "Dê as suas instruções",
+        "text": [
+          "Antes de cada rodada, você define suas instruções em cinco passos: estudar o rival, escolher os cinco titulares, preencher a lista de bans e a lista de picks do draft, escolher o plano de jogo e, se quiser, mandar o time para um bootcamp.",
+          "As instruções podem ser mudadas até 10 minutos antes da partida. Se você não der instruções novas, valem as últimas; se não houver nenhuma, seu técnico prepara o time como a IA."
+        ]
+      },
+      {
+        "title": "O servidor joga a partida",
+        "text": [
+          "No horário da liga, o servidor joga todas as partidas, com você online ou não. O draft acontece passo a passo, a partir das instruções dos dois managers, e o resultado vem da força do elenco, da maestria de campeão, dos counters e combos do draft, do plano de jogo e do entrosamento do time."
+        ]
+      },
+      {
+        "title": "Leia o relatório da partida",
+        "text": [
+          "Na próxima vez que você abrir o jogo, o relatório mostra o resultado, sua chance de vitória pré-jogo e quantos pontos cada fator somou: o draft, o elenco rota por rota, a maestria, o plano e o entrosamento."
+        ]
+      },
+      {
+        "title": "Entre as rodadas",
+        "text": [
+          "Treine seus jogadores, jogue scrims contra clubes da sua liga (eles não contam na classificação), evolua sua equipe e compre e venda jogadores com os outros managers. O mercado fecha 10 minutos antes de cada partida. O campeão da liga leva um troféu para a sua sala de troféus."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Duração das ligas",
+    "caption": "Quantos dias leva uma liga de amigos, com semifinais e final",
+    "clubs": "Clubes",
+    "single": "Turno único",
+    "double": "Turno e returno",
+    "days": "{n} dias",
+    "official": "A Liga Oficial sempre tem 8 clubes e turno único: 9 dias."
+  },
+  "coins": {
+    "title": "Como funcionam as fichas",
+    "intro": "As fichas são a moeda própria da Liga Online. Elas ficam na sua conta online; sua carreira e o PRO não têm efeito sobre elas.",
+    "items": [
+      {
+        "title": "Para começar",
+        "text": "Vincule sua conta e você ganha um presente inicial de fichas, uma vez por conta. Sua primeira liga é grátis com uma conta vinculada, a Liga Oficial é sempre grátis, e criar mais ligas custa fichas."
+      },
+      {
+        "title": "Ganhando fichas",
+        "text": "Convide amigos: quando um amigo vincula a conta e dá instruções em três dias diferentes, vocês dois ganham fichas. Você também pode assistir a um anúncio opcional por fichas algumas vezes por dia e dar instruções em pelo menos dois dias diferentes de uma Liga Oficial para ganhar uma recompensa de colocação."
+      },
+      {
+        "title": "Gastando fichas",
+        "text": "As fichas pagam taxas de transferência e reforços opcionais: um bootcamp que eleva seu time por uma partida, portões fechados que impedem o analista do rival de ler seus planos naquele dia, scrims extras e pular o tempo de treino. Bootcamps e portões fechados têm um limite por liga."
+      },
+      {
+        "title": "Ligas justas",
+        "text": "Ao criar uma liga, você pode desativar qualquer reforço para todos que estão nela. A configuração trava quando a liga começa."
+      },
+      {
+        "title": "Comprando fichas",
+        "text": "Os pacotes de fichas ficam à venda na loja do jogo. Comprá-los é opcional."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Segurança",
+    "items": [
+      { "title": "Sem chat", "text": "Não há chat na Liga Online, então os managers não podem trocar mensagens." },
+      { "title": "Filtro de nomes", "text": "Um filtro bloqueia nomes ofensivos." },
+      { "title": "Denunciar", "text": "Denuncie um manager ou uma liga pelo jogo. As denúncias são analisadas." },
+      { "title": "Bloquear", "text": "Bloqueie qualquer manager. O nome dele e os nomes das ligas que ele criou ficam ocultos no seu dispositivo; para desfazer, vá em Perfil > Bloqueados." }
+    ]
+  },
+  "needs": {
+    "title": "O que você precisa",
+    "items": [
+      "Uma conexão com a internet. A carreira roda offline; a Liga Online, não.",
+      "Uma versão atualizada do jogo.",
+      "Um perfil online com o nome de manager que os rivais vão ver.",
+      "Recomendado: vincule o jogo ao Google Play Games no Android ou ao Game Center no iOS. A vinculação traz o presente inicial e mantém suas ligas e fichas em um celular novo ou depois de reinstalar.",
+      "Opcional: as notificações de partida lembram você de dar instruções antes da partida e avisam sobre resultados e propostas de transferência. Você pode desativá-las nas Configurações a qualquer momento."
+    ]
+  },
+  "cta": {
+    "title": "Comece sua primeira liga",
+    "text": "O {game} é grátis no iOS e no Android. Crie uma liga com amigos ou entre na Liga Oficial de hoje à noite."
+  },
+  "more": {
+    "features": "Todos os recursos",
+    "champions": "Os {champions} campeões"
+  }
+}

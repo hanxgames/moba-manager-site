@@ -1,0 +1,105 @@
+---
+/**
+ * Everything in <head>: title, description, canonical, hreflang, Open Graph / Twitter, icons, manifest, smart app
+ * banner, fonts and the page's JSON-LD graph. Used by BaseLayout on every page.
+ */
+import { Font, getImage } from 'astro:assets';
+import { BRAND, GAME, fullName } from '~/config/site';
+import { LANG_META, type Lang } from '~/i18n';
+import { alternates, pageAbsoluteUrl, type PageKey, type Params } from '~/i18n/routes';
+import { gameImage, ogImagePath } from '~/lib/game';
+import { organizationNode, serializeGraph, breadcrumbNode, type Crumb, type JsonLdNode } from '~/lib/schema';
+import { absoluteUrl, withBase } from '~/lib/url';
+
+interface Props {
+  lang: Lang;
+  /** Registry key of the page; omit for pages outside the registry (404). */
+  page?: PageKey;
+  params?: Params;
+  title: string;
+  description: string;
+  /** Extra JSON-LD nodes (Organization is always added). */
+  jsonLd?: JsonLdNode[];
+  /** Breadcrumb trail including the current page; omit on the home page. */
+  breadcrumbs?: Crumb[];
+  noindex?: boolean;
+}
+
+const { lang, page, params = {}, title, description, jsonLd = [], breadcrumbs, noindex = false } = Astro.props;
+
+/**
+ * Search engines cut descriptions at roughly 155-160 characters. Longer ones (champion pages take theirs from game
+ * text, translations run longer than English) are cut at the last word that fits, so nothing ends mid-word.
+ */
+function clip(text: string, max = 158): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  const stop = Math.max(cut.lastIndexOf('. ') + 1, 0);
+  if (stop > max * 0.6) return cut.slice(0, stop).trim();
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:.]+$/, '') + '…';
+}
+const metaDescription = clip(description);
+
+const canonical = page ? pageAbsoluteUrl(page, lang, params) : undefined;
+const alts = page ? alternates(page, params) : [];
+
+const ogPath = ogImagePath(lang);
+const ogImage = ogPath ? absoluteUrl(ogPath) : undefined;
+const ogAlternateLocales = alts
+  .filter((a) => a.lang !== 'x-default' && a.lang !== lang)
+  .map((a) => LANG_META[a.lang as Lang].ogLocale);
+
+const icon = gameImage('brand/icon.png');
+const favicon = icon ? await getImage({ src: icon, width: 48, height: 48, format: 'png', quality: 90 }) : undefined;
+const touchIcon = icon ? await getImage({ src: icon, width: 180, height: 180, format: 'png', quality: 90 }) : undefined;
+
+const graph: JsonLdNode[] = [await organizationNode(), ...jsonLd];
+if (breadcrumbs?.length) graph.push(breadcrumbNode(breadcrumbs));
+
+// Turn on the JS-only styles before first paint. Content never depends on it (see .reveal-armed in global.css).
+const jsFlag = "document.documentElement.classList.replace('no-js','js')";
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>{title}</title>
+<meta name="description" content={metaDescription} />
+{noindex && <meta name="robots" content="noindex" />}
+{canonical && <link rel="canonical" href={canonical} />}
+{alts.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+
+<script is:inline set:html={jsFlag} />
+
+<Font cssVariable="--font-display" preload={[{ weight: '900', style: 'italic', subset: 'latin' }]} />
+<Font cssVariable="--font-text" preload={[{ weight: '400', style: 'normal', subset: 'latin' }]} />
+
+<meta name="theme-color" content={BRAND.themeColor} />
+<meta name="color-scheme" content="dark" />
+{favicon && <link rel="icon" type="image/png" sizes="48x48" href={favicon.src} />}
+{touchIcon && <link rel="apple-touch-icon" href={touchIcon.src} />}
+<link rel="manifest" href={withBase('manifest.webmanifest')} />
+<meta name="apple-itunes-app" content={`app-id=${GAME.appleAppId}`} />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={GAME.name} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+{canonical && <meta property="og:url" content={canonical} />}
+<meta property="og:locale" content={LANG_META[lang].ogLocale} />
+{ogAlternateLocales.map((l) => <meta property="og:locale:alternate" content={l} />)}
+{
+  ogImage && (
+    <>
+      <meta property="og:image" content={ogImage} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={fullName(lang)} />
+    </>
+  )
+}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+{ogImage && <meta name="twitter:image" content={ogImage} />}
+
+<script type="application/ld+json" is:inline set:html={serializeGraph(graph)} />

@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "How to Play Moba Manager: A Beginner's Guide",
+    "description": "Your first season in Moba Manager: Esports Coach, step by step: start a career, set up the squad, win the draft, make the calls on match day and plan the year.",
+    "heading": "Beginner's guide"
+  },
+  "hero": {
+    "eyebrow": "Beginner's guide",
+    "title": "How to play {game}: a beginner's guide",
+    "intro": [
+      "This guide walks you through your first season in {gameFull}, in the order you meet things in the game: signing your first contract, getting to know the squad, preparing for a match, the draft, match day, the weeks between matches and the shape of the year.",
+      "You never control a champion. You are the coach: you choose the players, the champions and the plan, and you make the calls while the match plays out in 3D. Everything below is about those decisions."
+    ]
+  },
+  "toc": {
+    "label": "In this guide"
+  },
+  "tipLabel": "Coach's tip",
+  "sections": {
+    "start": {
+      "title": "Start your career",
+      "paragraphs": [
+        "A new career opens with the Manager Journey, five steps that end with your first press conference."
+      ],
+      "steps": [
+        "Create your manager: a name, a portrait, a background such as Former Pro or Data Analyst that sets your starting reputation, and a coaching philosophy. Each philosophy matches one game plan, and playing your own plan gives your team +1% performance.",
+        "See which clubs are interested in you. Depending on your reputation, each club is marked Offer made, Open to talks or Tough talks.",
+        "Pass the board interview. The president asks three questions (four at a tough club) and a satisfaction meter has to reach the club's threshold. The goal you promise becomes your season goal if it is more ambitious than the board's.",
+        "Agree the contract. The board offers three packages: money for signings straight away, a patient board that gives you time, or investment in the facilities.",
+        "Sign at the signing ceremony, then face the press for the first time."
+      ],
+      "more": [
+        "You can take over a club in the Apex League, the top division, or in the Rising League, the second division, where the budget is small and the goal is promotion. With PRO you can also create your own club with its own name, tag and crest.",
+        "When you start, the Career Rules window sets the difficulty: Standard, Hard or Brutal. Every difference is listed there with its numbers, and you can change the difficulty for the next year in Settings > Career. With a Rising League club you can also choose Start from Scratch: the squad is rebuilt around six young players, cash is tight, every facility starts at level 1 and the first year has no goal."
+      ],
+      "tip": "In a new career, the assistant coach's strip on the Home page walks you through your first week in four steps: pick a sponsor, set the training focus, choose a game plan and meet the squad."
+    },
+    "squad": {
+      "title": "Your squad and the five roles",
+      "paragraphs": [
+        "A team plays with five players, one in each role: Top, Jungle, Mid, ADC (the bot-lane marksman) and Support. Set your starting five on the Squad page. A player used outside their role loses 3 points on every attribute, so fill each role with a specialist."
+      ],
+      "list": [
+        "Rating is a player's level today; potential is the ceiling they can grow to. Young players grow toward their potential. With age, mechanics start to fade, and after 30 a player may retire.",
+        "There are six attributes: Mechanics, Decisions, Teamwork, Composure, Aggression and Map Awareness. Aggression is a style, so higher is not always better.",
+        "Morale rises with wins and playing time and falls with defeats and time on the bench. A player with low morale plays worse.",
+        "Matches and training cost energy. Below 40 energy a player gets weaker and more likely to be injured; rest and the Gaming House restore it.",
+        "Chemistry grows while the same five play together. Changing the lineup often lowers it, and new signings start with low chemistry.",
+        "Each player has a mastery level from 1 to 5 stars on every champion of their role, and mastery makes a difference in matches.",
+        "At most 2 players from foreign regions can be in your starting five."
+      ],
+      "tip": "Keep a settled starting five while chemistry builds, and rotate only when energy or injuries force you to."
+    },
+    "prepare": {
+      "title": "Prepare for a match",
+      "paragraphs": [
+        "Tap PREPARE MATCH on the Home page when your squad, tactics and training are set. A matchday has four steps: Rival, Draft, Plan and Watch.",
+        "Rival shows scouting notes on the opponent. With the Analysis Room at level 3 you also see the rival's game plan before the match. Go in with the counter plan your analyst suggests and your team gets +3% performance.",
+        "On the Plan step you choose one of four game plans and a play style:"
+      ],
+      "list": [
+        "**Early Pressure**: jungle invades and frequent ganks. Build an early lead and end the game fast.",
+        "**Objective Control**: Aurora and Vesper come first. Group up before objectives and control the area.",
+        "**Late-Game Scaling**: farm safely, avoid needless fights and power up for the late game.",
+        "**Bot Lane Focus**: the jungler and mid feed the bot lane, and the ADC carries."
+      ],
+      "more": [
+        "The play style runs from Cautious through Balanced to Aggressive. Plan fit shows how well your champions suit the plan: early-game champions shine with Early Pressure, late-game champions with Late-Game Scaling.",
+        "You can also give each player an instruction (Free, Aggressive, Cautious, Push the Lane or Roam), choose their second summoner spell, and set Lane Priority to send the team's help to the top, mid or bot lane. Lane Priority can be changed during the match as well."
+      ],
+      "imageAlt": "The Plan step before a match: the four game plans, the play style from Cautious to Aggressive, plan fit and player instructions"
+    },
+    "draft": {
+      "title": "Win the draft",
+      "paragraphs": [
+        "Every match starts with a pick-and-ban draft. Teams ban first, then pick in turns, and each team takes one champion for each role. {game} has {champions} champions, {championsPerRole} for each role."
+      ],
+      "list": [
+        "**Bans**: each team bans {bansDefault} champions by default. Choose {bansOption} bans (3 + 2) in Settings > Matches and each team bans two more after the first six picks.",
+        "Ban the rival's strongest champion and pick the ones your players have mastered: the stars on the champion cards show their mastery.",
+        "**Flex picks**: {flexChampions} champions can play two roles. You choose the role, you can swap their slot until the draft ends, and the rival cannot be sure which lane they will play.",
+        "**Combos and counters**: markers in the draft show picks that work well together and tools that break a rival's strength. Tap a marker to see why.",
+        "The rival manager drafts in response to your picks.",
+        "**The meta**: a patch arrives at the start of each split and makes some champions stronger and some weaker. The Champions page shows the patch notes and the meta ranking."
+      ],
+      "tip": "Not sure what a champion does? Tap the champion on the Champions page, then WATCH: the Practice Arena shows their abilities live.",
+      "imageAlt": "The draft in Moba Manager: both teams' players by role, the champion grid with mastery stars and meta arrows, and three bans per team"
+    },
+    "matchDay": {
+      "title": "Match day: make the calls",
+      "paragraphs": [
+        "Choose how much of the match to watch. You can switch while it plays, and set the default in Settings:"
+      ],
+      "list": [
+        "**Full Match**: the whole match as a broadcast, about 11 to 13 minutes.",
+        "**Extended Highlights**: the important stretches, about 6 minutes.",
+        "**Key Moments**: only the biggest moments, about 4 minutes.",
+        "**Instant Result**: the result in about 20 seconds. Your assistant coach plays the cards for you."
+      ],
+      "more": [
+        "During the match, open the MANAGER button. There you set the stance (Cautious, Balanced or Aggressive) and play tactic cards, each with its own cooldown: Go for Aurora, Hunt Vesper, Siege, All-Out Attack, Defend & Wait, Back to Base, Invade and Objective Trade. Aurora, the Dawn Phoenix, gives lasting power; Vesper, the Dusk Serpent, gives a temporary boon. When a card ends, the game tells you whether it worked.",
+        "Tap a player's card to change their instruction, or tap an enemy's card to call a focus target: your team goes after that champion first in fights. When the coach has a suggestion, a blue TIP lights up on the MANAGER button; tap it and the card is ready.",
+        "You get one timeout per match, with three talks to choose from:"
+      ],
+      "timeouts": [
+        "**Calm Down**: tilt cleared, morale +15; the players play more cautiously.",
+        "**Apply Pressure**: morale +10, and more appetite for fights and trades.",
+        "**Focus**: morale +10 and +4% performance for 60 seconds."
+      ],
+      "after": [
+        "If you play no cards, your team simply follows your game plan, but the rival manager does play cards. After the match you see the MVP, the stats and a report on your manager decisions, and after some matches you face a press conference.",
+        "A league match is a single game. Cup, Zenith and playoff ties are mostly best-of-three or best-of-five series. With the Pro format in Settings > Matches, league matches become best-of-three and the biggest matches go up to best-of-seven."
+      ],
+      "tip": "When the game marks one of your players as TILTED, the Calm Down timeout clears it.",
+      "imageAlt": "Manager decisions during a match: the stance from Cautious to Aggressive, eight tactic cards and the timeout button"
+    },
+    "between": {
+      "title": "Between matches",
+      "paragraphs": [
+        "The weeks between matches are where seasons are won. Before each matchday, set your squad, tactics and training. The Inbox collects offers, player requests and news from sponsors and the board; some need your decision."
+      ],
+      "groups": [
+        {
+          "title": "Training",
+          "items": [
+            "Pick the week's focus: one attribute, Champion Mastery or Rest. Players grow in that area; Rest gives no growth but restores energy and morale.",
+            "Set the intensity to Light, Normal or Hard. Harder training means faster growth and a bigger energy drain, and it lowers the morale of players who are not professional.",
+            "Play one scrim a week from the Training page. The result is instant; it can build chemistry and mastery, but it costs energy."
+          ]
+        },
+        {
+          "title": "Transfers and scouting",
+          "items": [
+            "Signings happen in two windows. A deal agreed outside a window becomes a pre-agreement, and the player joins when the window opens.",
+            "An offer opens the negotiation table: present your offer, or tap PERSUADE and stop the needle in the green zone. If the table runs out of patience, the other side walks away.",
+            "The board sets a weekly wage budget every year, and signings and renewals cannot go over it. Release clauses lower a player's wage demand; when you sell, you can trade part of the fee for a share of the next sale.",
+            "Send scouts from Transfers > SCOUTING; the first region sweep is free. Signing a player from abroad needs a full scouting report.",
+            "A player whose contract runs out leaves at the end of the year. Keep the players you want with RENEW CONTRACT on their card.",
+            "Rival clubs watch your in-form players: first come rumours on the in-game social app, then bids during a window."
+          ]
+        },
+        {
+          "title": "Academy and club",
+          "items": [
+            "The Academy brings young players at the end of every year; the higher its level, the more and better they are. PROMOTE the ready ones to the first team from the Squad page.",
+            "Upgrade the Training Facility, Analysis Room, Gaming House and Academy from the Club page. Every level also raises upkeep.",
+            "At the start of each year two sponsors write to you: the Safe sponsor pays a fixed sum every week, the Performance sponsor pays less but adds a bonus for every win.",
+            "Players can be injured in matches. REST a lightly injured player or PLAY them at a lower rating; the Medical Team in the Gaming House lowers the risk.",
+            "Results raise or lower board confidence. If it stays below the sacking line shown on the Club page, you are fired at the end of the year, though smaller clubs may come with offers."
+          ]
+        }
+      ],
+      "tip": "You cannot sign anyone while the club's cash is in the red, so watch the weekly flow on Club > Finances before deadline day.",
+      "imageAlt": "The club hub between matches: the next fixture, standing, board confidence, team morale, budget and the club's menus"
+    },
+    "calendar": {
+      "title": "The season calendar",
+      "paragraphs": [
+        "A year in {game} has {seasonsPerYear} seasons, with up to 26 matchdays for your club. The world has {clubs} clubs in {regions} regions: your home region has the Apex League and the Rising League with 8 clubs each, and each of the four foreign regions runs its own league."
+      ],
+      "seasons": [
+        {
+          "name": "Winter Split",
+          "text": "A league of 7 rounds in which every club meets every other once. The leader after round 7 is the Winter champion. The first transfer window runs from the off-season into the first Winter rounds."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "In spring, a 16-team knockout cup with the Apex League clubs and the top two of each foreign region's league. The second transfer window opens."
+        },
+        {
+          "name": "Summer Split",
+          "text": "Another 7 rounds, then playoffs for the top four: semi-finals and a final. The playoff winner is the champion of the year. The window closes after the first Summer rounds."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "In autumn, the world championship: 16 teams from all five regions in four groups of four, then quarter-finals (best of three), semi-finals and the final (best of five)."
+        }
+      ],
+      "more": [
+        "Promotion and relegation are decided once a year on the combined table of both splits. In the Apex League, 8th place goes down and 7th plays a relegation playoff; in the Rising League, the winner goes up and 2nd plays the playoff. Three Apex League teams (four if one of them won the Continental Cup) go to the Zenith Championship.",
+        "At the end of the year, the Awards Night names the Season MVP, the Rookie of the Year, the Coach of the Year and the Team of the Season. Then comes the off-season: renew contracts, make transfers, invest in facilities and tap START NEW SEASON. After Winter and at the end of the year, other clubs may offer you a job.",
+        "Win the Zenith Championship and the world reacts: with Summit Pressure on, rival coaches prepare for the plan you use most and big clubs chase your stars. After your first Zenith title you can also start a new career under an oath. Legend Goals keep going after the trophies, and Manager Legacy keeps your badges and title across careers."
+      ],
+      "trophyAlt": {
+        "split": "Apex League trophy",
+        "cup": "Continental Cup trophy",
+        "zenith": "Zenith Championship trophy",
+        "awards": "Awards Night trophy"
+      }
+    }
+  },
+  "next": {
+    "title": "Keep going",
+    "text": "The game has its own Game Guide too: tap the \"?\" button at the top right of the HQ for short notes on every system.",
+    "links": {
+      "faq": "Frequently asked questions",
+      "champions": "Meet the champions",
+      "features": "All features",
+      "onlineLeague": "How the Online League works"
+    }
+  }
+}

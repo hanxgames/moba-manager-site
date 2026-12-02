@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Cách chơi Moba Manager: hướng dẫn cho người mới",
+    "description": "Mùa giải đầu tiên trong Moba Manager: Quản Lý Esports từng bước: bắt đầu sự nghiệp, lập đội hình, cấm chọn, ra quyết định ngày đấu và lên kế hoạch cả năm.",
+    "heading": "Hướng dẫn cho người mới"
+  },
+  "hero": {
+    "eyebrow": "Hướng dẫn cho người mới",
+    "title": "Cách chơi {game}: hướng dẫn cho người mới",
+    "intro": [
+      "Hướng dẫn này đưa bạn đi qua mùa giải đầu tiên trong {gameFull}, theo thứ tự bạn gặp mọi thứ trong game: ký hợp đồng đầu tiên, làm quen đội hình, chuẩn bị cho một trận, cấm chọn, ngày thi đấu, những tuần giữa các trận và nhịp của cả năm.",
+      "Bạn không bao giờ điều khiển tướng. Bạn là HLV: bạn chọn tuyển thủ, tướng và lối chơi, rồi đưa ra quyết định trong khi trận đấu diễn ra bằng đồ họa 3D. Mọi nội dung dưới đây đều xoay quanh những quyết định đó."
+    ]
+  },
+  "toc": {
+    "label": "Trong hướng dẫn này"
+  },
+  "tipLabel": "Mẹo của HLV",
+  "sections": {
+    "start": {
+      "title": "Bắt đầu sự nghiệp",
+      "paragraphs": [
+        "Một sự nghiệp mới mở đầu bằng Hành trình Quản lý, năm bước kết thúc bằng buổi họp báo đầu tiên của bạn."
+      ],
+      "steps": [
+        "Tạo quản lý của bạn: tên, ảnh chân dung, một xuất thân như Cựu Tuyển Thủ hoặc Phân Tích Dữ Liệu quyết định danh tiếng ban đầu, và một triết lý huấn luyện. Mỗi triết lý ứng với một lối chơi, và chơi đúng lối chơi của mình giúp đội bạn +1% hiệu suất.",
+        "Xem CLB nào quan tâm đến bạn. Tùy danh tiếng của bạn, mỗi CLB được gắn nhãn Có đề nghị, Sẵn sàng trao đổi hoặc Phỏng vấn khó.",
+        "Vượt qua buổi phỏng vấn với ban lãnh đạo. Chủ tịch đặt ba câu hỏi (bốn câu ở một CLB khó tính) và thanh độ hài lòng phải đạt ngưỡng của CLB. Mục tiêu bạn hứa sẽ trở thành mục tiêu mùa giải của bạn nếu nó tham vọng hơn mục tiêu của ban lãnh đạo.",
+        "Thống nhất hợp đồng. Ban lãnh đạo đưa ra ba gói: tiền để ký người ngay lập tức, một ban lãnh đạo kiên nhẫn cho bạn thời gian, hoặc khoản đầu tư vào cơ sở vật chất.",
+        "Ký tại lễ ký hợp đồng, rồi lần đầu đối mặt với báo chí."
+      ],
+      "more": [
+        "Bạn có thể tiếp quản một CLB ở Apex League, giải hạng nhất, hoặc ở Rising League, giải hạng hai, nơi ngân sách nhỏ và mục tiêu là thăng hạng. Với PRO, bạn còn có thể tạo CLB riêng với tên, viết tắt và huy hiệu của mình.",
+        "Khi bắt đầu, cửa sổ Luật Sự nghiệp đặt độ khó: Tiêu chuẩn, Khó hoặc Tàn khốc. Mọi khác biệt đều được liệt kê ở đó kèm số liệu, và bạn có thể đổi độ khó cho năm tiếp theo trong Cài đặt > Sự nghiệp. Với một CLB Rising League, bạn còn có thể chọn Bắt đầu từ con số 0: đội hình được xây lại quanh sáu tuyển thủ trẻ, tiền rất eo hẹp, mọi cơ sở bắt đầu ở cấp 1 và năm đầu tiên không có mục tiêu."
+      ],
+      "tip": "Ở sự nghiệp mới, thanh trợ lý HLV ở Trang chủ dẫn bạn qua tuần đầu tiên trong bốn bước: chọn nhà tài trợ, đặt trọng tâm luyện tập, chọn lối chơi và làm quen đội hình."
+    },
+    "squad": {
+      "title": "Đội hình và năm vị trí",
+      "paragraphs": [
+        "Một đội thi đấu với năm tuyển thủ, mỗi người một vị trí: Đường trên, Đi rừng, Đường giữa, Xạ thủ (ADC, xạ thủ đường dưới) và Hỗ trợ. Hãy đặt đội hình chính của bạn ở trang Đội hình. Một tuyển thủ chơi trái vị trí sẽ mất 3 điểm ở mọi chỉ số, vì vậy hãy dùng một chuyên gia cho từng vị trí."
+      ],
+      "list": [
+        "Sức mạnh là trình độ hiện tại của tuyển thủ; tiềm năng là mức trần mà họ có thể đạt. Tuyển thủ trẻ phát triển dần về phía tiềm năng. Theo tuổi tác, thao tác bắt đầu giảm, và sau 30 tuổi một tuyển thủ có thể giải nghệ.",
+        "Có sáu chỉ số: Thao tác, Quyết sách, Phối hợp, Bản lĩnh, Máu chiến và Đọc bản đồ. Máu chiến là một phong cách, nên cao hơn chưa chắc đã tốt hơn.",
+        "Tinh thần tăng khi thắng và được ra sân, giảm khi thua và ngồi dự bị. Tuyển thủ tinh thần thấp sẽ chơi kém hơn.",
+        "Trận đấu và luyện tập tốn thể lực. Dưới 40 thể lực, tuyển thủ yếu đi và dễ chấn thương hơn; nghỉ ngơi và Gaming House giúp hồi phục.",
+        "Độ ăn ý tăng khi cùng một năm người thi đấu với nhau. Thay đổi đội hình liên tục thường làm giảm độ ăn ý, và tuyển thủ mới ký bắt đầu với độ ăn ý thấp.",
+        "Mỗi tuyển thủ có mức thông thạo từ 1 đến 5 sao ở mọi tướng thuộc vị trí của họ, và độ thông thạo tạo ra khác biệt trong trận.",
+        "Đội hình chính có tối đa 2 tuyển thủ từ khu vực nước ngoài."
+      ],
+      "tip": "Hãy giữ một đội hình chính ổn định trong lúc độ ăn ý được xây dựng, và chỉ luân chuyển khi thể lực hoặc chấn thương buộc bạn phải làm vậy."
+    },
+    "prepare": {
+      "title": "Chuẩn bị cho một trận",
+      "paragraphs": [
+        "Bấm CHUẨN BỊ TRẬN ở Trang chủ khi đội hình, chiến thuật và luyện tập đã sẵn sàng. Một ngày đấu có bốn bước: Đối thủ, Cấm chọn, Lối chơi và Xem.",
+        "Bước Đối thủ hiển thị ghi chú tuyển trạch về đối phương. Khi Phòng phân tích đạt cấp 3, bạn còn thấy lối chơi của đối thủ trước trận. Hãy vào trận với lối chơi khắc chế mà nhà phân tích gợi ý và đội của bạn nhận +3% hiệu suất.",
+        "Ở bước Lối chơi, bạn chọn một trong bốn lối chơi và một lối đánh:"
+      ],
+      "list": [
+        "**Áp lực sớm**: người đi rừng xâm lăng và gank thường xuyên. Xây lợi thế sớm và kết thúc game nhanh.",
+        "**Kiểm soát mục tiêu**: Aurora và Vesper được ưu tiên. Tập hợp trước các mục tiêu và kiểm soát khu vực.",
+        "**Mạnh dần về cuối game**: farm an toàn, tránh giao tranh không cần thiết và tích lũy sức mạnh cho cuối game.",
+        "**Tập trung đường dưới**: người đi rừng và đường giữa hỗ trợ đường dưới, còn xạ thủ gánh đội."
+      ],
+      "more": [
+        "Lối đánh chạy từ Thận trọng qua Cân bằng đến Tấn công. Độ hợp lối chơi cho thấy các tướng của bạn hợp với lối chơi đến đâu: tướng đầu game tỏa sáng với Áp lực sớm, tướng cuối game với Mạnh dần về cuối game.",
+        "Bạn cũng có thể giao cho mỗi tuyển thủ một chỉ đạo (Tự do, Tấn công, Thận trọng, Đẩy đường hoặc Roam), chọn phép bổ trợ thứ hai của họ, và đặt Ưu tiên đường để điều sự hỗ trợ của đội về đường trên, đường giữa hoặc đường dưới. Ưu tiên đường cũng có thể đổi ngay trong trận."
+      ],
+      "imageAlt": "Bước Lối chơi trước một trận: bốn lối chơi, lối đánh từ Thận trọng đến Tấn công, độ hợp lối chơi và chỉ đạo cho tuyển thủ"
+    },
+    "draft": {
+      "title": "Thắng ở khâu cấm chọn",
+      "paragraphs": [
+        "Mỗi trận đều bắt đầu bằng phần cấm chọn. Các đội cấm trước, rồi lần lượt chọn, và mỗi đội lấy một tướng cho mỗi vị trí. {game} có {champions} tướng, mỗi vị trí {championsPerRole} tướng."
+      ],
+      "list": [
+        "**Cấm**: mỗi đội mặc định cấm {bansDefault} tướng. Chọn {bansOption} lượt cấm (3 + 2) trong Cài đặt > Trận, và mỗi đội sẽ cấm thêm hai tướng sau sáu lượt chọn đầu tiên.",
+        "Hãy cấm tướng mạnh nhất của đối thủ và chọn những tướng mà tuyển thủ của bạn đã thông thạo: số sao trên thẻ tướng cho biết độ thông thạo.",
+        "**Chọn tướng đa năng**: {flexChampions} tướng có thể đánh hai vị trí. Bạn chọn vị trí, có thể đổi ô của họ cho đến khi phần cấm chọn kết thúc, và đối thủ không thể chắc họ sẽ đánh đường nào.",
+        "**Combo và khắc chế**: các dấu hiệu trong phần cấm chọn cho thấy những lượt chọn phối hợp tốt với nhau và những công cụ phá vỡ điểm mạnh của đối thủ. Chạm vào một dấu hiệu để xem lý do.",
+        "Quản lý đối thủ cấm chọn đáp trả theo lựa chọn của bạn.",
+        "**Meta**: một bản patch xuất hiện vào đầu mỗi split, làm một số tướng mạnh hơn và một số yếu đi. Trang Tướng hiển thị ghi chú patch và bảng xếp hạng meta."
+      ],
+      "tip": "Không chắc một tướng làm được gì? Hãy chạm vào tướng đó ở trang Tướng, rồi bấm XEM: Sân tập cho thấy trực tiếp kỹ năng của họ.",
+      "imageAlt": "Phần cấm chọn trong Moba Manager: tuyển thủ của cả hai đội theo vị trí, lưới tướng với sao thông thạo và mũi tên meta, và ba lượt cấm mỗi đội"
+    },
+    "matchDay": {
+      "title": "Ngày thi đấu: đưa ra quyết định",
+      "paragraphs": [
+        "Hãy chọn xem bao nhiêu phần của trận đấu. Bạn có thể chuyển đổi trong lúc trận diễn ra, và đặt chế độ mặc định trong Cài đặt:"
+      ],
+      "list": [
+        "**Toàn trận**: cả trận đấu như một buổi phát sóng, khoảng 11 đến 13 phút.",
+        "**Highlight dài**: những đoạn quan trọng, khoảng 6 phút.",
+        "**Khoảnh khắc chính**: chỉ những khoảnh khắc lớn nhất, khoảng 4 phút.",
+        "**Kết quả nhanh**: kết quả trong khoảng 20 giây. Trợ lý HLV tung các thẻ thay bạn."
+      ],
+      "more": [
+        "Trong trận, hãy mở nút QUẢN LÝ. Ở đó bạn đặt thế trận (Thận trọng, Cân bằng hoặc Tấn công) và tung các thẻ chiến thuật, mỗi thẻ có hồi chiêu riêng: Lấy Aurora, Săn Vesper, Công trụ, Tổng tấn công, Thủ & Chờ, Về nhà, Xâm lăng rừng và Đổi mục tiêu. Aurora (Phượng Hoàng Bình Minh) mang lại sức mạnh lâu dài; Vesper (Mãng Xà Hoàng Hôn) mang lại một lợi thế tạm thời. Khi một thẻ kết thúc, game cho bạn biết nó có hiệu quả hay không.",
+        "Chạm vào thẻ của một tuyển thủ để đổi chỉ đạo của họ, hoặc chạm vào thẻ của một tuyển thủ địch để chỉ định mục tiêu tập trung: đội bạn sẽ nhắm vào tướng đó trước trong các trận giao tranh. Khi HLV có gợi ý, một chữ MẸO màu xanh sáng lên trên nút QUẢN LÝ; chạm vào đó và thẻ đã sẵn sàng.",
+        "Mỗi trận bạn có một lần Hội ý, với ba bài nói chuyện để chọn:"
+      ],
+      "timeouts": [
+        "**Bình tĩnh**: hết tilt, tinh thần +15; các tuyển thủ chơi thận trọng hơn.",
+        "**Gây áp lực**: tinh thần +10, và hăng hái giao tranh và đổi máu hơn.",
+        "**Tập trung**: tinh thần +10 và +4% hiệu suất trong 60 giây."
+      ],
+      "after": [
+        "Nếu bạn không tung thẻ nào, đội của bạn chỉ đơn giản làm theo lối chơi đã chọn, nhưng quản lý đối thủ thì có tung thẻ. Sau trận, bạn thấy MVP, các chỉ số và một báo cáo về các quyết định của bạn, và sau một số trận bạn phải đối mặt với một buổi họp báo.",
+        "Một trận giải đấu chỉ có một ván. Các cặp đấu cúp, Zenith và playoffs phần lớn là loạt Bo3 hoặc Bo5. Với thể thức Chuyên nghiệp trong Cài đặt > Trận, các trận giải đấu trở thành Bo3 và những trận lớn nhất lên tới Bo7."
+      ],
+      "tip": "Khi game đánh dấu một tuyển thủ của bạn đang TILT, lần Hội ý Bình tĩnh sẽ giúp họ hết tilt.",
+      "imageAlt": "Các quyết định của quản lý trong một trận: thế trận từ Thận trọng đến Tấn công, tám thẻ chiến thuật và nút Hội ý"
+    },
+    "between": {
+      "title": "Giữa các trận",
+      "paragraphs": [
+        "Những tuần giữa các trận là nơi các mùa giải được định đoạt. Trước mỗi ngày đấu, hãy sắp xếp đội hình, chiến thuật và luyện tập. Hộp thư gom các lời đề nghị, yêu cầu của tuyển thủ và tin từ nhà tài trợ và ban lãnh đạo; một số cần bạn quyết định."
+      ],
+      "groups": [
+        {
+          "title": "Luyện tập",
+          "items": [
+            "Chọn trọng tâm của tuần: một chỉ số, Thông thạo tướng hoặc Nghỉ ngơi. Tuyển thủ tiến bộ ở mảng đó; Nghỉ ngơi không giúp tiến bộ nhưng hồi phục thể lực và tinh thần.",
+            "Đặt cường độ ở mức Nhẹ, Vừa hoặc Nặng. Luyện tập nặng hơn nghĩa là tiến bộ nhanh hơn và hao thể lực nhiều hơn, và làm giảm tinh thần của những tuyển thủ thiếu chuyên nghiệp.",
+            "Đánh một trận scrim mỗi tuần từ trang Luyện tập. Kết quả có ngay; có thể tăng độ ăn ý và độ thông thạo, nhưng tốn thể lực."
+          ]
+        },
+        {
+          "title": "Chuyển nhượng và tuyển trạch",
+          "items": [
+            "Việc ký hợp đồng diễn ra trong hai kỳ chuyển nhượng. Một thỏa thuận chốt ngoài kỳ chuyển nhượng sẽ thành thỏa thuận sơ bộ, và tuyển thủ gia nhập khi kỳ chuyển nhượng mở.",
+            "Một lời đề nghị mở ra bàn đàm phán: đưa ra đề nghị của bạn, hoặc bấm THUYẾT PHỤC và dừng kim ở vùng xanh. Nếu bàn đàm phán hết kiên nhẫn, phía bên kia sẽ bỏ đi.",
+            "Ban lãnh đạo đặt ngân sách lương hằng tuần mỗi năm, và việc ký mới cùng gia hạn không được vượt quá. Phí giải phóng làm giảm mức lương mà tuyển thủ đòi; khi bán, bạn có thể đổi một phần phí lấy một phần chia từ lần bán tiếp theo.",
+            "Cử tuyển trạch viên từ Chuyển nhượng > TUYỂN TRẠCH; lượt quét khu vực đầu tiên miễn phí. Ký một tuyển thủ từ nước ngoài cần có báo cáo tuyển trạch đầy đủ.",
+            "Một tuyển thủ hết hợp đồng sẽ rời đi vào cuối năm. Hãy giữ lại những người bạn muốn bằng GIA HẠN HỢP ĐỒNG trên thẻ của họ.",
+            "Các CLB đối thủ để mắt đến những tuyển thủ đang có phong độ cao của bạn: trước tiên là tin đồn trên ứng dụng mạng xã hội trong game, rồi đến các lời đề nghị trong kỳ chuyển nhượng."
+          ]
+        },
+        {
+          "title": "Học viện và CLB",
+          "items": [
+            "Học viện đưa về các tuyển thủ trẻ vào cuối mỗi năm; cấp càng cao thì càng nhiều người và càng tài năng. CHO LÊN ĐỘI MỘT những người đã sẵn sàng từ trang Đội hình.",
+            "Nâng cấp Khu luyện tập, Phòng phân tích, Gaming House và Học viện từ trang CLB. Mỗi cấp cũng làm tăng chi phí bảo trì.",
+            "Đầu mỗi năm có hai nhà tài trợ gửi thư cho bạn: nhà tài trợ An toàn trả một khoản cố định mỗi tuần, nhà tài trợ Hiệu suất trả ít hơn nhưng thưởng thêm cho mỗi trận thắng.",
+            "Tuyển thủ có thể bị chấn thương trong trận. Hãy cho một tuyển thủ chấn thương nhẹ NGHỈ NGƠI hoặc cho họ THI ĐẤU với sức mạnh giảm; Đội Y tế trong Gaming House giúp giảm rủi ro.",
+            "Kết quả làm tăng hoặc giảm niềm tin của ban lãnh đạo. Nếu niềm tin nằm dưới ngưỡng sa thải ghi ở trang CLB, bạn sẽ bị sa thải vào cuối năm, dù các CLB nhỏ hơn có thể tìm đến với lời mời."
+          ]
+        }
+      ],
+      "tip": "Bạn không thể ký ai khi quỹ của CLB đang âm, vì vậy hãy theo dõi dòng tiền hằng tuần ở CLB > Tài chính trước ngày cuối.",
+      "imageAlt": "Trụ sở CLB giữa các trận: lịch đấu kế tiếp, thứ hạng, niềm tin của ban lãnh đạo, tinh thần đội, ngân sách và các menu của CLB"
+    },
+    "calendar": {
+      "title": "Lịch mùa giải",
+      "paragraphs": [
+        "Một năm trong {game} có {seasonsPerYear} mùa, với tối đa 26 ngày đấu cho CLB của bạn. Thế giới có {clubs} CLB ở {regions} khu vực: khu vực của bạn có Apex League và Rising League, mỗi giải 8 CLB, và mỗi khu vực trong bốn khu vực nước ngoài có một giải riêng."
+      ],
+      "seasons": [
+        {
+          "name": "Split Mùa Đông",
+          "text": "Một giải 7 vòng, trong đó mỗi CLB gặp mọi CLB khác một lần. Đội dẫn đầu sau vòng 7 là nhà vô địch Mùa Đông. Kỳ chuyển nhượng đầu tiên kéo dài từ giai đoạn nghỉ giữa mùa đến những vòng đầu của Mùa Đông."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "Vào mùa xuân, một giải cúp loại trực tiếp 16 đội gồm các CLB Apex League và hai đội đứng đầu giải của mỗi khu vực nước ngoài. Kỳ chuyển nhượng thứ hai mở ra."
+        },
+        {
+          "name": "Split Mùa Hè",
+          "text": "Thêm 7 vòng nữa, rồi playoffs cho top bốn: bán kết và chung kết. Đội thắng playoffs là nhà vô địch của năm. Kỳ chuyển nhượng đóng sau những vòng đầu của Mùa Hè."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "Vào mùa thu, giải vô địch thế giới: 16 đội từ cả năm khu vực chia thành bốn bảng bốn đội, rồi đến tứ kết (Bo3), bán kết và chung kết (Bo5)."
+        }
+      ],
+      "more": [
+        "Thăng hạng và xuống hạng được quyết định mỗi năm một lần dựa trên bảng xếp hạng gộp của cả hai split. Ở Apex League, hạng 8 xuống hạng và hạng 7 đánh playoffs xuống hạng; ở Rising League, đội vô địch lên hạng và hạng 2 đánh playoffs. Ba đội Apex League (bốn đội nếu một trong số họ vô địch Continental Cup) dự Zenith Championship.",
+        "Cuối năm, Đêm Trao Giải công bố MVP mùa giải, Tân binh của năm, HLV của năm và Đội hình mùa giải. Sau đó là giai đoạn nghỉ giữa mùa: gia hạn hợp đồng, chuyển nhượng, đầu tư vào cơ sở vật chất và bấm BẮT ĐẦU MÙA GIẢI MỚI. Sau Mùa Đông và vào cuối năm, các CLB khác có thể mời bạn về làm việc.",
+        "Vô địch Zenith Championship và thế giới sẽ phản ứng: khi Áp Lực Đỉnh Cao bật, các HLV đối thủ chuẩn bị chống lại lối chơi bạn dùng nhiều nhất và các CLB lớn săn đuổi ngôi sao của bạn. Sau chức vô địch Zenith đầu tiên, bạn cũng có thể bắt đầu một sự nghiệp mới với một lời thề. Mục tiêu Huyền thoại tiếp tục sau các chiếc cúp, và Di sản Quản lý giữ huy hiệu và danh hiệu của bạn qua các sự nghiệp."
+      ],
+      "trophyAlt": {
+        "split": "Cúp Apex League",
+        "cup": "Cúp Continental Cup",
+        "zenith": "Cúp Zenith Championship",
+        "awards": "Cúp Đêm Trao Giải"
+      }
+    }
+  },
+  "next": {
+    "title": "Tiếp tục khám phá",
+    "text": "Game còn có Hướng dẫn game riêng: bấm nút \"?\" ở góc trên bên phải Trụ sở để xem ghi chú ngắn về mọi hệ thống.",
+    "links": {
+      "faq": "Câu hỏi thường gặp",
+      "champions": "Gặp gỡ các tướng",
+      "features": "Tất cả tính năng",
+      "onlineLeague": "Giải Online hoạt động thế nào"
+    }
+  }
+}

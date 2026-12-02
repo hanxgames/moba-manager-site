@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Moba Manager: Coach de Esports | Juego de Mánager de Esports",
+    "description": "Moba Manager: Coach de Esports es un juego de mánager de esports gratis para iOS y Android de HanX Games: arma tu equipo MOBA y gana el draft.",
+    "gameDescription": "{gameFull} es un juego de mánager de esports MOBA. Eres el entrenador de un equipo profesional: armas el plantel, ganas el draft y tomas las decisiones, y después ves cada partida 5v5 en 3D como una transmisión en vivo. Nunca controlas a un campeón.",
+    "genre": ["Mánager de esports", "Gestión deportiva", "Estrategia", "Simulación"]
+  },
+  "hero": {
+    "eyebrow": "Juego de mánager de esports MOBA",
+    "titleStart": "Dirige tu propio",
+    "titleAccent": "equipo de esports MOBA",
+    "sentence": "Arma el plantel, gana el draft y toma las decisiones; después mira cada partida 5v5 en 3D como una transmisión en vivo.",
+    "chips": {
+      "free": "Gratis para jugar",
+      "platforms": "iOS y Android",
+      "modes": "Carrera y Liga Online",
+      "languages": "{languages} idiomas"
+    },
+    "phoneLabel": "Pantallas del juego",
+    "screens": {
+      "fight": "Una partida 5v5 en 3D de Moba Manager, con la barra de marcador, la barra de probabilidad de ganar y el minimapa en vivo",
+      "draft": "La pantalla del draft de picks y bans, con los picks y los bans de ambos equipos",
+      "hub": "La sede del club entre partidas, con la próxima partida y los menús del club",
+      "plan": "La pantalla de tácticas previa a la partida, donde eliges el plan de juego y la postura"
+    },
+    "cards": {
+      "morale": "Moral del equipo",
+      "moraleValue": "Alta",
+      "winChance": "Probabilidad de ganar",
+      "winChanceValue": "64%",
+      "yourPick": "Tu pick"
+    }
+  },
+  "ticker": {
+    "label": "Última hora",
+    "items": [
+      "La Liga Online ya está disponible: crea una liga con amigos o únete a la Liga oficial diaria",
+      "The Masquerade suma cinco campeones flex y Draft 2.0",
+      "Ya son {champions} campeones, {championsPerRole} por cada rol",
+      "Prioridad de Línea: manda a tu equipo a la línea superior, central o inferior",
+      "Campo de Pruebas: mira en vivo las habilidades, los counters y los combos de cualquier campeón",
+      "Novedad de la 2.1.1: envía comentarios al desarrollador desde Ajustes y lee la respuesta en el juego",
+      "Reglas de Carrera: juega en Estándar, Difícil o Brutal, o elige Empezar de Cero en la Rising League",
+      "Presión de la Cima: gana la Apex League o el Zenith y los entrenadores rivales empiezan a prepararse para tu plan favorito"
+    ]
+  },
+  "about": {
+    "title": "¿Qué es Moba Manager?",
+    "paragraphs": [
+      "{gameFull} es un juego de mánager de esports para iOS y Android, creado por {developer}. Eres el entrenador de un equipo profesional de MOBA: armas el plantel, diriges el draft, defines la táctica y tomas las decisiones durante la partida. Después, cada partida 5v5 se desarrolla en 3D como una transmisión en vivo.",
+      "Nunca controlas a un campeón. No hay puntería ni juego de reflejos: el resultado depende de tus decisiones antes y durante la partida, como en los juegos de mánager de fútbol. Un año tiene {seasonsPerYear} estaciones, desde el Split Invierno hasta el Zenith Championship. El mundo tiene {clubs} clubes en {regions} regiones, y toda la carrera se puede jugar sin internet.",
+      "{game} es para fans de los MOBA que disfrutan más la estrategia y la gestión de equipos que la mecánica. Es gratis con anuncios, y una compra única opcional de PRO los elimina. No hay gacha ni cajas de botín."
+    ],
+    "factsTitle": "Datos del juego",
+    "facts": {
+      "genre": { "label": "Género", "value": "Juego de mánager de esports: gestión de equipos MOBA, estrategia y simulación" },
+      "platforms": { "label": "Plataformas", "value": "iOS (App Store) y Android (Google Play), se juega en horizontal" },
+      "price": { "label": "Precio", "value": "Gratis con anuncios; una compra única opcional de PRO los elimina" },
+      "modes": { "label": "Modos", "value": "Carrera, Liga Online y Escenarios" },
+      "languages": { "label": "Idiomas", "value": "{languages} idiomas: inglés, turco, indonesio, portugués de Brasil, español, vietnamita, alemán y francés" },
+      "developer": { "label": "Desarrollador", "value": "{developer}" },
+      "released": { "label": "Primer lanzamiento", "value": "Android: {android} · iOS: {ios}" },
+      "offline": { "label": "Juego sin internet", "value": "Sí, toda la carrera. La Liga Online, la copia en nube, los anuncios y las compras necesitan conexión." }
+    }
+  },
+  "features": {
+    "eyebrow": "Cómo se juega",
+    "title": "Un juego de mánager de esports donde cada decisión es tuya",
+    "intro": "Cinco partes del trabajo, desde el draft hasta la Liga Online. Tú entrenas; los jugadores juegan.",
+    "more": "Más sobre esto",
+    "rows": {
+      "draft": {
+        "title": "Draft con bans",
+        "text": [
+          "Cada partida empieza con un draft de picks y bans. Cada equipo banea {bansDefault} campeones por defecto, o {bansOption} si lo activas en Ajustes.",
+          "En Draft 2.0, los campeones flex pueden jugar dos roles, las cartas de campeón muestran counters y combos, y el mánager rival hace su draft en respuesta a tus picks."
+        ],
+        "imageAlt": "La pantalla del draft de Moba Manager: picks, bans y el grupo de campeones",
+        "cards": {
+          "bans": "Bans",
+          "banned": "Baneado",
+          "counter": "Counter pick",
+          "counterValue": "Fuerte contra su mid"
+        }
+      },
+      "tactics": {
+        "title": "Define la táctica",
+        "text": [
+          "Antes de la partida eliges un plan de juego (Presión Inicial, Control de Objetivos, Escalado en Late Game o Foco en Línea Inferior) y defines una postura, de Cauteloso a Agresivo.",
+          "Durante la partida juegas cartas tácticas como Ir por Aurora, Cazar a Vesper o Ataque Total, marcas objetivos prioritarios, usas la Prioridad de Línea y das una charla en el tiempo muerto."
+        ],
+        "imageAlt": "Decisiones del mánager durante una partida de Moba Manager: cartas tácticas como Aurora, Vesper y Asedio, la postura y el tiempo muerto",
+        "cards": {
+          "plan": "Plan de juego",
+          "plans": ["Presión Inicial", "Control de Objetivos", "Escalado en Late Game", "Foco en Línea Inferior"],
+          "stance": "Postura",
+          "stances": ["Cauteloso", "Balanceado", "Agresivo"]
+        }
+      },
+      "broadcast": {
+        "title": "Míralo como una transmisión",
+        "text": [
+          "Las partidas se juegan en 3D con una cámara de director, cámara lenta, un narrador en inglés o turco, una barra de probabilidad de ganar y un minimapa en vivo.",
+          "Elige cuánto quieres ver: Partida completa, Resumen extendido, Jugadas clave o Resultado inmediato."
+        ],
+        "imageAlt": "Una partida de Moba Manager en curso: campeones peleando en 3D con la interfaz de transmisión",
+        "cards": {
+          "winChance": "Probabilidad de ganar",
+          "dawn": "Alba",
+          "night": "Noche",
+          "mode": "Modo de visualización",
+          "modes": ["Partida completa", "Resumen extendido", "Jugadas clave", "Resultado inmediato"]
+        }
+      },
+      "transfers": {
+        "title": "Mueve el mercado de pases",
+        "text": [
+          "Negocia sueldos, cláusulas de rescisión y partes de reventa, acuerda precontratos y cierra tus tratos antes del último día de cada mercado de pases, todo dentro de un presupuesto de sueldos.",
+          "Busca talento en el extranjero con tus scouts, forma promesas en la Academia y vigila a los clubes rivales que van por tus estrellas."
+        ],
+        "imageAlt": "La sede del club en Moba Manager: próxima partida, posición en la tabla, confianza de la directiva, moral del equipo, presupuesto y el menú de Transferencias",
+        "cards": {
+          "window": "Mercado de pases",
+          "deadline": "Último día",
+          "precontract": "Precontrato",
+          "foreign": "Jugadores extranjeros entre los titulares",
+          "foreignValue": "Hasta 2"
+        }
+      },
+      "online": {
+        "title": "Sube en la Liga Online",
+        "text": [
+          "La Liga Online funciona aparte de tu carrera. Crea una liga con amigos usando un código de invitación, o únete a la Liga oficial que abre todos los días.",
+          "Las ligas tienen 8 o 10 clubes y terminan con una semifinal y una final. Las partidas se juegan en el servidor cada noche: das tus instrucciones antes y lees el análisis después."
+        ],
+        "imageAlt": "Una arena de torneo, arte del juego de Moba Manager",
+        "cards": {
+          "invite": "Código de invitación",
+          "inviteValue": "Compártelo con tus amigos",
+          "tonight": "Próxima jornada",
+          "tonightValue": "Se juega esta noche"
+        }
+      }
+    }
+  },
+  "watch": {
+    "eyebrow": "Día de partida",
+    "title": "Mira una partida",
+    "intro": "Seis momentos de una misma partida de Moba Manager, en orden. Las partidas las juega el motor 3D del juego a partir de tu draft y tus decisiones.",
+    "live": "En vivo",
+    "dawn": "Alba",
+    "night": "Noche",
+    "frameAlt": "Momento {n} de 6 de una partida de Moba Manager",
+    "caster": "Narrador",
+    "casterLines": [
+      "Los dos equipos ya salieron de la base. El draft está hecho; ahora el plan tiene que funcionar.",
+      "Primera escaramuza en el río. Ninguno de los dos quiere ceder la ventaja inicial.",
+      "El jungla se mueve hacia la línea central. Es el gank que pidió el entrenador.",
+      "Aurora está disponible. Quien se lleve al Fénix del Alba consigue una ventaja duradera.",
+      "Teamfight en la torre. La barra de probabilidad de ganar cambia con cada enfriamiento.",
+      "El núcleo está abierto. Un último empuje decide la partida."
+    ],
+    "play": "Ver el tráiler",
+    "playLabel": "Ver el tráiler de {game} en YouTube",
+    "consent": "Se reproduce desde YouTube. Al cargar el video, te conectas a YouTube."
+  },
+  "career": {
+    "eyebrow": "Tu carrera",
+    "title": "Del primer contrato al trofeo",
+    "intro": "Un año en {game} tiene {seasonsPerYear} estaciones: el Split Invierno, la Continental Cup, el Split Verano y el Zenith Championship.",
+    "steps": [
+      { "title": "Firma tu contrato", "text": "Toma el mando de un club de la Apex League, o elige Empezar de Cero en la Rising League y gánate el ascenso. La directiva fija tus objetivos del año." },
+      { "title": "Elige a tus cinco", "text": "Elige cinco campeones para cinco roles, banea las amenazas y descubre qué planea el mánager rival." },
+      { "title": "Día de partida", "text": "Define el plan de juego, juega tus cartas tácticas en el momento justo y mira cómo se desarrolla la partida en 3D." },
+      { "title": "Mercado de pases", "text": "Negocia, contrata y vende antes del cierre. Los clubes rivales van por tus estrellas, y otros clubes pueden ofrecerte trabajo." },
+      { "title": "Liga Online", "text": "Lleva tu carrera de entrenador al modo online: crea una liga con amigos o únete a la Liga oficial, con partidas todas las noches." },
+      { "title": "Levanta el trofeo", "text": "Gana el Zenith Championship y descubre quién se lleva el MVP y el Entrenador del Año." }
+    ]
+  },
+  "champions": {
+    "eyebrow": "Campeones",
+    "title": "Conoce a los campeones",
+    "intro": "{champions} campeones en {roles} roles, {championsPerRole} por cada uno. {flexChampions} de ellos son campeones flex que pueden jugar dos roles. Cada campeón tiene una pasiva y cuatro habilidades.",
+    "all": "Ver los {champions} campeones",
+    "portraitAlt": "{name}, {title}"
+  },
+  "numbers": {
+    "title": "Moba Manager en cifras",
+    "items": {
+      "champions": "Campeones",
+      "clubs": "Clubes",
+      "regions": "Regiones",
+      "seasons": "Estaciones al año",
+      "languages": "Idiomas"
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué es Moba Manager?",
+        "a": "{gameFull} es un juego de mánager de esports MOBA para iOS y Android de {developer}. Entrenas a un equipo profesional: armas el plantel, haces el draft de campeones, defines la táctica y tomas decisiones, y cada partida 5v5 se desarrolla en 3D como una transmisión. Tú nunca controlas a un campeón."
+      },
+      {
+        "q": "¿Moba Manager es gratis?",
+        "a": "Sí. {game} es gratis de descargar y de jugar, con anuncios. Una compra única opcional de PRO elimina los anuncios y suma extras, como tres espacios de carrera y la creación de tu propio club. PRO no es una suscripción."
+      },
+      {
+        "q": "¿En qué plataformas está Moba Manager?",
+        "a": "{game} está en iPhone y iPad por el App Store, y en Android por Google Play. Es un juego para celular y se juega en horizontal."
+      },
+      {
+        "q": "¿Se puede jugar Moba Manager sin internet?",
+        "a": "Sí. Toda la carrera, desde tu primer contrato hasta el Zenith Championship, se puede jugar sin conexión a internet. Necesitas conexión para la Liga Online, la copia en nube, los anuncios y las compras."
+      },
+      {
+        "q": "¿Moba Manager es pay to win? ¿Tiene gacha o cajas de botín?",
+        "a": "No hay gacha ni cajas de botín. Las compras son opcionales: incluyen PRO, que elimina los anuncios, escenarios extra y paquetes de fichas para la Liga Online. Tu primera Liga Online es gratis con una cuenta vinculada, puedes ganar fichas gratis todos los días y PRO no da ninguna ventaja en la Liga Online."
+      },
+      {
+        "q": "¿En qué idiomas está Moba Manager?",
+        "a": "El juego está disponible en {languages} idiomas: inglés, turco, indonesio, portugués de Brasil, español, vietnamita, alemán y francés. La narración de las partidas tiene voz en inglés o turco."
+      },
+      {
+        "q": "¿Cómo funciona la Liga Online?",
+        "a": "La Liga Online es independiente de tu carrera. Creas una liga con amigos usando un código de invitación, o te unes a la Liga oficial, que abre todos los días. Una liga tiene 8 o 10 clubes y termina con una semifinal y una final. Las partidas se juegan en el servidor cada noche; antes de cada una das tus instrucciones, y después puedes leer un análisis de la partida. No hay chat, y puedes denunciar o bloquear a otros mánagers."
+      },
+      {
+        "q": "¿Es el mismo juego que otros juegos llamados Moba Manager?",
+        "a": "No. {gameFull} es el juego para celular de {developer}, disponible solo en el App Store y Google Play. Otros productos usan un nombre parecido. No los hace {developer} y no tienen ninguna relación con este juego."
+      }
+    ]
+  }
+}

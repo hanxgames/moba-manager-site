@@ -1,0 +1,294 @@
+---
+/**
+ * News: every release from src/data/game/releases.json, newest first, one anchor per release. Notes are shown in
+ * the page's language, or in English (marked lang="en") when that language has none for a release.
+ * Copy: src/i18n/<lang>/news.json.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/content/PageHero.astro';
+import RichText from '~/components/content/RichText.astro';
+import { plainText } from '~/components/content/rich';
+import Icon from '~/components/ui/Icon.astro';
+import '~/components/content/content.css';
+import { GAME } from '~/config/site';
+import { DEFAULT_LANG, LANG_META, fmt, formatDate, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl } from '~/i18n/routes';
+import { releaseData } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('news');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'news');
+const c = strings(lang, 'common');
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('news', lang) },
+];
+
+const heroVars = {
+  android: formatDate(GAME.released.android, lang),
+  ios: formatDate(GAME.released.ios, lang),
+};
+
+const releases = [...(releaseData?.releases ?? [])]
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .map((r) => {
+    const own = r.notes[lang];
+    const notes = own?.length ? own : (r.notes[DEFAULT_LANG] ?? []);
+    const notesLang: Lang = own?.length ? lang : DEFAULT_LANG;
+    // A first line ending in ":" is a heading line ("The big career update:"), not an item.
+    const lead = notes.length > 1 && notes[0].trim().endsWith(':') ? notes[0] : undefined;
+    return {
+      ...r,
+      anchor: `update-${r.id.replace(/\./g, '-')}`,
+      lead,
+      items: lead ? notes.slice(1) : notes,
+      notesLang,
+      fallback: notesLang !== lang,
+    };
+  });
+---
+
+<BaseLayout lang={lang} page="news" title={plainText(t.meta.title)} description={plainText(t.meta.description)} breadcrumbs={crumbs}>
+  <PageHero lang={lang} crumbs={crumbs} eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} vars={heroVars} bg="sunset" />
+
+  <div class="c-body">
+    <div class="container c-article">
+      <section class="how panel" aria-labelledby="how-title">
+        <h2 id="how-title" class="c-h3">{t.how.title}</h2>
+        <ul class="c-list" role="list">
+          {t.how.items.map((p) => <RichText as="li" text={p} lang={lang} />)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="list-title">
+        <h2 id="list-title" class="visually-hidden">{t.listLabel}</h2>
+        <ol class="timeline" role="list">
+          {
+            releases.map((r, i) => (
+              <li class="entry">
+                <article id={r.anchor} class="release panel" aria-labelledby={`${r.anchor}-title`}>
+                  <header class="release-head">
+                    <div class="release-title-row">
+                      <h3 id={`${r.anchor}-title`} class="release-title">
+                        {fmt(t.updateTitle, { version: r.id })}
+                      </h3>
+                      {i === 0 && <span class="latest">{t.latest}</span>}
+                      <a class="c-anchor" href={`#${r.anchor}`} aria-label={t.permalink}>
+                        <Icon name="link" size={18} />
+                      </a>
+                    </div>
+                    <dl class="release-meta">
+                      <div>
+                        <dt>{t.released}</dt>
+                        <dd>
+                          <time datetime={r.date}>{formatDate(r.date, lang)}</time>
+                        </dd>
+                      </div>
+                      <div>
+                        <dt>{t.platforms}</dt>
+                        <dd class="chips">
+                          {r.android && <span class="chip">{fmt(t.android, { version: r.android })}</span>}
+                          {r.ios && <span class="chip">{fmt(t.ios, { version: r.ios })}</span>}
+                        </dd>
+                      </div>
+                    </dl>
+                  </header>
+                  <div class="notes" lang={r.fallback ? LANG_META[r.notesLang].hreflang : undefined}>
+                    {r.lead && <p class="lead">{r.lead}</p>}
+                    <ul class="c-list" role="list">
+                      {r.items.map((line) => (
+                        <li>{line}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  {r.fallback && <p class="fallback">{t.englishOnly}</p>}
+                </article>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .how {
+    display: grid;
+    gap: 12px;
+    padding: 20px 20px 22px;
+  }
+
+  .timeline {
+    position: relative;
+    display: grid;
+    gap: 18px;
+    margin: 0;
+    padding: 0 0 0 22px;
+    list-style: none;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--gold-400), rgb(255 201 74 / 0.12));
+  }
+
+  .entry {
+    position: relative;
+  }
+
+  .entry::before {
+    content: '';
+    position: absolute;
+    left: -22px;
+    top: 26px;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--gold-300);
+    border-radius: 50%;
+    background: var(--navy-950);
+    box-shadow: 0 0 0 4px rgb(5 9 25 / 0.9);
+  }
+
+  .entry:first-child::before {
+    background: var(--gold-gradient);
+  }
+
+  .release {
+    display: grid;
+    gap: 14px;
+    padding: 18px 18px 20px;
+    scroll-margin-top: calc(var(--header-h) + 16px);
+  }
+
+  .release:target {
+    box-shadow:
+      0 0 0 3px rgb(255 201 74 / 0.3),
+      var(--shadow-deep);
+  }
+
+  .release-head {
+    display: grid;
+    gap: 10px;
+  }
+
+  .release-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+  }
+
+  .release-title {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: clamp(1.5rem, 4.4vw, 2rem);
+    line-height: 1;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .latest {
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--gold-gradient);
+    color: var(--ink);
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .release-title-row .c-anchor {
+    margin-left: auto;
+  }
+
+  .release-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    margin: 0;
+  }
+
+  .release-meta div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .release-meta dt {
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .release-meta dd {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .chip {
+    padding: 2px 10px;
+    border: 1px solid rgb(255 201 74 / 0.45);
+    border-radius: 999px;
+    background: rgb(5 9 25 / 0.45);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .notes {
+    display: grid;
+    gap: 10px;
+    max-width: 78ch;
+  }
+
+  .notes .lead {
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .fallback {
+    color: var(--text-dim);
+    font-size: 0.88rem;
+    font-style: italic;
+  }
+
+  @media (min-width: 720px) {
+    .timeline {
+      padding-left: 34px;
+    }
+
+    .timeline::before {
+      left: 10px;
+    }
+
+    .entry::before {
+      left: -31px;
+      top: 28px;
+      width: 16px;
+      height: 16px;
+    }
+
+    .release {
+      padding: 22px 26px 24px;
+    }
+  }
+</style>

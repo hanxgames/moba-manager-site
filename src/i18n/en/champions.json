@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "All {champions} champions by role | {game} champion guide",
+    "description": "All {champions} champions in {gameFull}, grouped by role, with class, power curve, passive and four abilities. You draft them; your players play them.",
+    "heading": "Champions"
+  },
+  "index": {
+    "eyebrow": "Champion guide",
+    "title": "All {champions} champions",
+    "intro": [
+      "Champions in {gameFull} are drafted, not played. You are the coach: before every match you ban the threats and pick five champions for your five players, and your players take them into a 3D 5v5 match. You never control a champion yourself.",
+      "There are {champions} champions, {championsPerRole} for each of the {roles} roles: top, jungle, mid, ADC (the marksman role) and support. Each one has a class, a power curve (strongest early, balanced, or strongest late) and a kit of a passive and four abilities, the last of which is the ultimate.",
+      "{flexChampions} of them are flex champions. A flex champion can be drafted for either of two roles, and in the match plays the role of the player you pick them for. Flex champions are listed under their main role and named again under their second one."
+    ],
+    "filterLabel": "Show champions by role",
+    "allRoles": "All roles",
+    "count": "{count} champions",
+    "alsoPlays": "Flex champions who can also play {role}:",
+    "flex": "Flex",
+    "flexTitle": "Flex: {role} and {role2}",
+    "showing": "Showing {role} champions",
+    "showingAll": "Showing all {champions} champions",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | {game} champion guide",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Champion",
+    "artAlt": "Key art of {name}, {title}",
+    "facts": "Champion facts",
+    "role": "Role",
+    "roles": "Roles",
+    "class": "Class",
+    "curve": "Power curve",
+    "flex": "Flex",
+    "melee": "Melee",
+    "ranged": "Ranged",
+    "attack": "Attack",
+    "abilitiesTitle": "Abilities",
+    "abilitiesIntro": "{name} has a passive and four abilities. Cooldowns are the ones shown on the champion card in the game.",
+    "passive": "Passive",
+    "ultimate": "Ultimate",
+    "keyLabel": "Key",
+    "cooldown": "Cooldown",
+    "seconds": "{n} s",
+    "secondsLong": "{n} seconds",
+    "iconAlt": "{ability} icon",
+    "draftTitle": "{name} in the draft",
+    "draft": {
+      "single": {
+        "melee": "{name} is a melee {class} for the {role} role.",
+        "ranged": "{name} is a ranged {class} for the {role} role."
+      },
+      "flex": {
+        "melee": "{name} is a flex champion: a melee {class} who can be drafted for {role} or {role2}. In the match, {name} plays the role of the player you pick them for.",
+        "ranged": "{name} is a flex champion: a ranged {class} who can be drafted for {role} or {role2}. In the match, {name} plays the role of the player you pick them for."
+      },
+      "curve": {
+        "early": "{name} is strongest early in the match. The Early Pressure game plan rewards early-game champions like {name}; Late-Game Scaling works against them.",
+        "mid": "{name} has a balanced power curve. The Objective Control game plan rewards balanced champions like {name}.",
+        "late": "{name} grows stronger as the match goes on. The Late-Game Scaling game plan rewards late-game champions like {name}; Early Pressure works against them."
+      },
+      "botLane": {
+        "adc": "With the Bot Lane Focus plan, pair {name} with a support whose power curve is also {curve}, or with a balanced support.",
+        "adcBalanced": "With the Bot Lane Focus plan, pair {name} with a balanced support.",
+        "support": "With the Bot Lane Focus plan, pair {name} with an ADC whose power curve is also {curve}.",
+        "supportBalanced": "With the Bot Lane Focus plan, a balanced support like {name} suits any ADC."
+      },
+      "practice": "In the game, open {name} on the Champions page and tap WATCH to see the abilities, counters and combos live in the Practice Arena."
+    },
+    "sameRole": "Other {role} champions",
+    "sameRoleFlex": "flex",
+    "pager": "More champions",
+    "prev": "Previous",
+    "next": "Next",
+    "all": "All {champions} champions",
+    "cta": {
+      "title": "Draft {name} in {game}",
+      "text": "Free on iOS and Android. Pick {name}, set the plan and watch the match play out in 3D."
+    },
+    "model": {
+      "open": "View in 3D",
+      "note": "Loads an interactive 3D model.",
+      "loading": "Loading the 3D model…",
+      "error": "The 3D model could not be loaded. Check your connection and try again.",
+      "close": "Close 3D view",
+      "label": "3D model of {name}",
+      "alt": "3D model of {name}, {title}. Drag to turn it, scroll or pinch to zoom.",
+      "hint": "Drag to turn · scroll or pinch to zoom",
+      "ultimate": "Play the ultimate",
+      "rotate": "Auto-rotate"
+    }
+  }
+}

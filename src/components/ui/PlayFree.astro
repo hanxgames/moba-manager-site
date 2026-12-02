@@ -1,0 +1,27 @@
+---
+/**
+ * The gold "PLAY FREE" button. Without JS it jumps to the download block (#download, part of every page).
+ * With JS (src/scripts/site.ts) iOS and Android visitors get the right store link directly; desktop keeps the jump.
+ */
+import { appStoreUrl, googlePlayUrl } from '~/config/site';
+import { strings, type Lang } from '~/i18n';
+
+interface Props {
+  lang: Lang;
+  placement: string;
+  class?: string;
+}
+
+const { lang, placement, class: className } = Astro.props;
+const t = strings(lang, 'common');
+---
+
+<a
+  class:list={['btn-gold', className]}
+  href="#download"
+  data-play-free
+  data-ios={appStoreUrl(placement)}
+  data-android={googlePlayUrl(placement)}
+>
+  {t.playFree}
+</a>

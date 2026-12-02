@@ -1,0 +1,79 @@
+---
+/**
+ * Visible breadcrumb trail. Takes the same crumbs the page passes to BaseLayout for the BreadcrumbList JSON-LD
+ * (absolute URLs), so the two never disagree. The last crumb is the current page and is not a link.
+ */
+import { strings, type Lang } from '~/i18n';
+import type { Crumb } from '~/lib/schema';
+
+interface Props {
+  lang: Lang;
+  crumbs: Crumb[];
+  class?: string;
+}
+
+const { lang, crumbs, class: className } = Astro.props;
+const t = strings(lang, 'common');
+const items = crumbs.map((c) => ({ name: c.name, href: new URL(c.url).pathname }));
+---
+
+<nav class:list={['crumbs', className]} aria-label={t.breadcrumb.label}>
+  <ol role="list">
+    {
+      items.map((c, i) =>
+        i < items.length - 1 ? (
+          <li>
+            <a href={c.href}>{c.name}</a>
+            <span class="sep" aria-hidden="true">/</span>
+          </li>
+        ) : (
+          <li>
+            <span aria-current="page">{c.name}</span>
+          </li>
+        ),
+      )
+    }
+  </ol>
+</nav>
+
+<style>
+  .crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+  }
+
+  .crumbs li {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+
+  .crumbs a:hover {
+    color: var(--gold-200);
+    text-decoration: underline;
+  }
+
+  .sep {
+    padding-inline: 8px;
+    color: var(--gold-600);
+  }
+
+  [aria-current='page'] {
+    color: var(--gold-300);
+    font-weight: 600;
+  }
+</style>

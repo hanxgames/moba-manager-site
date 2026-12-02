@@ -1,0 +1,58 @@
+{
+  "skipLink": "Pular para o conteúdo",
+  "nav": {
+    "label": "Principal",
+    "menu": "Menu",
+    "home": "Início",
+    "features": "Recursos",
+    "champions": "Campeões",
+    "onlineLeague": "Liga Online",
+    "guide": "Guia",
+    "news": "Notícias",
+    "faq": "FAQ",
+    "compare": "Jogos de manager de esports",
+    "press": "Kit de imprensa"
+  },
+  "wordmarkAlt": "{gameFull}",
+  "homeLink": "Página inicial do {game}",
+  "playFree": "Jogue grátis",
+  "language": {
+    "label": "Idioma",
+    "choose": "Escolha um idioma"
+  },
+  "stores": {
+    "label": "Baixe o {game}",
+    "appStore": "Baixar na App Store",
+    "googlePlay": "Disponível no Google Play"
+  },
+  "download": {
+    "eyebrow": "Grátis no iOS e no Android",
+    "title": "Assuma o posto de técnico",
+    "text": "Baixe o {gameFull}, assine seu primeiro contrato e monte um time que vence o draft. Dá para jogar a carreira inteira offline."
+  },
+  "footer": {
+    "about": "{gameFull} é um jogo de manager de esports de MOBA para iOS e Android, da {developer}.",
+    "game": "Jogo",
+    "learn": "Aprender",
+    "studio": "Estúdio",
+    "contact": "Contato",
+    "privacy": "Política de privacidade",
+    "follow": "Siga",
+    "languages": "Idiomas",
+    "madeBy": "Criado por",
+    "copyright": "© {year} {developer}. Todos os direitos reservados."
+  },
+  "breadcrumb": {
+    "label": "Trilha de navegação",
+    "home": "Início"
+  },
+  "notFound": {
+    "title": "Página não encontrada | {game}",
+    "description": "Esta página não existe. Volte para a página inicial do {gameFull}.",
+    "eyebrow": "404",
+    "heading": "Esta página não está no mapa",
+    "text": "O endereço pode ter mudado, ou a página nunca existiu. Comece de novo pela página inicial.",
+    "home": "Voltar para a página inicial",
+    "otherLanguages": "Página inicial em outros idiomas"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Özellikler: draft, taktik, 3D maçlar ve kariyer | {game}",
+    "description": "{gameFull} oyununda draftı yaparsın, taktiği verirsin, 3D maçları izlersin ve {clubs} kulüplü bir kariyeri yönetirsin. Ücretsiz, gacha yok.",
+    "heading": "Özellikler"
+  },
+  "hero": {
+    "eyebrow": "{game} nasıl oynanır",
+    "title": "{game} özellikleri",
+    "intro": "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir MOBA e-spor menajerlik oyunudur. Profesyonel bir takımın koçusun ve şampiyonları asla kendin oynamazsın. Bu sayfa, draftla başlayıp Ödül Gecesi'yle biten işin tamamını oyundan ekranlar ve görsellerle gözden geçirir.",
+    "toc": "Bu sayfada"
+  },
+  "figureLabel": "Oyundan",
+  "sections": {
+    "draft": {
+      "nav": "Draft",
+      "title": "Draft: yasaklar, esnek seçimler, karşı hamleler ve kombolar",
+      "text": [
+        "Her maç, rakip menajere karşı bir seçim ve yasaklama draftıyla başlar. Her takım varsayılan olarak {bansDefault} şampiyon yasaklar. Ayarlar'dan {bansOption} yasak seçeneğini açarsan yasaklar iki turda gelir: seçimlerden önce üç, ilk altı seçimden sonra iki.",
+        "Draft 2.0 ile iki rolden birine seçilebilen esnek şampiyonlar ve şampiyon kartlarında karşı hamle ile kombo ipuçları geldi. Şampiyonlar bir takım arkadaşının kontrol etkisiyle kombo yapabilir, rakip menajerler de draftı senin seçimlerine göre yapar.",
+        "Oyuncuların da seçimler kadar önemli: bir oyuncunun bir şampiyondaki ustalığı beş yıldıza kadar çıkar ve maçlarda fark yaratır."
+      ],
+      "points": [
+        "{champions} şampiyon, rol başına {championsPerRole}, {flexChampions} tanesi esnek",
+        "Takım başına {bansDefault} yasak ya da iki turda {bansOption}",
+        "Her şampiyon kartında karşı hamle ve kombo ipuçları",
+        "Rakip menajerler draftı senin seçimlerine göre yapar"
+      ],
+      "imageAlt": "Moba Manager'da draft ekranı: iki takımın oyuncuları, şampiyon havuzu, yasaklar ve seçim sayacı",
+      "link": "{champions} şampiyonun hepsini gör"
+    },
+    "tactics": {
+      "nav": "Taktik",
+      "title": "Taktikler ve canlı kararlar",
+      "text": [
+        "Maçtan önce rakibi incelersin, dört oyun planından birini seçersin (Erken Baskı, Hedef Kontrolü, Geç Oyun Ölçekleme ya da Alt Koridor Odağı), oyun tarzını Temkinli'den Dengeli'ye uzanıp Agresif'e kadar ayarlarsın, her oyuncuya ayrı talimat ve sihirdar büyüsü verirsin. Şampiyonlarının güç eğrilerine uyan bir plan performansı en fazla %5 artırır.",
+        "Maç sırasında her biri kendi bekleme süresine sahip taktik kartlarını oynarsın: Aurora'ya Git, Vesper Avı, Kuşatma, Topyekün Saldırı, Savun ve Bekle, Üsse Dön, Ormana Dal ve Hedef Takası. Ayrıca odak hedefi belirleyebilir, koçunun önerisini kabul edebilir ve maç başına bir mola konuşması yapabilirsin.",
+        "Koridor Önceliği takımını üst, orta ya da alt koridora yönlendirir; maç sonu raporu koridor başına baskınları ve kuleleri gösterir."
+      ],
+      "imageAlt": "Maç öncesi plan ekranı: dört oyun planı, oyun tarzı ve her oyuncunun talimatları ile sihirdar büyüleri",
+      "image2Alt": "Maç sırasında menajer kararları: Aurora, Vesper, Kuşatma, Saldırı, Savunma, Toparlan, Ormana Dal ve Takas taktik kartları, oyun tarzı ve mola"
+    },
+    "matches": {
+      "nav": "Maçlar",
+      "title": "3D yayın olarak maçlar, dört izleme biçimi",
+      "text": [
+        "Maçları oyunun 3D motoru, senin draftın ve kararların doğrultusunda oynatır. Onları canlı yayın gibi izlersin: yönetmen kamerası, ağır çekim, Türkçe ya da İngilizce spiker, kazanma şansı çubuğu ve canlı mini harita ile.",
+        "Harita, bir nehrin Şafak ve Gece taraflarına böldüğü yüzen bir ada olan Alacakaranlık Vadisi'dir: üç koridor, dört orman bölgesi; her takım için on bir kule, üç Mühür Taşı ve bir çekirdek. İki efsanevi yaratık savaşların seyrini değiştirir: Şafak Ankası Aurora kalıcı bir güç birikimi, Alacakaranlık Yılanı Vesper ise 90 saniyelik bir lütuf verir.",
+        "Vaktin mi az? Bir izleme modu seç: Tam Maç (yaklaşık 11 ile 13 dakika), Geniş Özet (yaklaşık 6), Önemli Anlar (yaklaşık 4) ya da Hızlı Sonuç (yaklaşık 20 saniye)."
+      ],
+      "points": ["Tam Maç", "Geniş Özet", "Önemli Anlar", "Hızlı Sonuç"],
+      "pointsLabel": "İzleme modları",
+      "imageAlt": "Moba Manager'da 3D bir 5v5 maç: skor çubuğu, iki takımın oyuncuları, savaşın içindeki Şafak Ankası Aurora ve canlı mini harita"
+    },
+    "career": {
+      "nav": "Kariyer",
+      "title": "Kariyer ve dünya",
+      "text": [
+        "Dünyada {regions} bölgede {clubs} kulüp var. Kendi bölgende Apex League ve Rising League sekizer kulüplüdür; dört yabancı bölgenin her biri kendi altı kulüplü ligini oynar.",
+        "Bir yıl {seasonsPerYear} mevsimden oluşur: yedi turluk bir lig olan Kış Dönemi; baharda 16 takımlı bir eleme kupası olan Continental Cup; yedi tur daha ve ardından ilk dört takımın yarı final ile final oynadığı play-off'tan oluşan Yaz Dönemi; sonbaharda Zenith Championship.",
+        "Yükselme ve küme düşme yılda bir kez, iki dönemin toplamına göre belirlenir. Apex League'in son sıradaki kulübü düşer, yedincisi baraj oynar; Rising League'in birincisi yükselir, ikincisi baraj oynar.",
+        "Zenith Championship 16 takımı bir araya getirir: her bölgeden üç takım, bir de Continental Cup'ı kazanan bölgeden bir takım daha. Dörder takımlık dört grup tek maç oynar; ardından eleme turları seri olarak oynanır: çeyrek finalde BO3, yarı final ve finalde BO5. İsteğe bağlı Profesyonel format serileri uzatır, BO7'ye kadar çıkarır."
+      ],
+      "imageAlt": "Moba Manager'da kupa töreni: Azure Wolves, Apex League şampiyonu",
+      "trophies": {
+        "label": "Bir yılın kupaları",
+        "apex": "Apex League kupası",
+        "continental": "Continental Cup kupası",
+        "zenith": "Zenith Championship kupası"
+      }
+    },
+    "transfers": {
+      "nav": "Transferler",
+      "title": "Transferler, gözlem ve sözleşmeler",
+      "text": [
+        "Transfer dönemlerinde oyuncu al; maaş, serbest kalma bedeli ve satıştan pay için pazarlık yap. Ön anlaşmalar yap ve son günde zamanla yarış. Her transfer, yönetimin her yılın başında belirlediği maaş bütçesine sığmak zorunda.",
+        "Yurt içinde ve yurt dışında yetenek keşfet. İlk 5'te en fazla iki yabancı oyuncu olabilir.",
+        "Rakip kulüpler yıldızlarının peşine düşer; söylentileri ve transfer taleplerini yönetmen gerekir. Her bölgede notu 90 ve üzeri yıldızlar var, her yıl yeni genç yetenekler çıkıyor; yıldızlar artık küçük kulüplere kolay kolay gelmiyor."
+      ],
+      "imageAlt": "Maçlar arasındaki Karargâh ekranı: sıradaki maç, lig durumu, yönetim güveni, takım morali, bütçe ve Transfer menüsü"
+    },
+    "academy": {
+      "nav": "Akademi",
+      "title": "Akademi, tesisler ve sakatlıklar",
+      "text": [
+        "Akademinde gençleri geliştir ve antrenmanı sezon boyunca planla: her hafta bir odak seçersin; bir nitelik, Şampiyon Ustalığı ya da Dinlenme gibi. Hazırlık maçları uyumu ve ustalığı artırır ama enerji harcar.",
+        "Dört tesisi geliştir: Antrenman Tesisi, Analiz Odası, Oyun Evi ve Akademi; bunlara bir de Sağlık Ekibi eklenir.",
+        "Her oyuncunun bir rolü, formu, morali ve enerjisi var; çoğunun ayrıca özellikleri de var. Oyuncuların yükünü ve sakatlıklarını yönet, yedeğini hazır tut: uzun bir yılda kadro derinliği önemlidir."
+      ],
+      "imageAlt": "Bir antrenman odasının oyun içi görseli: taktik tahtasının önünde ekranlarının başındaki oyuncular"
+    },
+    "board": {
+      "nav": "Yönetim ve basın",
+      "title": "Yönetim, basın ve sosyal medya akışı",
+      "text": [
+        "Yönetim her yıl hedef koyar. Tutturamazsan kovulabilirsin; tutturursan başka kulüplerden iş teklifleri gelebilir.",
+        "Basın toplantılarında medyayla yüzleş, rakip koçlarla laf atışmasına gir, taraftar ve basın tepkilerini oyun içi sosyal uygulamadan takip et. Taraftar nabzı galibiyetlerle, kupalarla ve iddialı sözlerle inip çıkar."
+      ],
+      "imageAlt": "Oyun içi sosyal uygulama: taraftar nabzı göstergesi, bir rakip koçun yanıt seçenekli gönderisi ve gündem etiketleri",
+      "image2Alt": "Basın toplantısı odasının oyun içi görseli"
+    },
+    "awards": {
+      "nav": "Ödül Gecesi",
+      "title": "Ödül Gecesi",
+      "text": [
+        "Her yıl bir galayla biter. Sezonun MVP'si, Yılın Çaylağı, Yılın Koçu ve Sezonun Kadrosu açıklanır; kazananın değeri ve maaş isteği yükselir.",
+        "Yılın Koçu'nu kendin kazanırsan itibarın ve yönetimin güveni de artar."
+      ],
+      "imageAlt": "Ödül Gecesi sahnesinin oyun içi görseli"
+    },
+    "scenarios": {
+      "nav": "Senaryolar",
+      "title": "Senaryolar",
+      "text": [
+        "Senaryo hazır bir durumdan başlar; süre sınırı ve bronz, gümüş, altın madalya hedefleri vardır. Senaryo bitince kariyer serbest oyun olarak devam eder.",
+        "{scenarios} senaryo var. Büyük Kaçış ücretsiz; diğer dördü isteğe bağlı, tek seferlik satın alımlardır."
+      ],
+      "seasons": "{n} yıl",
+      "seasonsPlural": "{n} yıl",
+      "free": "Ücretsiz",
+      "list": {
+        "greatEscape": {
+          "name": "Büyük Kaçış",
+          "text": "Apex League'in en zayıf kadrosu, boş bir kasa ve küme düşmeye hazırlanan taraftarlar. Ligde kal.",
+          "imageAlt": "Büyük Kaçış senaryosunun görseli"
+        },
+        "rockBottom": {
+          "name": "Çöküşten Zirveye",
+          "text": "Rising League'in son sırası: zayıf bir kadro ve küçük bir bütçe. Kulübü dört yılda zirveye taşı.",
+          "imageAlt": "Çöküşten Zirveye senaryosunun görseli"
+        },
+        "academy": {
+          "name": "Akademi Devrimi",
+          "text": "Yönetim bütün yıldızları sattı. Elinde genç oyuncular ve üst seviye bir akademi var. Onlarla kazan.",
+          "imageAlt": "Akademi Devrimi senaryosunun görseli"
+        },
+        "fallenGiant": {
+          "name": "Düşen Dev",
+          "text": "Ligin en büyük kulübü borç batağında ve yönetimin sabrı tükeniyor. Borcu kapat ve kazan.",
+          "imageAlt": "Düşen Dev senaryosunun görseli"
+        },
+        "crown": {
+          "name": "Taç Savunması",
+          "text": "Şampiyonsun ama en iyi iki oyuncun rakiplere gitti. Yönetim bir kupa daha bekliyor.",
+          "imageAlt": "Taç Savunması senaryosunun görseli"
+        }
+      }
+    },
+    "rules": {
+      "nav": "Kariyer Kuralları",
+      "title": "Kariyer Kuralları ve zorluk",
+      "text": [
+        "Kariyer başlarken Standart, Zorlu ya da Acımasız zorluğu seç. Kariyer Kuralları her farkı sayılarıyla listeler; zorluğu Ayarlar'dan bir sonraki yıl için değiştirebilirsin. Ya da Rising League'de bir kulüple Sıfırdan Başla.",
+        "İlk Zenith kupandan sonra Yeni Oyun+ yeni bir kariyer için yeminlerin kilidini açar: Akademi Yemini (yalnızca akademi oyuncuları), Bonservissiz Yemin (transfer bedeli yok) ya da Yerli Yemin (yabancı bölgelerden oyuncu yok). Yeminlerle ve daha zor seviyelerde kazanılan kupalar Menajer Mirası rozetlerine dönüşür.",
+        "Apex League'i ya da Zenith'i kazanırsan Zirve Baskısı başlar: rakip koçlar sık kullandığın plana karşı hazırlanır ve draftta şampiyonlarını hedef alır (Hedef Tahtası), büyük kulüpler yıldızlarının peşine düşer ve oyuncular zam ister. Dünya Turu, Taç Ağırdır ve Sıfırdan Zirveye gibi Efsane Hedefleri kariyere uzun vadeli amaçlar verir.",
+        "Kovulmak bir kariyeri bitirmek zorunda değil: Zorlu ve Acımasız seviyelerde kovulan bir menajere her zaman en az bir iş teklifi gelir."
+      ],
+      "imageAlt": "Yağan konfetilerin altında bir sezon kupasının oyun içi görseli"
+    },
+    "practice": {
+      "nav": "Deneme Sahası",
+      "title": "Deneme Sahası",
+      "text": [
+        "Şampiyonlar sayfasında bir şampiyonun kartında İZLE'ye dokun; o şampiyonun yeteneklerini, karşı oyununu ve kombolarını Deneme Sahası'nda canlı gör. Bir şampiyonu draft etmeden önce ne yaptığını öğrenmenin en hızlı yolu budur."
+      ],
+      "imageAlt": "Tanıtım görseli: {name}, {title}",
+      "link": "Şampiyonlara göz at"
+    },
+    "online": {
+      "nav": "Online Lig",
+      "title": "Online Lig",
+      "text": [
+        "Online Lig kariyerinden ayrı işler. Davet koduyla arkadaşlarınla bir lig kur ya da her akşam başlayan Resmî Lig'e katıl. Maçlar her akşam sunucuda oynanır: talimatlarını verirsin, maç raporunu okursun."
+      ],
+      "imageAlt": "Zenith arenasının oyun içi görseli",
+      "link": "Online Lig nasıl işler"
+    },
+    "cloud": {
+      "nav": "Bulut kaydı",
+      "title": "Bulut kaydı ve internetsiz oyun",
+      "text": [
+        "Tüm kariyer, ilk sözleşmenden Zenith Championship'e kadar internetsiz oynanır. Online Lig, bulut kaydı, reklamlar ve satın alımlar için bağlantı gerekir.",
+        "Bulut kaydı kariyerini saklar ve yeni telefonda devam etmeni sağlar: Android'de Google Play Games, iOS'ta Game Center ve iCloud üzerinden."
+      ],
+      "extrasTitle": "Oyunda ayrıca",
+      "extras": [
+        "Her sistemi sekme sekme anlatan bir Oyun Kılavuzu",
+        "Ayarlar'da Geri Bildirim: hataları ve fikirlerini geliştiriciye gönder, yanıtı oyunda oku",
+        "Arayüz boyutu ayarı",
+        "{languages} dil; maç spikerinin sesi Türkçe ya da İngilizce"
+      ]
+    },
+    "pricing": {
+      "nav": "Fiyat",
+      "title": "Oyun nasıl para kazanır",
+      "text": [
+        "{game} ücretsiz indirilir ve reklamlarla ücretsiz oynanır. Ödüllü reklamlar senin seçimin: bonus için günde birkaç kez bir tane izleyebilirsin. Reklamların bulunmadığı bölgelerde ödül reklamsız verilir. Bir maçtan sonra Karargâh'a dönerken ya da bir serinin oyunları arasında reklam oynatılabilir. Banner reklam yok; hiçbir reklam maçı, draftı ya da imza ve kupa törenlerini bölmez.",
+        "PRO isteğe bağlı, tek seferlik bir satın alımdır; abonelik değildir. Reklamları kaldırır, ödülleri izlemeden verir, her maçta koçun draftını kullanmana izin verir (PRO olmadan günde bir kez), bir yerine üç kariyer yuvası açar ve kendi kulübünü kurmanı sağlar. PRO, Online Lig'de avantaj sağlamaz.",
+        "Diğer isteğe bağlı satın alımlar dört ek senaryo ve Online Lig için jeton paketleridir. Gacha yok, kasa açma yok."
+      ],
+      "points": ["Oynaması ücretsiz", "Tek seferlik PRO, abonelik yok", "Gacha yok, kasa açma yok"]
+    }
+  }
+}

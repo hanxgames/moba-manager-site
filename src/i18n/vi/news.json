@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Cập nhật và ghi chú phát hành Moba Manager",
+    "description": "Mọi bản cập nhật Moba Manager: Quản Lý Esports kèm ngày phát hành, số phiên bản Android và iOS cùng đầy đủ ghi chú phát hành, mới nhất ở trên cùng.",
+    "heading": "Tin tức"
+  },
+  "hero": {
+    "eyebrow": "Cập nhật",
+    "title": "Cập nhật và ghi chú phát hành {game}",
+    "intro": [
+      "Mọi bản cập nhật của {gameFull} kèm ghi chú phát hành, mới nhất ở trên cùng. Game được phát hành lần đầu trên Android vào {android} và trên iOS vào {ios}."
+    ]
+  },
+  "how": {
+    "title": "Bản cập nhật đến với bạn thế nào",
+    "items": [
+      "Các bản cập nhật đến qua App Store và Google Play. Bản dựng Android và iOS có số phiên bản riêng, nên mỗi mục bên dưới ghi cả hai.",
+      "Khi có phiên bản mới, game hiện một cửa sổ kèm nút mở cửa hàng. Nếu phiên bản của bạn quá cũ, game sẽ yêu cầu cập nhật trước khi bạn tiếp tục.",
+      "Sau một số bản cập nhật, các thẻ Có gì mới ở Trụ sở đưa bạn thẳng đến các tính năng mới."
+    ]
+  },
+  "latest": "Mới nhất",
+  "updateTitle": "Bản cập nhật {version}",
+  "released": "Phát hành",
+  "platforms": "Phiên bản",
+  "android": "Android {version}",
+  "ios": "iOS {version}",
+  "englishOnly": "Ghi chú của bản cập nhật này chỉ có bằng tiếng Anh.",
+  "listLabel": "Tất cả bản cập nhật",
+  "permalink": "Liên kết đến bản cập nhật này"
+}

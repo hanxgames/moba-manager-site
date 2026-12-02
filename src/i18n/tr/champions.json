@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Rollere göre tüm {champions} şampiyon | {game} şampiyon rehberi",
+    "description": "{gameFull} oyunundaki {champions} şampiyon, rollere göre: sınıf, güç eğrisi, pasif ve dört yetenek. Draftı sen yaparsın, onları oyuncuların oynar.",
+    "heading": "Şampiyonlar"
+  },
+  "index": {
+    "eyebrow": "Şampiyon rehberi",
+    "title": "Tüm {champions} şampiyon",
+    "intro": [
+      "{gameFull} oyununda şampiyonlar draft edilir, oynanmaz. Koç sensin: her maçtan önce tehditleri yasaklar, beş oyuncun için beş şampiyon seçersin; oyuncuların da onları 3D bir 5v5 maça taşır. Şampiyonları asla kendin oynamazsın.",
+      "{champions} şampiyon var; {roles} rolün her birinde {championsPerRole} tane: Üst, Orman, Orta, Nişancı ve Destek. Her şampiyonun bir sınıfı, bir güç eğrisi (erken oyunda güçlü, dengeli ya da geç oyunda güçlü) ve bir pasifle dört yetenekten oluşan bir seti vardır; bunların sonuncusu ultidir.",
+      "Bunlardan {flexChampions} tanesi esnek şampiyon. Esnek bir şampiyon iki rolden biri için draft edilebilir ve maçta, onu seçtiğin oyuncunun rolünü oynar. Esnek şampiyonlar ana rollerinin altında listelenir, ikinci rollerinin altında ise yeniden anılır."
+    ],
+    "filterLabel": "Şampiyonları role göre göster",
+    "allRoles": "Tüm roller",
+    "count": "{count} şampiyon",
+    "alsoPlays": "{role} rolünde de oynayabilen esnek şampiyonlar:",
+    "flex": "Esnek",
+    "flexTitle": "Esnek: {role} ve {role2}",
+    "showing": "Gösterilen: {role} rolündeki şampiyonlar",
+    "showingAll": "Tüm {champions} şampiyon gösteriliyor",
+    "portraitAlt": "{name}, {title}"
+  },
+  "champion": {
+    "title": "{name}, {title} | {game} şampiyon rehberi",
+    "description": "{name}, {title}: {identity}",
+    "eyebrow": "Şampiyon",
+    "artAlt": "Tanıtım görseli: {name}, {title}",
+    "facts": "Şampiyon bilgileri",
+    "role": "Rol",
+    "roles": "Roller",
+    "class": "Sınıf",
+    "curve": "Güç eğrisi",
+    "flex": "Esnek",
+    "melee": "Yakın dövüş",
+    "ranged": "Menzilli",
+    "attack": "Saldırı",
+    "abilitiesTitle": "Yetenekler",
+    "abilitiesIntro": "{name} için bir pasif ve dört yetenek vardır. Bekleme süreleri, oyundaki şampiyon kartında gösterilenlerdir.",
+    "passive": "Pasif",
+    "ultimate": "Ulti",
+    "keyLabel": "Tuş",
+    "cooldown": "Bekleme süresi",
+    "seconds": "{n} sn",
+    "secondsLong": "{n} saniye",
+    "iconAlt": "{ability} simgesi",
+    "draftTitle": "Draft'ta {name}",
+    "draft": {
+      "single": {
+        "melee": "{name}, {role} rolü için yakın dövüşlü bir şampiyondur (sınıf: {class}).",
+        "ranged": "{name}, {role} rolü için menzilli bir şampiyondur (sınıf: {class})."
+      },
+      "flex": {
+        "melee": "{name} esnek bir şampiyondur: yakın dövüşlüdür (sınıf: {class}) ve {role} ya da {role2} rolü için draft edilebilir. Maçta {name}, onu seçtiğin oyuncunun rolünü oynar.",
+        "ranged": "{name} esnek bir şampiyondur: menzillidir (sınıf: {class}) ve {role} ya da {role2} rolü için draft edilebilir. Maçta {name}, onu seçtiğin oyuncunun rolünü oynar."
+      },
+      "curve": {
+        "early": "{name}, maçın erken bölümünde en güçlüdür. Erken Baskı oyun planı, {name} gibi erken oyunda güçlü şampiyonlara avantaj sağlar; Geç Oyun Ölçekleme ise onların aleyhine işler.",
+        "mid": "{name} dengeli bir güç eğrisine sahiptir. Hedef Kontrolü oyun planı, {name} gibi dengeli şampiyonlara avantaj sağlar.",
+        "late": "{name}, maç ilerledikçe güçlenir. Geç Oyun Ölçekleme oyun planı, {name} gibi geç oyunda güçlü şampiyonlara avantaj sağlar; Erken Baskı ise onların aleyhine işler."
+      },
+      "botLane": {
+        "adc": "Alt Koridor Odağı planında {name} ile aynı güç eğrisine ({curve}) sahip bir destek ya da dengeli bir destek eşleştir.",
+        "adcBalanced": "Alt Koridor Odağı planında {name} ile dengeli bir destek eşleştir.",
+        "support": "Alt Koridor Odağı planında {name} ile aynı güç eğrisine ({curve}) sahip bir Nişancı eşleştir.",
+        "supportBalanced": "Alt Koridor Odağı planında {name} gibi dengeli bir destek, her Nişancı ile uyumlu çalışır."
+      },
+      "practice": "Oyunda Şampiyonlar sayfasında {name} kartını aç ve İZLE'ye dokun; yeteneklerini, karşı hamlelerini ve kombolarını Deneme Sahası'nda canlı gör."
+    },
+    "sameRole": "{role} rolündeki diğer şampiyonlar",
+    "sameRoleFlex": "esnek",
+    "pager": "Diğer şampiyonlar",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "all": "Tüm {champions} şampiyon",
+    "cta": {
+      "title": "{name} şampiyonunu {game} oyununda draft et",
+      "text": "iOS ve Android'de ücretsiz. {name} şampiyonunu seç, planı belirle ve maçı 3D olarak izle."
+    },
+    "model": {
+      "open": "3D olarak görüntüle",
+      "note": "Etkileşimli bir 3D model yükler.",
+      "loading": "3D model yükleniyor…",
+      "error": "3D model yüklenemedi. Bağlantını kontrol edip yeniden dene.",
+      "close": "3D görünümü kapat",
+      "label": "{name} şampiyonunun 3D modeli",
+      "alt": "{name}, {title} için 3D model. Döndürmek için sürükle, yakınlaştırmak için kaydır ya da iki parmakla büyüt.",
+      "hint": "Döndürmek için sürükle · yakınlaştırmak için kaydır ya da iki parmakla büyüt",
+      "ultimate": "Ultiyi oynat",
+      "rotate": "Otomatik döndür"
+    }
+  }
+}

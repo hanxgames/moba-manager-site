@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Moba Manager Nasıl Oynanır: Yeni Başlayanlar Rehberi",
+    "description": "Moba Manager: Espor Menajeri'nde ilk sezonunu adım adım öğren: kariyere başla, kadroyu kur, draftı kazan, maç günü kararları ver ve yılı planla.",
+    "heading": "Yeni başlayanlar rehberi"
+  },
+  "hero": {
+    "eyebrow": "Yeni başlayanlar rehberi",
+    "title": "{game} nasıl oynanır: yeni başlayanlar rehberi",
+    "intro": [
+      "Bu rehber, {gameFull} oyunundaki ilk sezonunu oyunda karşına çıkan sırayla anlatır: ilk sözleşmeni imzalamak, kadroyu tanımak, maça hazırlanmak, draft, maç günü, maçlar arasındaki haftalar ve yılın düzeni.",
+      "Şampiyonları asla kendin oynamazsın. Koç sensin: oyuncuları, şampiyonları ve planı seçersin, maç 3D olarak oynanırken kararları sen verirsin. Aşağıdaki her şey bu kararlarla ilgili."
+    ]
+  },
+  "toc": {
+    "label": "Bu rehberde"
+  },
+  "tipLabel": "Koç önerisi",
+  "sections": {
+    "start": {
+      "title": "Kariyerine başla",
+      "paragraphs": [
+        "Yeni bir kariyer, ilk basın toplantınla biten beş adımlık Menajer Yolculuğu ile açılır."
+      ],
+      "steps": [
+        "Menajerini oluştur: bir ad, bir portre, başlangıç itibarını belirleyen Eski Profesyonel ya da Veri Analisti gibi bir geçmiş ve bir koçluk felsefesi. Her felsefe bir oyun planına bağlıdır; kendi planınla oynarsan takımın +%1 performans kazanır.",
+        "Hangi kulüplerin seninle ilgilendiğine bak. İtibarına göre her kulüp Teklif Var, Görüşmeye Açık ya da Zorlu Mülakat olarak işaretlenir.",
+        "Yönetim mülakatını geç. Başkan üç soru sorar (zorlu bir kulüpte dört) ve memnuniyet göstergesinin kulübün eşiğine ulaşması gerekir. Vaat ettiğin hedef, yönetimin hedefinden daha iddialıysa sezon hedefin olur.",
+        "Sözleşmeyi kabul et. Yönetim üç paket sunar: hemen oyuncu almak için para, sana zaman tanıyan sabırlı bir yönetim ya da tesislere yatırım.",
+        "İmza töreninde imzayı at, ardından ilk kez basının karşısına çık."
+      ],
+      "more": [
+        "Üst lig olan Apex League'de ya da ikinci lig olan Rising League'de bir kulüp devralabilirsin; Rising League'de bütçe küçüktür ve hedef yükselmektir. PRO ile kendi adı, kısaltması ve arması olan kendi kulübünü de kurabilirsin.",
+        "Başlarken Kariyer Kuralları penceresi zorluğu belirler: Standart, Zorlu ya da Acımasız. Her fark sayılarıyla orada listelenir; zorluğu bir sonraki yıl için Ayarlar > Kariyer'den değiştirebilirsin. Bir Rising League kulübüyle ayrıca Sıfırdan Başla seçeneğini seçebilirsin: kadro altı genç oyuncunun etrafında yeniden kurulur, kasa küçüktür, her tesis 1. seviyeden başlar ve ilk yılın hedefi yoktur."
+      ],
+      "tip": "Yeni bir kariyerde Ana Sayfa'daki yardımcı koç şeridi, ilk haftanda seni dört adımda yönlendirir: bir sponsor seç, antrenman odağını belirle, bir oyun planı seç ve kadroyla tanış."
+    },
+    "squad": {
+      "title": "Kadron ve beş rol",
+      "paragraphs": [
+        "Bir takım beş oyuncuyla oynar, her rolde bir oyuncu: Üst, Orman, Orta, Nişancı (alt koridorun nişancısı) ve Destek. İlk 5'ini Kadro sayfasında belirle. Rolü dışında oynatılan bir oyuncu her nitelikte 3 puan kaybeder; bu yüzden her rolü o işin uzmanıyla doldur."
+      ],
+      "list": [
+        "Not, bir oyuncunun bugünkü seviyesidir; potansiyel ise çıkabileceği tavandır. Genç oyuncular potansiyellerine doğru gelişir. Yaşla birlikte mekanik düşmeye başlar ve 30 yaşından sonra bir oyuncu emekli olabilir.",
+        "Altı nitelik var: Mekanik, Karar, Takım Oyunu, Soğukkanlılık, Agresiflik ve Harita Bilgisi. Agresiflik bir tarzdır; bu yüzden yüksek olması her zaman daha iyi değildir.",
+        "Moral, galibiyetlerle ve oynama süresiyle yükselir; yenilgilerle ve yedekte geçen süreyle düşer. Morali düşük bir oyuncu daha kötü oynar.",
+        "Maçlar ve antrenman enerji harcatır. Enerji 40'ın altına düşünce oyuncu zayıflar ve sakatlanma ihtimali artar; dinlenme ve Oyun Evi enerjiyi geri getirir.",
+        "Uyum, aynı beşli birlikte oynadıkça artar. Kadroyu sık değiştirmek uyumu düşürür; yeni transferler düşük uyumla başlar.",
+        "Her oyuncunun rolündeki her şampiyon için 1 ile 5 yıldız arasında bir ustalık seviyesi vardır ve ustalık maçlarda fark yaratır.",
+        "İlk 5'inde yabancı bölgelerden en fazla 2 oyuncu olabilir."
+      ],
+      "tip": "Uyum oluşurken ilk 5'i sabit tut; yalnızca enerji ya da sakatlıklar zorlarsa rotasyon yap."
+    },
+    "prepare": {
+      "title": "Maça hazırlan",
+      "paragraphs": [
+        "Kadron, taktiğin ve antrenmanın hazır olunca Ana Sayfa'da MAÇA HAZIRLAN'a dokun. Bir maç günü dört adımdan oluşur: Rakip, Draft, Plan ve İzle.",
+        "Rakip adımı, rakibe dair gözlem notlarını gösterir. Analiz Odası 3. seviyedeyse maçtan önce rakibin oyun planını da görürsün. Analistinin önerdiği karşı planla maça girersen takımın +%3 performans kazanır.",
+        "Plan adımında dört oyun planından birini ve bir oyun tarzı seçersin:"
+      ],
+      "list": [
+        "**Erken Baskı**: ormanda istilalar ve sık baskınlar. Erken bir üstünlük kur ve oyunu hızlı bitir.",
+        "**Hedef Kontrolü**: önce Aurora ve Vesper. Hedeflerden önce toplan ve bölgeyi kontrol et.",
+        "**Geç Oyun Ölçekleme**: güvenle farm yap, gereksiz savaşlardan kaçın ve geç oyun için güçlen.",
+        "**Alt Koridor Odağı**: orman oyuncusu ve orta koridor alt koridoru destekler, Nişancı oyunu taşır."
+      ],
+      "more": [
+        "Oyun tarzı Temkinli'den Dengeli'ye uzanıp Agresif'e kadar gider. Plan uyumu, şampiyonlarının plana ne kadar uyduğunu gösterir: erken oyun şampiyonları Erken Baskı'da, geç oyun şampiyonları Geç Oyun Ölçekleme'de parlar.",
+        "Her oyuncuya ayrıca bir talimat (Serbest, Saldırgan, Temkinli, Koridoru İt ya da Gezin) verebilir, ikinci sihirdar büyüsünü seçebilir ve Koridor Önceliği ile takımın yardımını üst, orta ya da alt koridora yönlendirebilirsin. Koridor Önceliği maç sırasında da değiştirilebilir."
+      ],
+      "imageAlt": "Maç öncesi Plan adımı: dört oyun planı, Temkinli'den Agresif'e oyun tarzı, plan uyumu ve oyuncu talimatları"
+    },
+    "draft": {
+      "title": "Draftı kazan",
+      "paragraphs": [
+        "Her maç, seçim ve yasaklama draftıyla başlar. Takımlar önce yasaklar, sonra sırayla seçer ve her takım her rol için bir şampiyon alır. {game} oyununda {champions} şampiyon var, her rolde {championsPerRole}."
+      ],
+      "list": [
+        "**Yasaklar**: her takım varsayılan olarak {bansDefault} şampiyon yasaklar. Ayarlar > Maçlar'dan {bansOption} yasağı (3 + 2) seçersen her takım ilk altı seçimden sonra iki şampiyon daha yasaklar.",
+        "Rakibin en güçlü şampiyonunu yasakla ve oyuncularının ustalaştığı şampiyonları seç: şampiyon kartlarındaki yıldızlar ustalıklarını gösterir.",
+        "**Esnek seçimler**: {flexChampions} şampiyon iki rolde oynayabilir. Rolü sen seçersin, draft bitene kadar yerlerini değiştirebilirsin ve rakip onların hangi koridorda oynayacağından emin olamaz.",
+        "**Kombolar ve karşı hamleler**: draftta işaretler birbiriyle iyi çalışan seçimleri ve rakibin gücünü kıran araçları gösterir. Nedenini görmek için bir işarete dokun.",
+        "Rakip menajer draftı senin seçimlerine karşılık vererek yapar.",
+        "**Meta**: her dönemin başında bir yama gelir; bazı şampiyonları güçlendirir, bazılarını zayıflatır. Şampiyonlar sayfası yama notlarını ve meta sıralamasını gösterir."
+      ],
+      "tip": "Bir şampiyonun ne yaptığından emin değil misin? Şampiyonlar sayfasında şampiyona dokun, sonra İZLE'ye bas: Deneme Sahası yeteneklerini canlı gösterir.",
+      "imageAlt": "Moba Manager'da draft: iki takımın oyuncuları role göre, ustalık yıldızları ve meta okları olan şampiyon ızgarası ve takım başına üç yasak"
+    },
+    "matchDay": {
+      "title": "Maç günü: kararları ver",
+      "paragraphs": [
+        "Maçın ne kadarını izleyeceğini seç. Maç oynanırken değiştirebilirsin, varsayılanı da Ayarlar'dan belirleyebilirsin:"
+      ],
+      "list": [
+        "**Tam Maç**: maçın tamamı yayın olarak, yaklaşık 11 ile 13 dakika.",
+        "**Geniş Özet**: önemli bölümler, yaklaşık 6 dakika.",
+        "**Önemli Anlar**: yalnızca en büyük anlar, yaklaşık 4 dakika.",
+        "**Hızlı Sonuç**: sonuç yaklaşık 20 saniyede. Kartları senin yerine yardımcı koçun oynar."
+      ],
+      "more": [
+        "Maç sırasında MENAJER düğmesini aç. Orada duruşu (Temkinli, Dengeli ya da Agresif) belirler ve her biri kendi bekleme süresine sahip taktik kartlarını oynarsın: Aurora'ya Git, Vesper Avı, Kuşatma, Topyekün Saldırı, Savun ve Bekle, Üsse Dön, Ormana Dal ve Hedef Takası. Şafak Ankası Aurora kalıcı güç verir; Alacakaranlık Yılanı Vesper geçici bir lütuf verir. Bir kart bittiğinde oyun işe yarayıp yaramadığını söyler.",
+        "Talimatını değiştirmek için bir oyuncunun kartına, odak hedefi belirlemek için bir rakibin kartına dokun: takımın savaşlarda önce o şampiyonun peşine düşer. Koçun bir önerisi olduğunda MENAJER düğmesinde mavi bir ÖNERİ yanar; dokun, kart hazırdır.",
+        "Maç başına bir molan var ve seçebileceğin üç konuşma bulunuyor:"
+      ],
+      "timeouts": [
+        "**Sakin Ol**: tilt silinir, moral +15; oyuncular daha temkinli oynar.",
+        "**Baskı Kur**: moral +10, savaşlara ve takaslara daha çok istek.",
+        "**Odaklan**: moral +10 ve 60 saniye boyunca +%4 performans."
+      ],
+      "after": [
+        "Hiç kart oynamazsan takımın yalnızca oyun planını izler, ama rakip menajer kart oynar. Maçtan sonra MVP'yi, istatistikleri ve menajer kararlarına dair bir raporu görürsün; bazı maçlardan sonra da bir basın toplantısıyla karşılaşırsın.",
+        "Lig maçı tek oyundur. Kupa, Zenith ve play-off eşleşmeleri çoğunlukla BO3 ya da BO5 serisidir. Ayarlar > Maçlar'daki Profesyonel formatla lig maçları BO3 olur, en büyük maçlar BO7'ye kadar çıkar."
+      ],
+      "tip": "Oyun oyuncularından birini TILT olarak işaretlediğinde Sakin Ol molası bunu siler.",
+      "imageAlt": "Maç sırasında menajer kararları: Temkinli'den Agresif'e duruş, sekiz taktik kartı ve mola düğmesi"
+    },
+    "between": {
+      "title": "Maçlar arasında",
+      "paragraphs": [
+        "Sezonlar maçlar arasındaki haftalarda kazanılır. Her maç gününden önce kadronu, taktiğini ve antrenmanını ayarla. Gelen Kutusu teklifleri, oyuncu isteklerini ve sponsorlardan ve yönetimden gelen haberleri toplar; bazıları senin kararını bekler."
+      ],
+      "groups": [
+        {
+          "title": "Antrenman",
+          "items": [
+            "Haftanın odağını seç: bir nitelik, Şampiyon Ustalığı ya da Dinlenme. Oyuncular o alanda gelişir; Dinlenme gelişim vermez ama enerjiyi ve morali geri getirir.",
+            "Yoğunluğu Hafif, Normal ya da Yoğun olarak ayarla. Daha ağır antrenman daha hızlı gelişim ve daha büyük enerji kaybı demektir; profesyonel olmayan oyuncuların da moralini düşürür.",
+            "Antrenman sayfasından haftada bir hazırlık maçı oyna. Sonuç anında gelir; uyumu ve ustalığı artırabilir ama enerji harcar."
+          ]
+        },
+        {
+          "title": "Transferler ve gözlem",
+          "items": [
+            "Transferler iki dönemde yapılır. Dönem dışında varılan anlaşma ön anlaşmaya dönüşür ve oyuncu dönem açıldığında katılır.",
+            "Bir teklif pazarlık masasını açar: teklifini sun ya da İKNA ET'e dokun ve ibreyi yeşil bölgede durdur. Masanın sabrı tükenirse karşı taraf masadan kalkar.",
+            "Yönetim her yıl haftalık bir maaş bütçesi belirler; transferler ve yenilemeler bunu aşamaz. Serbest kalma bedeli oyuncunun maaş isteğini düşürür; satış yaparken bedelin bir kısmını bir sonraki satıştan paya çevirebilirsin.",
+            "Gözlemcileri Transfer > GÖZLEM'den gönder; ilk bölge taraması ücretsizdir. Yurt dışından oyuncu almak için eksiksiz bir gözlem raporu gerekir.",
+            "Sözleşmesi biten oyuncu yıl sonunda ayrılır. İstediğin oyuncuları kartlarındaki SÖZLEŞME YENİLE ile elinde tut.",
+            "Rakip kulüpler formdaki oyuncularını izler: önce oyun içi sosyal uygulamada söylentiler, sonra bir dönem sırasında teklifler gelir."
+          ]
+        },
+        {
+          "title": "Akademi ve kulüp",
+          "items": [
+            "Akademi her yılın sonunda genç oyuncular getirir; seviyesi yükseldikçe daha çok ve daha iyi gençler gelir. Hazır olanları Kadro sayfasından A TAKIMA ÇIKAR.",
+            "Antrenman Tesisi'ni, Analiz Odası'nı, Oyun Evi'ni ve Akademi'yi Kulüp sayfasından geliştir. Her seviye bakım giderini de artırır.",
+            "Her yılın başında iki sponsor sana yazar: Güvenli sponsor her hafta sabit bir tutar öder, Performans sponsoru daha az öder ama her galibiyet için prim ekler.",
+            "Oyuncular maçlarda sakatlanabilir. Hafif sakat bir oyuncuyu DİNLENDİR ya da düşük notuyla OYNAT; Oyun Evi'ndeki Sağlık Ekibi riski azaltır.",
+            "Sonuçlar yönetim güvenini artırır ya da azaltır. Güven Kulüp sayfasında gösterilen görevden alma çizgisinin altında kalırsa yıl sonunda kovulursun; yine de daha küçük kulüpler teklifle gelebilir."
+          ]
+        }
+      ],
+      "tip": "Kulübün kasası eksideyken kimseyi transfer edemezsin; bu yüzden son günden önce haftalık akışı Kulüp > Finans'tan takip et.",
+      "imageAlt": "Maçlar arasındaki Karargâh ekranı: sıradaki maç, lig durumu, yönetim güveni, takım morali, bütçe ve kulübün menüleri"
+    },
+    "calendar": {
+      "title": "Sezon takvimi",
+      "paragraphs": [
+        "{game} oyunundaki bir yıl {seasonsPerYear} mevsimden oluşur ve kulübün için en fazla 26 maç günü vardır. Dünyada {regions} bölgede {clubs} kulüp var: kendi bölgende Apex League ve Rising League sekizer kulüplüdür, dört yabancı bölgenin her biri kendi ligini oynar."
+      ],
+      "seasons": [
+        {
+          "name": "Kış Dönemi",
+          "text": "Her kulübün diğer her kulüple bir kez oynadığı 7 turluk bir lig. 7. turdan sonra lider, Kış şampiyonudur. İlk transfer dönemi sezon arasından ilk Kış turlarına kadar sürer."
+        },
+        {
+          "name": "Continental Cup",
+          "text": "Baharda, Apex League kulüplerinin ve her yabancı bölge liginin ilk ikisinin katıldığı 16 takımlı bir eleme kupası. İkinci transfer dönemi açılır."
+        },
+        {
+          "name": "Yaz Dönemi",
+          "text": "7 tur daha, ardından ilk dört için play-off: yarı finaller ve final. Play-off'u kazanan yılın şampiyonudur. Transfer dönemi ilk Yaz turlarından sonra kapanır."
+        },
+        {
+          "name": "Zenith Championship",
+          "text": "Sonbaharda dünya şampiyonası: beş bölgenin tamamından 16 takım, dörder takımlık dört grupta; ardından çeyrek finaller (BO3), yarı finaller ve final (BO5)."
+        }
+      ],
+      "more": [
+        "Yükselme ve küme düşme yılda bir kez, iki dönemin birleşik tablosuna göre belirlenir. Apex League'de 8. sıra düşer, 7. sıra baraj oynar; Rising League'de birinci yükselir, ikinci baraj oynar. Üç Apex League takımı (biri Continental Cup'ı kazandıysa dört) Zenith Championship'e gider.",
+        "Yıl sonunda Ödül Gecesi Sezonun MVP'sini, Yılın Çaylağı'nı, Yılın Koçu'nu ve Sezonun Kadrosu'nu açıklar. Ardından sezon arası gelir: sözleşmeleri yenile, transfer yap, tesislere yatırım yap ve YENİ SEZONA BAŞLA'ya dokun. Kıştan sonra ve yıl sonunda başka kulüpler sana iş teklif edebilir.",
+        "Zenith Championship'i kazanırsan dünya tepki verir: Zirve Baskısı açıksa rakip koçlar en çok kullandığın plana karşı hazırlanır ve büyük kulüpler yıldızlarının peşine düşer. İlk Zenith şampiyonluğundan sonra bir yeminle yeni bir kariyer de başlatabilirsin. Efsane Hedefleri kupalardan sonra da sürer, Menajer Mirası ise rozetlerini ve unvanını kariyerler arasında saklar."
+      ],
+      "trophyAlt": {
+        "split": "Apex League kupası",
+        "cup": "Continental Cup kupası",
+        "zenith": "Zenith Championship kupası",
+        "awards": "Ödül Gecesi kupası"
+      }
+    }
+  },
+  "next": {
+    "title": "Devam et",
+    "text": "Oyunun kendi Oyun Kılavuzu da var: her sistem için kısa notlar görmek istersen Karargâh'ın sağ üstündeki \"?\" düğmesine dokun.",
+    "links": {
+      "faq": "Sık sorulan sorular",
+      "champions": "Şampiyonlarla tanış",
+      "features": "Tüm özellikler",
+      "onlineLeague": "Online Lig nasıl işler"
+    }
+  }
+}

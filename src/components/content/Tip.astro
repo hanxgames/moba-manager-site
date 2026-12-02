@@ -1,0 +1,51 @@
+---
+/** A coach's tip: a short boxed note beside the main text. */
+import type { Lang } from '~/i18n';
+import Icon from '~/components/ui/Icon.astro';
+import RichText from './RichText.astro';
+
+interface Props {
+  lang: Lang;
+  label: string;
+  text: string;
+}
+
+const { lang, label, text } = Astro.props;
+---
+
+<aside class="tip">
+  <p class="tip-label">
+    <Icon name="whistle" size={18} />
+    {label}
+  </p>
+  <RichText text={text} lang={lang} class="tip-text" />
+</aside>
+
+<style>
+  .tip {
+    position: relative;
+    padding: 14px 16px 16px 18px;
+    border: 1px solid rgb(255 201 74 / 0.45);
+    border-left: 4px solid var(--gold-400);
+    border-radius: var(--radius-s) var(--radius-m) var(--radius-m) var(--radius-s);
+    background: linear-gradient(135deg, rgb(242 169 31 / 0.12), rgb(19 32 79 / 0.65) 55%);
+  }
+
+  .tip-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 0.98rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  .tip :global(.tip-text) {
+    color: var(--text);
+  }
+</style>

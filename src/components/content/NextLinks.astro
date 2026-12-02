@@ -1,0 +1,99 @@
+---
+/**
+ * "Keep going" block at the end of a content page: a short text and links to other pages. Links whose page is not
+ * built yet are dropped (pass the result of pageUrl() as href; undefined is skipped).
+ */
+import type { Lang } from '~/i18n';
+import Icon from '~/components/ui/Icon.astro';
+import RichText from './RichText.astro';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  text?: string;
+  links?: { href: string | undefined; label: string }[];
+}
+
+const { lang, title, text, links = [] } = Astro.props;
+const shown = links.filter((l): l is { href: string; label: string } => Boolean(l.href));
+---
+
+<section class="next panel" aria-labelledby="next-title">
+  <h2 id="next-title" class="display next-title">{title}</h2>
+  {text && <RichText text={text} lang={lang} class="next-text" />}
+  {
+    shown.length > 0 && (
+      <ul class="next-links" role="list">
+        {shown.map((l) => (
+          <li>
+            <a href={l.href}>
+              <span>{l.label}</span>
+              <Icon name="arrow-right" size={18} />
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</section>
+
+<style>
+  .next {
+    display: grid;
+    gap: 14px;
+    padding: clamp(22px, 4vw, 36px);
+  }
+
+  .next-title {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+  }
+
+  .next :global(.next-text) {
+    max-width: 64ch;
+    color: var(--text-muted);
+  }
+
+  .next-links {
+    display: grid;
+    gap: 10px;
+    margin: 6px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .next-links a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 52px;
+    padding: 10px 16px;
+    border: 1px solid rgb(255 201 74 / 0.4);
+    border-radius: var(--radius-s);
+    background: rgb(5 9 25 / 0.45);
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+      border-color 0.18s,
+      transform 0.18s var(--ease-out);
+  }
+
+  .next-links a:hover {
+    border-color: var(--gold-300);
+    color: var(--gold-100);
+    transform: translateX(3px);
+  }
+
+  .next-links :global(svg) {
+    flex: none;
+    color: var(--gold-300);
+  }
+
+  @media (min-width: 720px) {
+    .next-links {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>

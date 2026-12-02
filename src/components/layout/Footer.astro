@@ -1,0 +1,243 @@
+---
+/**
+ * Site footer: about line, link columns (src/config/nav.ts), social links, contact, privacy, languages of the
+ * current page, HanX Games mark, copyright.
+ */
+import { Image } from 'astro:assets';
+import { FOOTER_COLUMNS } from '~/config/nav';
+import { CONTACT, GAME, SOCIAL } from '~/config/site';
+import { LANG_META, fmt, strings, type Lang } from '~/i18n';
+import { alternates, pageUrl, type PageKey, type Params } from '~/i18n/routes';
+import { gameImage } from '~/lib/game';
+import { resolveNav } from '~/lib/nav';
+import { withBase } from '~/lib/url';
+import Icon from '~/components/ui/Icon.astro';
+import Wordmark from './Wordmark.astro';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+  params?: Params;
+}
+
+const { lang, page, params = {} } = Astro.props;
+const t = strings(lang, 'common');
+const footerT = t.footer as Record<string, string>;
+const fixedHref = { contact: `mailto:${CONTACT.email}`, privacy: CONTACT.privacy };
+const columns = FOOTER_COLUMNS.map((c) => ({
+  title: footerT[c.title] ?? c.title,
+  links: c.items.flatMap((item) =>
+    'fixed' in item
+      ? [{ href: fixedHref[item.fixed], label: footerT[item.fixed], external: true }]
+      : resolveNav([item], lang).map((l) => ({ ...l, external: false })),
+  ),
+})).filter((c) => c.links.length > 0);
+const languages = page ? alternates(page, params).filter((a) => a.lang !== 'x-default') : [];
+const hanx = gameImage('brand/hanx-white.svg');
+const home = pageUrl('home', lang) ?? withBase('');
+const year = new Date().getUTCFullYear();
+const tiktok = lang === 'id' ? SOCIAL.tiktokId : SOCIAL.tiktok;
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="top">
+      <div class="about">
+        <a href={home} class="brand" aria-label={fmt(t.homeLink)}>
+          <Wordmark alt="" height={56} />
+        </a>
+        <p>{fmt(t.footer.about)}</p>
+        <ul class="social" role="list" aria-label={t.footer.follow}>
+          <li>
+            <a href={SOCIAL.instagram} rel="noopener me">
+              <Icon name="instagram" size={22} />
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href={tiktok} rel="noopener me">
+              <Icon name="tiktok" size={22} />
+              TikTok
+            </a>
+          </li>
+          <li>
+            <a href={SOCIAL.reddit} rel="noopener">
+              <Icon name="reddit" size={22} />
+              Reddit
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="columns">
+        {
+          columns.map((c) => (
+            <div class="col">
+              <h2>{c.title}</h2>
+              <ul role="list">
+                {c.links.map((l) => (
+                  <li>
+                    <a href={l.href} rel={l.external && l.href.startsWith('http') ? 'noopener' : undefined}>
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+        {
+          languages.length > 1 && (
+            <div class="col">
+              <h2>{t.footer.languages}</h2>
+              <ul role="list">
+                {languages.map((a) => (
+                  <li>
+                    <a
+                      href={new URL(a.href).pathname}
+                      hreflang={a.hreflang}
+                      lang={a.hreflang}
+                      aria-current={a.lang === lang ? 'true' : undefined}
+                    >
+                      {LANG_META[a.lang as Lang].native}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+      </div>
+    </div>
+
+    <div class="bottom">
+      <p class="maker">
+        <span>{t.footer.madeBy}</span>
+        {
+          hanx ? (
+            <Image src={hanx} alt={GAME.developer} height={28} width={Math.round((hanx.width / hanx.height) * 28)} />
+          ) : (
+            <strong>{GAME.developer}</strong>
+          )
+        }
+      </p>
+      <p class="copy">{fmt(t.footer.copyright, { year })}</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: relative;
+    padding: 56px 0 28px;
+    background:
+      radial-gradient(120% 80% at 50% 0%, rgb(41 64 138 / 0.35), transparent 60%),
+      var(--navy-950);
+    border-top: 1px solid transparent;
+    border-image: var(--gold-line) 1;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+
+  .top {
+    display: grid;
+    gap: 40px;
+  }
+
+  .about p {
+    max-width: 36ch;
+    margin-top: 14px;
+  }
+
+  .brand {
+    display: inline-block;
+  }
+
+  .social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 18px 0 0;
+    padding: 0;
+  }
+
+  .social a,
+  .col a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .social a:hover,
+  .col a:hover {
+    color: var(--gold-300);
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .col h2 {
+    margin-bottom: 6px;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--gold-300);
+  }
+
+  .col ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .col a[aria-current] {
+    color: var(--gold-200);
+  }
+
+  .bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 40px;
+    padding-top: 22px;
+    border-top: 1px solid rgb(255 201 74 / 0.18);
+  }
+
+  .maker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-dim);
+  }
+
+  .maker img {
+    height: 28px;
+    width: auto;
+  }
+
+  .copy {
+    color: var(--text-dim);
+    font-size: 0.88rem;
+  }
+
+  @media (min-width: 900px) {
+    .top {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr);
+      gap: 56px;
+    }
+
+    .columns {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+</style>

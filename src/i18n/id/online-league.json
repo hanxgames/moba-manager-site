@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Liga Online: melatih melawan manajer sungguhan | {game}",
+    "description": "Liga Online di {gameFull}: buat liga bareng teman atau ikut Liga Resmi harian, beri instruksi, lalu baca laporan laganya.",
+    "heading": "Liga Online"
+  },
+  "hero": {
+    "eyebrow": "Mode online",
+    "title": "Liga Online",
+    "intro": [
+      "Liga Online adalah mode online {gameFull}. Kamu mengelola klub melawan manajer sungguhan dalam liga berisi 8 atau 10 klub. Laga dimainkan di server setiap malam: kamu menyiapkan tim, memberi instruksi, dan membaca laporan laga.",
+      "Mode ini terpisah dari kariermu. Kamu mendapat klub baru di setiap liga, dan tidak ada yang terbawa dari kariermu, termasuk PRO."
+    ],
+    "chips": ["Gratis untuk ikut", "8 atau 10 klub", "Laga setiap malam", "Tanpa chat"],
+    "imageAlt": "Ilustrasi arena Zenith dalam game, menyala untuk sebuah laga"
+  },
+  "how": {
+    "title": "Cara kerja sebuah liga",
+    "steps": [
+      {
+        "title": "Buat liga atau ikut liga",
+        "text": [
+          "Buat liga bareng teman: pilih namanya, aturannya, dan jam laganya, lalu bagikan kode undangan enam karakter. Teman bergabung dengan kode itu, dan AI menjalankan klub yang masih kosong, jadi liga bisa dimulai sebelum penuh.",
+          "Atau ikut Liga Resmi. Di setiap dari tiga region (Eropa, Asia, dan Amerika) liga baru dimulai setiap malam, pada jam yang ditampilkan game sesuai zona waktumu: gratis, terbuka untuk semua orang, 8 klub selama 9 hari."
+        ]
+      },
+      {
+        "title": "Pilih formatnya",
+        "text": [
+          "Liga bareng teman berisi 8 atau 10 klub dan memakai satu putaran atau dua putaran. Empat besar lolos ke semifinal, lalu final. Jam laga ditampilkan sesuai zona waktu tiap manajer."
+        ]
+      },
+      {
+        "title": "Beri instruksi",
+        "text": [
+          "Sebelum setiap hari laga, kamu mengatur instruksi dalam lima langkah: pelajari rival, pilih starting five, isi daftar ban dan daftar pick untuk draft, pilih game plan, dan jika mau, kirim tim ke bootcamp.",
+          "Instruksi bisa diubah sampai 10 menit sebelum laga. Jika kamu tidak memberi instruksi baru, instruksi terakhirmu dipakai; kalau belum ada sama sekali, pelatihmu bersiap seperti AI."
+        ]
+      },
+      {
+        "title": "Server memainkan laga",
+        "text": [
+          "Pada jam laga liga, server memainkan setiap laga, baik kamu online maupun tidak. Draft berjalan langkah demi langkah dari instruksi kedua manajer, dan hasilnya datang dari kekuatan skuad, mastery champion, counter dan combo di draft, game plan, dan chemistry tim."
+        ]
+      },
+      {
+        "title": "Baca laporan laga",
+        "text": [
+          "Saat kamu membuka game berikutnya, laporan menampilkan hasil, peluang menangmu sebelum laga, dan berapa poin yang ditambahkan tiap faktor: draft, skuad lane demi lane, mastery, game plan, dan chemistry."
+        ]
+      },
+      {
+        "title": "Di antara hari laga",
+        "text": [
+          "Latih pemainmu, main scrim melawan klub dari ligamu (tidak dihitung di klasemen), tingkatkan staf, dan beli serta jual pemain dengan manajer lain. Bursa ditutup 10 menit sebelum tiap laga. Juara liga membawa trofi ke lemari trofinya."
+        ]
+      }
+    ]
+  },
+  "format": {
+    "title": "Lama liga",
+    "caption": "Berapa hari satu liga bareng teman berjalan, termasuk semifinal dan final",
+    "clubs": "Klub",
+    "single": "Satu putaran",
+    "double": "Dua putaran",
+    "days": "{n} hari",
+    "official": "Liga Resmi selalu berisi 8 klub dan satu putaran: 9 hari."
+  },
+  "coins": {
+    "title": "Cara kerja koin",
+    "intro": "Koin adalah mata uang khusus Liga Online. Koin tersimpan di akun onlinemu; kariermu dan PRO tidak memengaruhinya.",
+    "items": [
+      {
+        "title": "Memulai",
+        "text": "Tautkan akunmu dan kamu mendapat hadiah awal berupa koin, sekali per akun. Liga pertamamu gratis dengan akun yang tertaut, Liga Resmi selalu gratis, dan membuat liga lain membutuhkan koin."
+      },
+      {
+        "title": "Mendapat koin",
+        "text": "Undang teman: setelah temanmu menautkan akunnya dan memberi instruksi di tiga hari berbeda, kalian berdua mendapat koin. Kamu juga bisa menonton iklan opsional untuk koin beberapa kali sehari, dan memberi instruksi di sedikitnya dua hari berbeda dalam Liga Resmi untuk mendapat hadiah peringkat."
+      },
+      {
+        "title": "Memakai koin",
+        "text": "Koin membayar biaya transfer dan boost opsional: bootcamp yang menaikkan performa tim untuk satu laga, laga tertutup yang mencegah analis rival membaca rencanamu hari itu, scrim ekstra, dan melewati waktu latihan. Bootcamp dan laga tertutup punya batas per liga."
+      },
+      {
+        "title": "Liga yang adil",
+        "text": "Saat membuat liga, kamu bisa mematikan boost apa pun untuk semua anggotanya. Pengaturan ini terkunci saat liga dimulai."
+      },
+      {
+        "title": "Membeli koin",
+        "text": "Paket koin dijual di toko dalam game. Membelinya opsional."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Keamanan",
+    "items": [
+      { "title": "Tanpa chat", "text": "Tidak ada chat di Liga Online, jadi manajer tidak bisa saling berkirim pesan." },
+      { "title": "Filter nama", "text": "Sebuah filter memblokir nama yang menyinggung." },
+      { "title": "Laporkan", "text": "Laporkan manajer atau liga dari dalam game. Laporan akan ditinjau." },
+      { "title": "Blokir", "text": "Blokir manajer mana pun. Nama mereka dan nama liga yang mereka buat disembunyikan di perangkatmu; batalkan lewat Profil > Diblokir." }
+    ]
+  },
+  "needs": {
+    "title": "Yang kamu butuhkan",
+    "items": [
+      "Koneksi internet. Kariernya bisa dimainkan offline; Liga Online tidak.",
+      "Versi game yang sudah diperbarui.",
+      "Profil online dengan nama manajer yang akan dilihat rival.",
+      "Disarankan: tautkan game ke Google Play Games di Android atau Game Center di iOS. Menautkan memberi hadiah awal dan menjaga ligamu serta koinmu di ponsel baru atau setelah instal ulang.",
+      "Opsional: notifikasi laga mengingatkanmu memberi instruksi sebelum laga dan memberi kabar soal hasil dan tawaran transfer. Kamu bisa mematikannya di Pengaturan kapan saja."
+    ]
+  },
+  "cta": {
+    "title": "Mulai liga pertamamu",
+    "text": "{game} gratis di iOS dan Android. Buat liga bareng teman atau ikut Liga Resmi malam ini."
+  },
+  "more": {
+    "features": "Semua fitur",
+    "champions": "{champions} champion"
+  }
+}

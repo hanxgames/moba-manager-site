@@ -1,0 +1,77 @@
+---
+/**
+ * Features page: one long page with anchored sections (src/components/features/sections.ts), each with a real
+ * in-game screen or in-game art. Exists in every language that has src/i18n/<lang>/features.json.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PageHero from '~/components/features/PageHero.astro';
+import TocNav from '~/components/features/TocNav.astro';
+import FeatureRow from '~/components/features/FeatureRow.astro';
+import Scenarios from '~/components/features/Scenarios.astro';
+import InfoPanels from '~/components/features/InfoPanels.astro';
+import { FEATURE_SECTIONS } from '~/components/features/sections';
+import { crumbUrl, featuresCopy } from '~/components/champions/copy';
+import { fmt, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl } from '~/i18n/routes';
+import { gameImage } from '~/lib/game';
+
+export const getStaticPaths = () => langStaticPaths('features');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = featuresCopy(lang);
+const common = strings(lang, 'common');
+
+const breadcrumbs = [
+  { name: common.breadcrumb.home, url: crumbUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('features', lang) },
+];
+
+const sections = FEATURE_SECTIONS.map((section, index) => ({ section, index }));
+const toc = FEATURE_SECTIONS.map((s) => ({ id: s.id, text: t.sections[s.key].nav }));
+const panels = sections.filter((s) => s.section.layout === 'panel');
+---
+
+<BaseLayout
+  lang={lang}
+  page="features"
+  title={fmt(t.meta.title)}
+  description={fmt(t.meta.description)}
+  breadcrumbs={breadcrumbs}
+>
+  <PageHero
+    lang={lang}
+    crumbs={breadcrumbs}
+    eyebrow={fmt(t.hero.eyebrow)}
+    title={fmt(t.hero.title)}
+    intro={[fmt(t.hero.intro)]}
+    image={gameImage('bg/island.jpg')}
+  />
+  <TocNav label={t.hero.toc} items={toc} />
+
+  <div class="sections">
+    {
+      sections.map(({ section, index }) =>
+        section.layout === 'row' ? (
+          <FeatureRow lang={lang} section={section} index={index} />
+        ) : section.layout === 'scenarios' ? (
+          <Scenarios lang={lang} section={section} index={index} />
+        ) : null,
+      )
+    }
+    {panels.length > 0 && <InfoPanels lang={lang} sections={panels} />}
+  </div>
+</BaseLayout>
+
+<style>
+  /* Height of the sticky "On this page" bar, used by the sections' scroll-margin-top (the header is covered by the
+     global scroll-padding-top). Two rows of chips on wide screens. */
+  .sections {
+    --toc-space: 64px;
+  }
+
+  @media (min-width: 900px) {
+    .sections {
+      --toc-space: 108px;
+    }
+  }
+</style>
