@@ -144,15 +144,17 @@ website field, so it must stay here if that field ever points at this domain.
 
 ## Search engines
 
-Two files in `public/` prove ownership and must stay there:
+Three files in `public/` prove ownership and must stay there:
 
 - `google4b71788bd7c4a0a6.html`: Google Search Console, property `https://mobamanager.tr/` (HanX Games Google
   account). Deleting it un-verifies the property.
+- `BingSiteAuth.xml`: Bing Webmaster Tools, site `https://mobamanager.tr/` (signed in with the same Google account).
 - `849170c2a866895d7eb867e1c9db8603.txt`: the IndexNow key. After a deploy with new or changed pages, run
   `node scripts/indexnow.mjs` (whole sitemap) or `node scripts/indexnow.mjs /news/ /tr/news/` (some paths) so Bing
   and the other IndexNow engines fetch them without waiting for a crawl.
 
-The sitemap is `https://mobamanager.tr/sitemap.xml` (also named in `robots.txt`); it is submitted in Search Console.
+The sitemap is `https://mobamanager.tr/sitemap.xml` (also named in `robots.txt`); it is submitted in Search Console
+and in Bing Webmaster Tools.
 
 ## Translating
 

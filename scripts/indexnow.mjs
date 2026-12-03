@@ -37,4 +37,5 @@ const res = await fetch(ENDPOINT, {
 });
 console.log(`IndexNow: ${urls.length} URLs sent, HTTP ${res.status} ${res.statusText}`);
 // 200 = accepted, 202 = accepted, key check pending. Anything else is an error (403 key, 422 URL/host, 429 too many).
+// The very first call for a new key can answer 403 although the key file is right; run the script once more.
 process.exit(res.status === 200 || res.status === 202 ? 0 : 1);
