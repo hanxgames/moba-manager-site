@@ -4,7 +4,7 @@
       "id": "2.1.2",
       "date": "2026-12-02",
       "android": "2.1.2",
-      "ios": null,
+      "ios": "1.1.2",
       "notes": {
         "en": [
           "Siege now lets you pick which lane to push: each lane shows the first enemy structure, the coach's suggestion and whether your team is nearby.",

@@ -23,8 +23,8 @@ export const GAME = {
   /** Live versions and the day of the newest one; refresh together with src/data/game/releases.json. */
   liveVersion: {
     android: '2.1.2',
-    ios: '1.1.1',
-    date: '2026-12-02',
+    ios: '1.1.2',
+    date: '2026-12-03',
   },
 } as const;
 

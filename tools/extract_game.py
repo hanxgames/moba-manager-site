@@ -40,7 +40,7 @@ NEVER_RELEASE: set[str] = set()             # versions numbered in the game repo
 # Releases the ledger's "Yayındaki sürümler" list does not show yet: Android version -> release day.
 RELEASED_OVERRIDE = {"2.1.2": "2026-12-02"}  # live on Google Play 2 Dec 2026 (ledger "Durum (2 Ara 2026 ~15:16)")
 # iOS builds still in review: the release is listed without an iOS version until they go live.
-IOS_PENDING = {"1.1.2"}
+IOS_PENDING: set[str] = set()   # iOS builds of a listed release still in review (1.1.2 went live 2026-12-03)
 DISPLAY_SCALE = 2.0                         # scripts/data/match_const.gd: on-screen time = simulation x 2
 
 # Image quality (brief)
