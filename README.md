@@ -142,6 +142,18 @@ canonical host; GitHub redirects `www` to it. A `public/CNAME` file is not neede
 `public/app-ads.txt` is a copy of the studio site's file: AdMob reads it from the host named in each store listing's
 website field, so it must stay here if that field ever points at this domain.
 
+## Search engines
+
+Two files in `public/` prove ownership and must stay there:
+
+- `google4b71788bd7c4a0a6.html`: Google Search Console, property `https://mobamanager.tr/` (HanX Games Google
+  account). Deleting it un-verifies the property.
+- `849170c2a866895d7eb867e1c9db8603.txt`: the IndexNow key. After a deploy with new or changed pages, run
+  `node scripts/indexnow.mjs` (whole sitemap) or `node scripts/indexnow.mjs /news/ /tr/news/` (some paths) so Bing
+  and the other IndexNow engines fetch them without waiting for a crawl.
+
+The sitemap is `https://mobamanager.tr/sitemap.xml` (also named in `robots.txt`); it is submitted in Search Console.
+
 ## Translating
 
 English (`src/i18n/en/*.json`) is the source. Each other language mirrors it file by file.
