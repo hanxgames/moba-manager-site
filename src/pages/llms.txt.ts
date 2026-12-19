@@ -49,7 +49,7 @@ export const GET: APIRoute = () => {
     `- App Store: ${STORES.appStore}`,
     `- Google Play: ${STORES.googlePlay}`,
     `- Contact: ${CONTACT.email}`,
-    `- Community: ${SOCIAL.reddit}`,
+    `- Community: Reddit ${SOCIAL.reddit}, Discord ${SOCIAL.discord}`,
     '',
   );
 

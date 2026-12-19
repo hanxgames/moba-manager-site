@@ -30,6 +30,10 @@
     "title": "Setz dich auf die Coach-Bank",
     "text": "Lade {gameFull} herunter, unterschreibe deinen ersten Vertrag und bau ein Team, das den Draft gewinnt. Die ganze Karriere lässt sich offline spielen."
   },
+  "community": {
+    "title": "Community",
+    "text": "News, Tipps und andere Manager: Tritt unserem Discord-Server und unserer Reddit-Community bei."
+  },
   "footer": {
     "about": "{gameFull} ist ein MOBA-Esport-Managerspiel für iOS und Android von {developer}.",
     "game": "Spiel",

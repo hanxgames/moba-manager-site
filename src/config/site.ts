@@ -94,6 +94,8 @@ export const SOCIAL = {
   /** Indonesian TikTok account; shown instead of the main one on Indonesian pages. */
   tiktokId: 'https://www.tiktok.com/@mobamanager.id',
   reddit: 'https://www.reddit.com/r/MobaManager/',
+  /** HanX Games Community server; permanent invite (no expiry), the same one the game's Community buttons open. */
+  discord: 'https://discord.gg/eDR6Ztxdkh',
 } as const;
 
 export const CONTACT = {

@@ -30,6 +30,10 @@
     "title": "Koçluk koltuğuna otur",
     "text": "{gameFull} oyununu indir, ilk sözleşmeni imzala ve draftı kazanan bir takım kur. Tüm kariyer internetsiz oynanır."
   },
+  "community": {
+    "title": "Topluluk",
+    "text": "Duyurular, ipuçları ve diğer menajerler: Discord sunucumuza ve Reddit topluluğumuza katıl."
+  },
   "footer": {
     "about": "{gameFull}, {developer} tarafından yapılan, iOS ve Android için bir MOBA e-spor menajerlik oyunudur.",
     "game": "Oyun",

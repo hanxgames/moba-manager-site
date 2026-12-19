@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "How do I send feedback or report a bug?",
           "a": [
-            "Use the Feedback form in the game: open it from Settings or from the Game Guide, send your bug report, suggestion or idea, and read the developer's reply in the game. The form is available from version 2.1.1 on Android and 1.1.1 on iOS. You can also email [{email}](email) or post in the [r/MobaManager](reddit) community on Reddit."
+            "Use the Feedback form in the game: open it from Settings or from the Game Guide, send your bug report, suggestion or idea, and read the developer's reply in the game. The form is available from version 2.1.1 on Android and 1.1.1 on iOS. You can also email [{email}](email), post in the [r/MobaManager](reddit) community on Reddit or ask on our [Discord server](discord)."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "Where can I follow updates and news?",
           "a": [
-            "Every update is listed with its notes on the [news page](page:news). {developer} also posts on [Instagram](instagram) and [TikTok](tiktok), and players meet in [r/MobaManager](reddit) on Reddit."
+            "Every update is listed with its notes on the [news page](page:news). {developer} also posts on [Instagram](instagram) and [TikTok](tiktok), and players meet in [r/MobaManager](reddit) on Reddit and on our [Discord server](discord)."
           ]
         }
       ]

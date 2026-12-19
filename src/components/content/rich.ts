@@ -9,7 +9,7 @@
  *   appStore | googlePlay            store pages (Play link carries the site referrer)
  *   email                            mailto: the contact address
  *   privacy | deleteAccount          the privacy policy, or its "delete your account" section
- *   instagram | tiktok | reddit      social accounts (TikTok switches to the Indonesian account on /id/)
+ *   instagram | tiktok | reddit | discord   social accounts (TikTok switches to the Indonesian account on /id/)
  *
  * {placeholders} are filled first with fmt() (site constants plus {email}); an unknown link key fails the build, so
  * a typo in a translation cannot ship as a dead link.
@@ -81,6 +81,8 @@ export function resolveLink(key: string, lang: Lang, placement = 'content'): { h
       return { href: lang === 'id' ? SOCIAL.tiktokId : SOCIAL.tiktok, external: true };
     case 'reddit':
       return { href: SOCIAL.reddit, external: true };
+    case 'discord':
+      return { href: SOCIAL.discord, external: true };
     default:
       throw new Error(`Unknown link key "${key}". See src/components/content/rich.ts for the list.`);
   }

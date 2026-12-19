@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "¿Cómo envío comentarios o reporto un bug en Moba Manager?",
           "a": [
-            "Usa el formulario de Comentarios del juego: ábrelo desde Ajustes o desde la Guía del juego, envía tu reporte de bug, sugerencia o idea, y lee la respuesta del desarrollador en el juego. El formulario está disponible desde la versión 2.1.1 en Android y la 1.1.1 en iOS. También puedes escribir a [{email}](email) o publicar en la comunidad [r/MobaManager](reddit) de Reddit."
+            "Usa el formulario de Comentarios del juego: ábrelo desde Ajustes o desde la Guía del juego, envía tu reporte de bug, sugerencia o idea, y lee la respuesta del desarrollador en el juego. El formulario está disponible desde la versión 2.1.1 en Android y la 1.1.1 en iOS. También puedes escribir a [{email}](email), publicar en la comunidad [r/MobaManager](reddit) de Reddit o preguntar en nuestro [servidor de Discord](discord)."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "¿Dónde puedo seguir las novedades de Moba Manager?",
           "a": [
-            "Cada actualización aparece con sus notas en la [página de noticias](page:news). {developer} también publica en [Instagram](instagram) y [TikTok](tiktok), y los jugadores se reúnen en [r/MobaManager](reddit) de Reddit."
+            "Cada actualización aparece con sus notas en la [página de noticias](page:news). {developer} también publica en [Instagram](instagram) y [TikTok](tiktok), y los jugadores se reúnen en [r/MobaManager](reddit) de Reddit y en nuestro [servidor de Discord](discord)."
           ]
         }
       ]

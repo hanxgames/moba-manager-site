@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "Wie schicke ich Feedback oder melde einen Fehler?",
           "a": [
-            "Nutze das Feedback-Formular im Spiel: Öffne es über die Optionen oder den Spielguide, schick deinen Fehlerbericht, Vorschlag oder deine Idee ab und lies die Antwort des Entwicklers im Spiel. Das Formular gibt es ab Version 2.1.1 auf Android und 1.1.1 auf iOS. Du kannst auch eine E-Mail an [{email}](email) schreiben oder in der Community [r/MobaManager](reddit) auf Reddit posten."
+            "Nutze das Feedback-Formular im Spiel: Öffne es über die Optionen oder den Spielguide, schick deinen Fehlerbericht, Vorschlag oder deine Idee ab und lies die Antwort des Entwicklers im Spiel. Das Formular gibt es ab Version 2.1.1 auf Android und 1.1.1 auf iOS. Du kannst auch eine E-Mail an [{email}](email) schreiben, in der Community [r/MobaManager](reddit) auf Reddit posten oder auf unserem [Discord-Server](discord) fragen."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "Wo erfahre ich von Updates und News?",
           "a": [
-            "Jedes Update steht mit seinen Notizen auf der [News-Seite](page:news). {developer} postet außerdem auf [Instagram](instagram) und [TikTok](tiktok), und Spieler treffen sich in [r/MobaManager](reddit) auf Reddit."
+            "Jedes Update steht mit seinen Notizen auf der [News-Seite](page:news). {developer} postet außerdem auf [Instagram](instagram) und [TikTok](tiktok), und Spieler treffen sich in [r/MobaManager](reddit) auf Reddit und auf unserem [Discord-Server](discord)."
           ]
         }
       ]

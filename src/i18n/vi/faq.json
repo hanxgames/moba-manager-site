@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "Làm sao gửi phản hồi hoặc báo lỗi?",
           "a": [
-            "Hãy dùng biểu mẫu Phản hồi trong game: mở từ Cài đặt hoặc từ Hướng dẫn game, gửi báo cáo lỗi, đề xuất hoặc ý tưởng của bạn, rồi đọc câu trả lời của nhà phát triển ngay trong game. Biểu mẫu có từ phiên bản 2.1.1 trên Android và 1.1.1 trên iOS. Bạn cũng có thể gửi email tới [{email}](email) hoặc đăng bài trong cộng đồng [r/MobaManager](reddit) trên Reddit."
+            "Hãy dùng biểu mẫu Phản hồi trong game: mở từ Cài đặt hoặc từ Hướng dẫn game, gửi báo cáo lỗi, đề xuất hoặc ý tưởng của bạn, rồi đọc câu trả lời của nhà phát triển ngay trong game. Biểu mẫu có từ phiên bản 2.1.1 trên Android và 1.1.1 trên iOS. Bạn cũng có thể gửi email tới [{email}](email), đăng bài trong cộng đồng [r/MobaManager](reddit) trên Reddit hoặc hỏi trong [máy chủ Discord](discord) của chúng tôi."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "Tôi theo dõi cập nhật và tin tức ở đâu?",
           "a": [
-            "Mọi bản cập nhật đều được liệt kê kèm ghi chú ở [trang tin tức](page:news). {developer} cũng đăng bài trên [Instagram](instagram) và [TikTok](tiktok), và người chơi gặp nhau ở [r/MobaManager](reddit) trên Reddit."
+            "Mọi bản cập nhật đều được liệt kê kèm ghi chú ở [trang tin tức](page:news). {developer} cũng đăng bài trên [Instagram](instagram) và [TikTok](tiktok), và người chơi gặp nhau ở [r/MobaManager](reddit) trên Reddit và trong [máy chủ Discord](discord) của chúng tôi."
           ]
         }
       ]

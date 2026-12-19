@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "Geri bildirimi ya da hata bildirimini nasıl gönderirim?",
           "a": [
-            "Oyundaki Geri Bildirim formunu kullan: Ayarlar'dan ya da Oyun Kılavuzu'ndan aç, hata bildirimini, önerini ya da fikrini gönder ve geliştiricinin yanıtını oyunda oku. Form Android'de 2.1.1, iOS'ta 1.1.1 sürümünden itibaren var. Ayrıca [{email}](email) adresine e-posta atabilir ya da Reddit'teki [r/MobaManager](reddit) topluluğunda yazabilirsin."
+            "Oyundaki Geri Bildirim formunu kullan: Ayarlar'dan ya da Oyun Kılavuzu'ndan aç, hata bildirimini, önerini ya da fikrini gönder ve geliştiricinin yanıtını oyunda oku. Form Android'de 2.1.1, iOS'ta 1.1.1 sürümünden itibaren var. Ayrıca [{email}](email) adresine e-posta atabilir, Reddit'teki [r/MobaManager](reddit) topluluğunda yazabilir ya da [Discord sunucumuzda](discord) sorabilirsin."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "Güncellemeleri ve haberleri nereden takip edebilirim?",
           "a": [
-            "Her güncelleme notlarıyla birlikte [haberler sayfasında](page:news) listelenir. {developer} ayrıca [Instagram](instagram) ve [TikTok](tiktok) üzerinden paylaşım yapar, oyuncular da Reddit'teki [r/MobaManager](reddit) topluluğunda buluşur."
+            "Her güncelleme notlarıyla birlikte [haberler sayfasında](page:news) listelenir. {developer} ayrıca [Instagram](instagram) ve [TikTok](tiktok) üzerinden paylaşım yapar, oyuncular da Reddit'teki [r/MobaManager](reddit) topluluğunda ve [Discord sunucumuzda](discord) buluşur."
           ]
         }
       ]

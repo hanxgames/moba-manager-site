@@ -30,6 +30,10 @@
     "title": "Duduki kursi pelatih",
     "text": "Unduh {gameFull}, teken kontrak pertamamu, dan bangun tim yang menang di draft. Seluruh kariernya bisa dimainkan offline."
   },
+  "community": {
+    "title": "Komunitas",
+    "text": "Info terbaru, tips, dan sesama manajer: gabung ke server Discord dan komunitas Reddit kami."
+  },
   "footer": {
     "about": "{gameFull} adalah game manajer esports MOBA untuk iOS dan Android dari {developer}.",
     "game": "Game",

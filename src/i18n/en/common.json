@@ -30,6 +30,10 @@
     "title": "Take the coach's seat",
     "text": "Download {gameFull}, sign your first contract and build a team that wins the draft. The whole career plays offline."
   },
+  "community": {
+    "title": "Community",
+    "text": "News, tips and fellow managers: join our Discord server and Reddit community."
+  },
   "footer": {
     "about": "{gameFull} is a MOBA esports manager game for iOS and Android by {developer}.",
     "game": "Game",

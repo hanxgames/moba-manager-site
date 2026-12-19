@@ -1,11 +1,14 @@
 ---
 /**
- * The download block (#download): final call to action with both store badges. Rendered by BaseLayout on every
- * page, so the PLAY FREE fallback link always has a target.
+ * The download block (#download): final call to action with both store badges, then the community row (Discord +
+ * Reddit, the same links as the game's Community buttons). Rendered by BaseLayout on every page, so the PLAY FREE
+ * fallback link always has a target.
  */
 import { Image } from 'astro:assets';
+import { SOCIAL } from '~/config/site';
 import { fmt, strings, type Lang } from '~/i18n';
 import { cutout, sky } from '~/lib/game';
+import Icon from './Icon.astro';
 import StoreBadges from './StoreBadges.astro';
 import PlaybookLines from './PlaybookLines.astro';
 
@@ -42,6 +45,24 @@ const hero = cutout('coach');
       <h2 id="download-title" class="display title">{t.download.title}</h2>
       <p class="text">{fmt(t.download.text)}</p>
       <StoreBadges lang={lang} placement="download" size="lg" class="badges" />
+      <div id="community" class="community">
+        <h3 class="eyebrow community-title">{t.community.title}</h3>
+        <p class="community-text">{t.community.text}</p>
+        <ul class="community-links" role="list" aria-label={t.community.title}>
+          <li>
+            <a class="community-btn community-btn--discord" href={SOCIAL.discord} rel="noopener">
+              <Icon name="discord" size={26} />
+              <span lang="en" translate="no">Discord</span>
+            </a>
+          </li>
+          <li>
+            <a class="community-btn community-btn--reddit" href={SOCIAL.reddit} rel="noopener">
+              <Icon name="reddit" size={26} />
+              <span lang="en" translate="no">Reddit</span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -107,6 +128,89 @@ const hero = cutout('coach');
   .card :global(.badges) {
     justify-content: center;
     margin-top: 24px;
+  }
+
+  .community {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid rgb(255 201 74 / 0.18);
+  }
+
+  .community-title {
+    margin: 0;
+  }
+
+  .community-text {
+    max-width: 44ch;
+    margin: 8px auto 0;
+    color: var(--text-muted);
+  }
+
+  .community-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 18px 0 0;
+    padding: 0;
+  }
+
+  /* Brand-coloured buttons (Discord blurple, Reddit orange-red), like the game's Community buttons. */
+  .community-btn {
+    --brand: #5865f2;
+    --brand-dark: #3c45a5;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    min-width: 160px;
+    justify-content: center;
+    padding: 0.5em 1.4em;
+    border: 1px solid rgb(255 255 255 / 0.55);
+    border-radius: var(--radius-m);
+    background: var(--brand);
+    color: #fff;
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.2rem;
+    letter-spacing: 0.03em;
+    line-height: 1;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.35),
+      0 3px 0 var(--brand-dark),
+      0 8px 18px rgb(0 0 0 / 0.35);
+    transition: transform 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out), filter 0.18s var(--ease-out);
+  }
+
+  .community-btn :global(svg) {
+    flex: none;
+  }
+
+  .community-btn--reddit {
+    --brand: #ff4500;
+    --brand-dark: #a82e00;
+  }
+
+  .community-btn:hover {
+    color: #fff;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+  }
+
+  .community-btn:active {
+    transform: translateY(2px);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.35),
+      0 1px 0 var(--brand-dark),
+      0 4px 10px rgb(0 0 0 / 0.35);
+  }
+
+  .community-btn:focus-visible {
+    outline: 3px solid var(--gold-300);
+    outline-offset: 3px;
   }
 
   .cut {

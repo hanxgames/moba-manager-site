@@ -163,7 +163,7 @@
           "id": "feedback",
           "q": "Bagaimana cara mengirim masukan atau melaporkan bug Moba Manager?",
           "a": [
-            "Pakai formulir Masukan di dalam game: buka dari Pengaturan atau dari Panduan Game, kirim laporan bug, saran, atau idemu, dan baca balasan developer di dalam game. Formulirnya tersedia mulai versi 2.1.1 di Android dan 1.1.1 di iOS. Kamu juga bisa mengirim email ke [{email}](email) atau memposting di komunitas [r/MobaManager](reddit) di Reddit."
+            "Pakai formulir Masukan di dalam game: buka dari Pengaturan atau dari Panduan Game, kirim laporan bug, saran, atau idemu, dan baca balasan developer di dalam game. Formulirnya tersedia mulai versi 2.1.1 di Android dan 1.1.1 di iOS. Kamu juga bisa mengirim email ke [{email}](email), memposting di komunitas [r/MobaManager](reddit) di Reddit, atau bertanya di [server Discord](discord) kami."
           ]
         },
         {
@@ -177,7 +177,7 @@
           "id": "news",
           "q": "Di mana bisa mengikuti update dan berita Moba Manager?",
           "a": [
-            "Setiap update tercantum beserta catatannya di [halaman berita](page:news). {developer} juga memposting di [Instagram](instagram) dan [TikTok](tiktok), dan para pemain berkumpul di [r/MobaManager](reddit) di Reddit."
+            "Setiap update tercantum beserta catatannya di [halaman berita](page:news). {developer} juga memposting di [Instagram](instagram) dan [TikTok](tiktok), dan para pemain berkumpul di [r/MobaManager](reddit) di Reddit dan di [server Discord](discord) kami."
           ]
         }
       ]

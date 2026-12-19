@@ -30,6 +30,10 @@
     "title": "Ocupa el puesto de entrenador",
     "text": "Descarga {gameFull}, firma tu primer contrato y arma un equipo que gane el draft. Toda la carrera se juega sin internet."
   },
+  "community": {
+    "title": "Comunidad",
+    "text": "Novedades, consejos y otros mánagers: únete a nuestro servidor de Discord y a nuestra comunidad de Reddit."
+  },
   "footer": {
     "about": "{gameFull} es un juego de mánager de esports MOBA para iOS y Android de {developer}.",
     "game": "Juego",

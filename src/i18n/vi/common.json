@@ -30,6 +30,10 @@
     "title": "Ngồi vào ghế HLV",
     "text": "Tải {gameFull}, ký hợp đồng đầu tiên và xây dựng một đội tuyển thắng ngay từ khâu cấm chọn. Toàn bộ sự nghiệp chơi được offline."
   },
+  "community": {
+    "title": "Cộng đồng",
+    "text": "Tin tức, mẹo hay và các quản lý khác: tham gia máy chủ Discord và cộng đồng Reddit của chúng tôi."
+  },
   "footer": {
     "about": "{gameFull} là game quản lý esports MOBA dành cho iOS và Android của {developer}.",
     "game": "Game",

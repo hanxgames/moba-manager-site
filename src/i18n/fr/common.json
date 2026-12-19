@@ -30,6 +30,10 @@
     "title": "Prends la place du coach",
     "text": "Télécharge {gameFull}, signe ton premier contrat et monte une équipe qui gagne la draft. Toute la carrière se joue hors ligne."
   },
+  "community": {
+    "title": "Communauté",
+    "text": "Actus, astuces et autres managers : rejoins notre serveur Discord et notre communauté Reddit."
+  },
   "footer": {
     "about": "{gameFull} est un jeu de manager esport MOBA pour iOS et Android, créé par {developer}.",
     "game": "Jeu",

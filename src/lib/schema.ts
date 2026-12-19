@@ -35,7 +35,7 @@ export async function organizationNode(): Promise<JsonLdNode> {
     url: absoluteUrl(''),
     ...(logo && { logo: { '@type': 'ImageObject', url: logo } }),
     email: CONTACT.email,
-    sameAs: [STORES.appStore, STORES.googlePlay, SOCIAL.instagram, SOCIAL.tiktok, SOCIAL.reddit],
+    sameAs: [STORES.appStore, STORES.googlePlay, SOCIAL.instagram, SOCIAL.tiktok, SOCIAL.reddit, SOCIAL.discord],
   };
 }
 

@@ -30,6 +30,10 @@
     "title": "Assuma o posto de técnico",
     "text": "Baixe o {gameFull}, assine seu primeiro contrato e monte um time que vence o draft. Dá para jogar a carreira inteira offline."
   },
+  "community": {
+    "title": "Comunidade",
+    "text": "Novidades, dicas e outros managers: entre no nosso servidor do Discord e na nossa comunidade do Reddit."
+  },
   "footer": {
     "about": "{gameFull} é um jogo de manager de esports de MOBA para iOS e Android, da {developer}.",
     "game": "Jogo",
