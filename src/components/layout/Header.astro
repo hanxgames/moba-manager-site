@@ -1,9 +1,12 @@
 ---
 /**
- * Site header: wordmark, main nav (from src/config/nav.ts), language switch, PLAY FREE.
- * Below 960px the nav folds into a <details> menu, so it works without JS.
+ * Site header: wordmark, main nav (from src/config/nav.ts), Discord + Reddit buttons, language switch, PLAY FREE.
+ * Below 1100px the nav folds into a <details> menu, so it works without JS (it was 1000px before the Discord + Reddit
+ * buttons: French nav + buttons + PLAY FREE need about 980px of bar). Below 576px the Discord + Reddit buttons move
+ * into that menu (narrower, the bar squeezes the wordmark in de/fr). 1100-1199px uses tighter nav padding.
  */
 import { HEADER_NAV } from '~/config/nav';
+import { SOCIAL } from '~/config/site';
 import { fmt, strings, type Lang } from '~/i18n';
 import { pageUrl, type PageKey, type Params } from '~/i18n/routes';
 import { resolveNav } from '~/lib/nav';
@@ -23,6 +26,10 @@ const { lang, page, params } = Astro.props;
 const t = strings(lang, 'common');
 const links = resolveNav(HEADER_NAV, lang);
 const home = pageUrl('home', lang) ?? withBase('');
+const community = [
+  { key: 'discord', name: 'Discord', href: SOCIAL.discord },
+  { key: 'reddit', name: 'Reddit', href: SOCIAL.reddit },
+] as const;
 ---
 
 <header class="site-header">
@@ -46,6 +53,17 @@ const home = pageUrl('home', lang) ?? withBase('');
     </nav>
 
     <div class="actions">
+      <ul class="social" role="list" aria-label={t.community.title}>
+        {
+          community.map((c) => (
+            <li>
+              <a class={`soc soc--${c.key}`} href={c.href} rel="noopener" aria-label={c.name} title={c.name}>
+                <Icon name={c.key} size={22} />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
       <LangSwitch lang={lang} page={page} params={params} class="lang-header" />
       <PlayFree lang={lang} placement="header" class="play" />
       <details class="menu" data-dismissable>
@@ -67,6 +85,18 @@ const home = pageUrl('home', lang) ?? withBase('');
             }
           </ul>
           <LangSwitch lang={lang} page={page} params={params} variant="list" />
+          <ul class="menu-social" role="list" aria-label={t.community.title}>
+            {
+              community.map((c) => (
+                <li>
+                  <a class={`menu-soc soc--${c.key}`} href={c.href} rel="noopener">
+                    <Icon name={c.key} size={24} />
+                    <span lang="en" translate="no">{c.name}</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
         </nav>
       </details>
     </div>
@@ -135,6 +165,53 @@ const home = pageUrl('home', lang) ?? withBase('');
     font-size: clamp(0.82rem, 3.4vw, 0.98rem);
     margin-left: 4px;
     text-align: center;
+  }
+
+  /* Discord + Reddit: small brand-coloured squares (Discord blurple, Reddit orange-red). */
+  .soc--discord {
+    --brand: #5865f2;
+  }
+
+  .soc--reddit {
+    --brand: #ff4500;
+  }
+
+  .social {
+    display: none;
+    gap: 6px;
+    margin: 0 4px 0 0;
+    padding: 0;
+  }
+
+  .soc {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgb(255 255 255 / 0.45);
+    border-radius: 9px;
+    background: var(--brand);
+    color: #fff;
+    box-shadow: 0 2px 0 rgb(0 0 0 / 0.35);
+    transition: transform 0.18s var(--ease-out), filter 0.18s var(--ease-out);
+  }
+
+  .soc:hover {
+    color: #fff;
+    filter: brightness(1.12);
+    transform: translateY(-1px);
+  }
+
+  .soc:focus-visible,
+  .menu-soc:focus-visible {
+    outline: 3px solid var(--gold-300);
+    outline-offset: 2px;
+  }
+
+  @media (min-width: 576px) {
+    .social {
+      display: flex;
+    }
   }
 
   /* On small phones the language list lives in the menu panel. */
@@ -211,13 +288,39 @@ const home = pageUrl('home', lang) ?? withBase('');
     border-top: 1px solid rgb(255 201 74 / 0.14);
   }
 
+  .menu-panel .menu-social {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .menu-panel .menu-social li + li {
+    border-top: 0;
+  }
+
+  .menu-panel .menu-soc,
+  .menu-panel .menu-soc:hover {
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid rgb(255 255 255 / 0.45);
+    background: var(--brand);
+    color: #fff;
+  }
+
+  @media (min-width: 576px) {
+    .menu-panel .menu-social {
+      display: none;
+    }
+  }
+
   @media (min-width: 400px) {
     .brand :global(.wordmark) {
       max-width: 150px;
     }
   }
 
-  @media (min-width: 1000px) {
+  @media (min-width: 1100px) {
     .brand :global(.wordmark) {
       height: 50px;
       max-width: 170px;
@@ -282,6 +385,18 @@ const home = pageUrl('home', lang) ?? withBase('');
       padding-inline: 1.25em;
       font-size: 1.1rem;
       min-height: 44px;
+    }
+  }
+
+  /* 1100-1199px: tighter nav links, so the Discord + Reddit buttons fit in every language. */
+  @media (min-width: 1100px) and (max-width: 1199px) {
+    .nav-desktop a {
+      padding: 0 9px;
+    }
+
+    .nav-desktop a::after {
+      left: 9px;
+      right: 9px;
     }
   }
 </style>
