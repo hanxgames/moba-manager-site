@@ -95,7 +95,7 @@ export const SOCIAL = {
   tiktokId: 'https://www.tiktok.com/@mobamanager.id',
   reddit: 'https://www.reddit.com/r/MobaManager/',
   /** HanX Games Community server; permanent invite (no expiry), the same one the game's Community buttons open. */
-  discord: 'https://discord.gg/eDR6Ztxdkh',
+  discord: 'https://discord.gg/hanxgames',
 } as const;
 
 export const CONTACT = {
