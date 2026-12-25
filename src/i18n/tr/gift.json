@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Moba Manager Yılbaşı Hediyesi: 10 Oyuncuya Ücretsiz Pro",
+    "heading": "Yılbaşı Hediyesi",
+    "description": "10 oyuncuya ücretsiz Moba Manager Pro hediye ediyoruz. Kura 30 Aralık'ta: Discord'da katıl, adları ve canlı kurayı bu sayfada izle.",
+    "ogAlt": "Karlı arena şehrinde kırmızı kurdeleli lacivert hediye sandığı ve Moba Manager logosu"
+  },
+  "title": "{game} Yılbaşı Hediyesi",
+  "intro": "10 oyuncuya ücretsiz Moba Manager Pro hediye ediyoruz. Kazananları kura belirler.",
+  "untilDraw": "Kuraya kalan süre",
+  "untilStart": "Başlamasına kalan süre",
+  "preparing": "Kura hazırlanıyor",
+  "units": [
+    "gün",
+    "saat",
+    "dakika",
+    "saniye"
+  ],
+  "join": "Discord'da katıl",
+  "openDiscord": "Discord'a git",
+  "count": "{n} kişi katıldı",
+  "first": "İlk katılan sen ol",
+  "joined": "{ad} katıldı",
+  "steps": [
+    "Sunucuya gir ve {game} rolünü al",
+    "{kanal} kanalındaki duyuruya {game} ikonunu {ikon} bırak",
+    "{zaman} burada ol"
+  ],
+  "stepsLabel": "Nasıl katılırsın",
+  "note": "Katılınca Discord adın bu sayfada görünür.",
+  "drawing": "Kura çekiliyor",
+  "winner": "Kazanan 1 kişi. İyi yıllar!",
+  "winners": "Kazanan {n} kişi. İyi yıllar!",
+  "nobody": "Bu kuraya katılan olmadı. İyi yıllar!",
+  "code": "Kodunu Discord'dan özel mesajla göndereceğiz.",
+  "safety": "Kod için senden asla şifre ya da ödeme istemeyiz.",
+  "legal": "Bu çekilişi HanX Games düzenler; Discord, Google ve Apple'ın sponsorluğu ya da ilgisi yoktur."
+}

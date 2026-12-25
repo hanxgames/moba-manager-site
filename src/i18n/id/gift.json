@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Hadiah Tahun Baru Moba Manager: Pro Gratis untuk 10 Pemain",
+    "heading": "Hadiah Tahun Baru",
+    "description": "Kami membagikan Moba Manager Pro gratis untuk 10 pemain. Undian 30 Desember: ikut di Discord, lalu tonton nama peserta dan undian langsung di sini.",
+    "ogAlt": "Peti hadiah biru tua berpita merah di kota arena bersalju pada malam hari, dengan logo Moba Manager"
+  },
+  "title": "Hadiah Tahun Baru {game}",
+  "intro": "Kami membagikan Moba Manager Pro gratis untuk 10 pemain. Pemenang dipilih lewat undian.",
+  "untilDraw": "Waktu menuju undian",
+  "untilStart": "Waktu menuju mulai",
+  "preparing": "Undian sedang disiapkan",
+  "units": [
+    "hari",
+    "jam",
+    "menit",
+    "detik"
+  ],
+  "join": "Ikut di Discord",
+  "openDiscord": "Buka Discord",
+  "count": "{n} orang ikut",
+  "first": "Jadilah yang pertama ikut",
+  "joined": "{ad} ikut",
+  "steps": [
+    "Masuk ke server dan ambil peran {game}",
+    "Beri reaksi ikon {game} {ikon} pada pengumuman di {kanal}",
+    "Hadir di sini: {zaman}"
+  ],
+  "stepsLabel": "Cara ikut",
+  "note": "Saat ikut, nama Discord-mu tampil di halaman ini.",
+  "drawing": "Mengundi pemenang",
+  "winner": "Inilah pemenangnya. Selamat Tahun Baru!",
+  "winners": "Inilah {n} pemenang. Selamat Tahun Baru!",
+  "nobody": "Tidak ada yang ikut undian ini. Selamat Tahun Baru!",
+  "code": "Kami akan mengirim kodemu lewat pesan langsung di Discord.",
+  "safety": "Kami tidak akan pernah meminta kata sandi atau pembayaran.",
+  "legal": "Undian ini diselenggarakan oleh HanX Games. Tidak disponsori oleh atau terafiliasi dengan Discord, Google, atau Apple."
+}

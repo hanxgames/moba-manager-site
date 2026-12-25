@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Quà Năm Mới Moba Manager: 10 Người Chơi Nhận Pro",
+    "heading": "Quà Năm Mới",
+    "description": "Chúng tôi tặng Moba Manager Pro miễn phí cho 10 người chơi. Bốc thăm ngày 30 tháng 12: tham gia trên Discord và xem bốc thăm trực tiếp tại đây.",
+    "ogAlt": "Rương quà xanh đậm thắt nơ đỏ giữa thành phố đấu trường phủ tuyết về đêm, cùng logo Moba Manager"
+  },
+  "title": "Quà Năm Mới {game}",
+  "intro": "Chúng tôi tặng Moba Manager Pro miễn phí cho 10 người chơi. Người thắng được chọn bằng bốc thăm.",
+  "untilDraw": "Thời gian đến lúc bốc thăm",
+  "untilStart": "Thời gian đến lúc bắt đầu",
+  "preparing": "Đang chuẩn bị bốc thăm",
+  "units": [
+    "ngày",
+    "giờ",
+    "phút",
+    "giây"
+  ],
+  "join": "Tham gia trên Discord",
+  "openDiscord": "Mở Discord",
+  "count": "{n} người đã tham gia",
+  "first": "Hãy là người đầu tiên tham gia",
+  "joined": "{ad} đã tham gia",
+  "steps": [
+    "Vào máy chủ và nhận vai trò {game}",
+    "Thả biểu tượng {game} {ikon} vào thông báo ở kênh {kanal}",
+    "Quay lại đây: {zaman}"
+  ],
+  "stepsLabel": "Cách tham gia",
+  "note": "Khi tham gia, tên Discord của bạn sẽ hiện trên trang này.",
+  "drawing": "Đang bốc thăm người thắng",
+  "winner": "Đã có người thắng. Chúc mừng năm mới!",
+  "winners": "{n} người thắng. Chúc mừng năm mới!",
+  "nobody": "Không có ai tham gia lần bốc thăm này. Chúc mừng năm mới!",
+  "code": "Chúng tôi sẽ gửi mã cho bạn qua tin nhắn riêng trên Discord.",
+  "safety": "Chúng tôi không bao giờ hỏi mật khẩu hay yêu cầu thanh toán.",
+  "legal": "Chương trình do HanX Games tổ chức. Không được Discord, Google hay Apple tài trợ hoặc liên kết."
+}

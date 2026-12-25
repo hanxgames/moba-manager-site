@@ -42,6 +42,8 @@ export const PAGES = {
   faq: { ns: 'faq', path: 'faq/' },
   compare: { ns: 'genre', path: 'esports-manager-games/' },
   press: { ns: 'press', path: 'press/' },
+  /** New Year draw (30 Dec 2026). Temporary page: linked from Discord, not from the site's nav or sitemap. */
+  gift: { ns: 'gift', path: 'gift/', noSitemap: true },
 } satisfies Record<string, PageDef>;
 
 export type PageKey = keyof typeof PAGES;

@@ -21,11 +21,13 @@ interface Props {
   jsonLd?: JsonLdNode[];
   breadcrumbs?: Crumb[];
   noindex?: boolean;
+  /** Share image under public/ for this page instead of the language's default one (1200x630). */
+  ogImage?: { path: string; alt: string };
   /** Show the download block before the footer (default true). */
   download?: boolean;
 }
 
-const { lang, page, params, title, description, jsonLd, breadcrumbs, noindex, download = true } = Astro.props;
+const { lang, page, params, title, description, jsonLd, breadcrumbs, noindex, ogImage, download = true } = Astro.props;
 const t = strings(lang, 'common');
 ---
 
@@ -41,6 +43,7 @@ const t = strings(lang, 'common');
       jsonLd={jsonLd}
       breadcrumbs={breadcrumbs}
       noindex={noindex}
+      ogImage={ogImage}
     />
   </head>
   <body>

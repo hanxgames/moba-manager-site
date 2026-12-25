@@ -1,0 +1,134 @@
+---
+/**
+ * New Year draw: 10 players win Moba Manager Pro. The scene (countdown, names around the chest, the live draw, the
+ * result) is driven by src/scripts/gift.js, which reads the public list from the draw server every 60 s.
+ * Copy: src/i18n/<lang>/gift.json. Looks: src/styles/gift.css. Art: src/assets/gift.
+ */
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import '~/styles/gift.css';
+import { GAME, GIFT, SOCIAL } from '~/config/site';
+import { LANG_META, strings, type Lang } from '~/i18n';
+import { langStaticPaths, pageAbsoluteUrl } from '~/i18n/routes';
+import { needGameImage } from '~/lib/game';
+import night from '~/assets/gift/night.webp';
+import nightTall from '~/assets/gift/night-tall.webp';
+import chestClosed from '~/assets/gift/chest-closed.webp';
+import chestOpen from '~/assets/gift/chest-open.webp';
+import chestLid from '~/assets/gift/chest-lid.webp';
+
+export const getStaticPaths = () => langStaticPaths('gift');
+
+const { lang } = Astro.props as { lang: Lang };
+const t = strings(lang, 'gift');
+const c = strings(lang, 'common');
+const intl = LANG_META[lang].intl;
+
+const crumbs = [
+  { name: c.breadcrumb.home, url: pageAbsoluteUrl('home', lang) },
+  { name: t.meta.heading, url: pageAbsoluteUrl('gift', lang) },
+];
+
+/** Split "a {x} b" into text and slot parts; the slots are filled with markup below. */
+const parts = (text: string) => text.split(/(\{\w+\})/).filter(Boolean);
+
+/** Draw time in the page itself (no JS, first paint); the script swaps in the visitor's own time zone. */
+const drawAt = new Intl.DateTimeFormat(intl, {
+  month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit',
+  timeZone: lang === 'tr' ? 'Europe/Istanbul' : 'UTC',
+  ...(lang === 'tr' ? {} : { timeZoneName: 'short' }),
+}).format(new Date(GIFT.drawAt));
+
+/** Strings the script needs. Names in the live list never pass through here: the script prints them as text only. */
+const scriptStrings = {
+  dil: lang, intl,
+  alt: t.intro, kuraya: t.untilDraw, baslamaya: t.untilStart, hazir: t.preparing,
+  dugme: t.join, dugmeBitti: t.openDiscord, kisi: t.count, ilk: t.first, katildi: t.joined,
+  cekiliyor: t.drawing, kazanan: [t.winner, t.winners], bos: t.nobody,
+};
+const json = JSON.stringify(scriptStrings).replace(/</g, '\\u003c');
+
+const wide = await getImage({ src: night, width: 1536, format: 'webp', quality: 68 });
+const tall = await getImage({ src: nightTall, width: 900, format: 'webp', quality: 66 });
+const icon = await getImage({ src: needGameImage('brand/icon.png'), width: 66, height: 66, format: 'webp', quality: 86 });
+const chest = { widths: [370, 740], sizes: '(max-width: 760px) 220px, 370px', format: 'webp' as const, quality: 84, alt: '', loading: 'eager' as const };
+---
+
+<BaseLayout
+  lang={lang}
+  page="gift"
+  title={t.meta.title}
+  description={t.meta.description}
+  breadcrumbs={crumbs}
+  ogImage={{ path: 'og/gift.jpg', alt: t.meta.ogAlt }}
+>
+  <div class="gift" id="gift" data-durum="">
+    <picture class="g-gece" aria-hidden="true">
+      <source media="(max-aspect-ratio: 4/5)" srcset={tall.src} />
+      <img src={wide.src} width={night.width} height={night.height} alt="" fetchpriority="high" decoding="async" />
+    </picture>
+    <canvas class="g-kar" id="kar" aria-hidden="true"></canvas>
+
+    <section class="g-baslik">
+      <h1 class="display" id="baslik">
+        {parts(t.title).map((p) => (p === '{game}' ? <span class="gold" lang="en" translate="no">{GAME.name}</span> : p))}
+      </h1>
+      <p class="g-alt" id="alt">{t.intro}</p>
+      <div class="g-sayac" id="sayac">
+        <p class="g-sayac__ad" id="sayacAd">{t.untilDraw}</p>
+        <div class="g-sayac__sira" id="sayacSira" role="timer" aria-live="off">
+          {t.units.map((u) => <div class="g-hane"><b>00</b><span>{u}</span></div>)}
+        </div>
+      </div>
+      <div class="g-katil">
+        <a class="btn-gold g-dugme" id="dugme" href={SOCIAL.discord} target="_blank" rel="noopener">
+          <Icon name="discord" size={24} />
+          <span id="dugmeYazi">{t.join.split(/(Discord)/).map((p) => (p === 'Discord' ? <span lang="en">{p}</span> : p))}</span>
+        </a>
+        <p class="g-kisi" id="kisi"></p>
+        <p class="g-kod"><span id="kod">{t.code}</span> <small id="guven">{t.safety}</small></p>
+      </div>
+    </section>
+
+    <section class="g-sahne" id="sahne">
+      <ol class="g-kazananlar" id="kazananlar" role="list"></ol>
+      <div class="g-kutu" id="kutu" aria-hidden="true">
+        <div class="g-golge"></div>
+        <div class="g-kutu__ic" id="kutuIc">
+          <div class="g-isik"></div>
+          <Image class="g-kutu__acik" src={chestOpen} {...chest} />
+          <Image class="g-kutu__kapali" src={chestClosed} {...chest} />
+          <Image class="g-kapak" src={chestLid} {...chest} />
+        </div>
+      </div>
+      <div class="g-adlar" id="adlar" aria-hidden="true"></div>
+      <p class="g-yeni" id="yeni" role="status"></p>
+    </section>
+
+    <section class="g-alt-serit">
+      <h2 class="visually-hidden">{t.stepsLabel}</h2>
+      <ol class="g-adim" id="adim" role="list">
+        {t.steps.map((s) => (
+          <li>
+            <span>
+              {parts(s).map((p) =>
+                p === '{ikon}' ? <img src={icon.src} width="22" height="22" alt="" />
+                : p === '{kanal}' ? <b class="g-kanal" translate="no">{GIFT.channel}</b>
+                : p === '{zaman}' ? <time id="zaman" datetime={GIFT.drawAt}>{drawAt}</time>
+                : p === '{game}' ? <b lang="en" translate="no">{GAME.name}</b>
+                : p,
+              )}
+            </span>
+          </li>
+        ))}
+      </ol>
+      <p class="g-not" id="not">{t.note}</p>
+    </section>
+    <p class="g-duzen" id="duzen">{t.legal}</p>
+  </div>
+  <script type="application/json" id="giftMetin" is:inline set:html={json} />
+  <script>
+    import '~/scripts/gift.js';
+  </script>
+</BaseLayout>

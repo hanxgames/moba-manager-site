@@ -111,6 +111,13 @@ export const MEDIA = {
   trailerYouTubeId: '',
 } as const;
 
+/** New Year draw page (/gift/). The draw itself runs on a small server; the page only reads its public list. */
+export const GIFT = {
+  /** Discord channel that carries the announcement. */
+  channel: 'moba-manager-news',
+  drawAt: '2026-12-30T18:00:00Z',
+} as const;
+
 /** Brand colours used outside CSS (manifest, theme-color). Keep in sync with src/styles/global.css. */
 export const BRAND = {
   themeColor: '#0b1433',

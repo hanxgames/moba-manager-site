@@ -156,6 +156,16 @@ Three files in `public/` prove ownership and must stay there:
 The sitemap is `https://mobamanager.tr/sitemap.xml` (also named in `robots.txt`); it is submitted in Search Console
 and in Bing Webmaster Tools.
 
+## New Year draw (/gift/)
+
+A temporary page for the draw on 30 December 2026: 10 players win Moba Manager Pro. `src/pages/[...lang]/gift.astro`, copy in
+`gift.json`, script `src/scripts/gift.js`, styles `src/styles/gift.css`, art `src/assets/gift`, share image `public/og/gift.jpg`.
+The page only reads a public list (names, countdown, winners) from the draw server, every 60 s; do not poll faster. The
+server and its notes live in the game's private repository. The page is not in the nav or the sitemap.
+
+Test states, only on localhost: `?demo=1`, `kura` (draw after 10 s), `bitti`, `uzun`, `uzunbitti`, `bos`, `yakinda`, `bekle`,
+`kopuk`, `kesinti`, `kisi&n=5`.
+
 ## Translating
 
 English (`src/i18n/en/*.json`) is the source. Each other language mirrors it file by file.

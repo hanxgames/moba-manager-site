@@ -26,6 +26,7 @@ export interface Namespaces {
   genre: typeof import('./en/genre.json');
   press: typeof import('./en/press.json');
   news: typeof import('./en/news.json');
+  gift: typeof import('./en/gift.json');
 }
 
 type Dict = Record<string, unknown>;

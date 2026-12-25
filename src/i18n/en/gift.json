@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Moba Manager New Year Gift: 10 Players Win Pro",
+    "heading": "New Year Gift",
+    "description": "We're giving Moba Manager Pro to 10 players for free. The draw is on December 30: join on Discord, then watch the names and the live draw on this page.",
+    "ogAlt": "Navy gift chest with a red ribbon in a snowy arena city at night, with the Moba Manager logo"
+  },
+  "title": "{game} New Year Gift",
+  "intro": "We're giving Moba Manager Pro to 10 players for free. Winners are drawn at random.",
+  "untilDraw": "Time until the draw",
+  "untilStart": "Time until it starts",
+  "preparing": "Getting the draw ready",
+  "units": [
+    "days",
+    "hours",
+    "minutes",
+    "seconds"
+  ],
+  "join": "Join on Discord",
+  "openDiscord": "Open Discord",
+  "count": "{n} joined",
+  "first": "Be the first to join",
+  "joined": "{ad} joined",
+  "steps": [
+    "Join the server and get the {game} role",
+    "React to the announcement in {kanal} with the {game} icon {ikon}",
+    "Be here on {zaman}"
+  ],
+  "stepsLabel": "How to enter",
+  "note": "When you join, your Discord name appears on this page.",
+  "drawing": "Drawing the winners",
+  "winner": "The winner. Happy New Year!",
+  "winners": "The {n} winners. Happy New Year!",
+  "nobody": "Nobody joined this draw. Happy New Year!",
+  "code": "We'll send your code by direct message on Discord.",
+  "safety": "We will never ask for your password or a payment.",
+  "legal": "This draw is run by HanX Games. It is not sponsored by or affiliated with Discord, Google or Apple."
+}

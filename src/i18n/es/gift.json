@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Regalo de Año Nuevo de Moba Manager: Pro gratis para 10",
+    "heading": "Regalo de Año Nuevo",
+    "description": "Regalamos Moba Manager Pro a 10 jugadores. El sorteo es el 30 de diciembre: participa en Discord y mira aquí los nombres y el sorteo en directo.",
+    "ogAlt": "Cofre de regalo azul marino con lazo rojo en una ciudad arena nevada de noche, con el logo de Moba Manager"
+  },
+  "title": "Regalo de Año Nuevo de {game}",
+  "intro": "Regalamos Moba Manager Pro gratis a 10 jugadores. Los ganadores se eligen por sorteo.",
+  "untilDraw": "Tiempo hasta el sorteo",
+  "untilStart": "Tiempo hasta el comienzo",
+  "preparing": "Preparando el sorteo",
+  "units": [
+    "días",
+    "horas",
+    "minutos",
+    "segundos"
+  ],
+  "join": "Participa en Discord",
+  "openDiscord": "Abrir Discord",
+  "count": "Participantes: {n}",
+  "first": "Sé el primero en participar",
+  "joined": "{ad} participa",
+  "steps": [
+    "Entra en el servidor y consigue el rol {game}",
+    "Reacciona al anuncio en {kanal} con el icono de {game} {ikon}",
+    "Vuelve aquí: {zaman}"
+  ],
+  "stepsLabel": "Cómo participar",
+  "note": "Al participar, tu nombre de Discord aparecerá en esta página.",
+  "drawing": "Sorteando los ganadores",
+  "winner": "Tenemos ganador. ¡Feliz Año Nuevo!",
+  "winners": "Los {n} ganadores. ¡Feliz Año Nuevo!",
+  "nobody": "Nadie participó en este sorteo. ¡Feliz Año Nuevo!",
+  "code": "Te enviaremos el código por mensaje directo en Discord.",
+  "safety": "Nunca te pediremos tu contraseña ni un pago.",
+  "legal": "Sorteo organizado por HanX Games. Sin patrocinio ni relación con Discord, Google o Apple."
+}
