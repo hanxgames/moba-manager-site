@@ -1,0 +1,306 @@
+---
+/**
+ * The New Year draw: `float` is the bouncing chest in the corner of every page, `box` the card on the news page. Until
+ * the draw both open the announcement's channel on Discord; once the winners are drawn they lead to /gift/. Both start
+ * hidden: the script shows them, switches them after the draw and stops showing them after GIFT.promoUntil, so nobody
+ * has to remember to remove them.
+ */
+import { Image } from 'astro:assets';
+import { GIFT } from '~/config/site';
+import { strings, type Lang } from '~/i18n';
+import { pageUrl } from '~/i18n/routes';
+import chest from '~/assets/gift/chest-closed.webp';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  variant: 'float' | 'box';
+}
+
+const { lang, variant } = Astro.props;
+const t = strings(lang, 'gift').promo;
+const resultHref = pageUrl('gift', lang);
+---
+
+<aside
+  class:list={['gift-promo', `gift-promo--${variant}`, variant === 'box' && 'panel']}
+  data-gift-promo={variant}
+  data-draw={GIFT.drawAt}
+  data-until={GIFT.promoUntil}
+  data-won-title={t.wonTitle}
+  data-won-text={t.wonText}
+  data-won-href={resultHref}
+  aria-label={t.title}
+  hidden
+>
+  <a class="gp-link" href={GIFT.channelInvite} target="_blank" rel="noopener">
+    <span class="gp-chest" aria-hidden="true">
+      <Image src={chest} alt="" widths={[96, 192]} sizes="96px" loading="lazy" decoding="async" format="webp" quality={84} />
+    </span>
+    <span class="gp-copy">
+      <strong data-title>{t.title}</strong>
+      {variant === 'box' && <span data-text>{t.text}</span>}
+    </span>
+    {variant === 'box' && <Icon name="arrow-right" size={24} class="gp-arrow" />}
+  </a>
+  {
+    variant === 'float' && (
+      <button class="gp-close" type="button" aria-label={t.close}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+      </button>
+    )
+  }
+</aside>
+
+<script>
+  const KEY = 'mm_gift_promo_closed';
+  const closed = () => {
+    try {
+      return sessionStorage.getItem(KEY) === '1';
+    } catch {
+      return false;
+    }
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-gift-promo]').forEach((el) => {
+    const now = Date.now();
+    if (now > Date.parse(el.dataset.until ?? '')) return;
+    // A few minutes after the draw, once it has surely been made, the text is about the winners.
+    if (now > Date.parse(el.dataset.draw ?? '') + 5 * 60_000) {
+      const title = el.querySelector('[data-title]');
+      const text = el.querySelector('[data-text]');
+      if (title) title.textContent = el.dataset.wonTitle ?? '';
+      if (text) text.textContent = el.dataset.wonText ?? '';
+      el.setAttribute('aria-label', el.dataset.wonTitle ?? '');
+      const link = el.querySelector<HTMLAnchorElement>('.gp-link');
+      if (link) {
+        link.href = el.dataset.wonHref ?? link.href;
+        link.removeAttribute('target');
+      }
+    }
+    if (el.dataset.giftPromo === 'float') {
+      if (closed()) return;
+      el.querySelector('.gp-close')?.addEventListener('click', () => {
+        el.hidden = true;
+        try {
+          sessionStorage.setItem(KEY, '1');
+        } catch {
+          /* private window: it comes back on the next page */
+        }
+      });
+    }
+    el.hidden = false;
+  });
+</script>
+
+<style>
+  .gift-promo[hidden] {
+    display: none;
+  }
+
+  .gp-link {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .gp-chest :global(img) {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 6px 10px rgb(2 4 16 / 0.6));
+  }
+
+  .gp-copy strong {
+    font-family: var(--font-display-stack);
+    font-style: italic;
+    font-weight: 900;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+
+  /* ---------- the bouncing chest in the corner ---------- */
+
+  .gift-promo--float {
+    position: fixed;
+    z-index: 35; /* under the sticky header (40) and its menu */
+    right: calc(14px + env(safe-area-inset-right));
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    animation: gp-in 0.7s var(--ease-out) 0.5s both;
+  }
+
+  .gift-promo--float .gp-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 58px;
+    padding: 8px 18px 8px 84px;
+    border: 1px solid var(--gold-300);
+    border-radius: 999px;
+    background: linear-gradient(180deg, #24397f, #0d1743);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.16),
+      0 12px 30px rgb(2 4 16 / 0.65),
+      0 0 26px rgb(255 201 74 / 0.32);
+    transition: transform 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+  }
+
+  .gift-promo--float .gp-link:hover {
+    transform: translateY(-3px);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.16),
+      0 14px 32px rgb(2 4 16 / 0.7),
+      0 0 38px rgb(255 201 74 / 0.55);
+  }
+
+  .gift-promo--float .gp-chest {
+    position: absolute;
+    left: 6px;
+    bottom: 5px;
+    width: 72px;
+    transform-origin: 50% 100%;
+    animation: gp-hop 4.5s ease-in-out 1.6s infinite;
+  }
+
+  .gift-promo--float .gp-copy {
+    max-width: 9.5em;
+    color: var(--gold-200);
+    font-size: 1.16rem;
+    text-wrap: balance;
+  }
+
+  .gp-close {
+    position: absolute;
+    top: -13px;
+    right: -7px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .gp-close svg {
+    box-sizing: content-box;
+    padding: 4px;
+    border: 1px solid rgb(255 255 255 / 0.45);
+    border-radius: 50%;
+    background: var(--navy-900);
+  }
+
+  .gp-close:hover svg {
+    border-color: var(--gold-300);
+    color: var(--gold-300);
+  }
+
+  @keyframes gp-in {
+    from {
+      opacity: 0;
+      transform: translateY(90px) scale(0.7);
+    }
+
+    60% {
+      opacity: 1;
+      transform: translateY(-10px) scale(1.04);
+    }
+  }
+
+  @keyframes gp-hop {
+    0%,
+    62%,
+    100% {
+      transform: none;
+    }
+
+    66% {
+      transform: scale(1.08, 0.9);
+    }
+
+    72% {
+      transform: translateY(-15px) rotate(-7deg) scale(0.97, 1.05);
+    }
+
+    78% {
+      transform: translateY(0) scale(1.07, 0.92);
+    }
+
+    84% {
+      transform: translateY(-6px) rotate(5deg);
+    }
+
+    90% {
+      transform: scale(1.03, 0.97);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .gift-promo--float {
+      right: calc(10px + env(safe-area-inset-right));
+      bottom: calc(10px + env(safe-area-inset-bottom));
+    }
+
+    .gift-promo--float .gp-link {
+      min-height: 50px;
+      padding: 6px 14px 6px 70px;
+    }
+
+    .gift-promo--float .gp-chest {
+      width: 60px;
+    }
+
+    .gift-promo--float .gp-copy {
+      font-size: 1.02rem;
+    }
+  }
+
+  @media print {
+    .gift-promo {
+      display: none;
+    }
+  }
+
+  /* ---------- the card on the news page ---------- */
+
+  .gift-promo--box {
+    border-color: var(--gold-400);
+  }
+
+  .gift-promo--box .gp-link {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 20px;
+  }
+
+  .gift-promo--box .gp-copy {
+    display: grid;
+    gap: 6px;
+  }
+
+  .gift-promo--box .gp-copy strong {
+    color: var(--gold-200);
+    font-size: clamp(1.4rem, 4vw, 1.9rem);
+  }
+
+  .gift-promo--box :global(.gp-arrow) {
+    color: var(--gold-300);
+    transition: transform 0.18s var(--ease-out);
+  }
+
+  .gift-promo--box .gp-link:hover :global(.gp-arrow) {
+    transform: translateX(5px);
+  }
+
+  @media (max-width: 480px) {
+    .gift-promo--box .gp-link {
+      grid-template-columns: 62px minmax(0, 1fr) auto;
+      gap: 12px;
+      padding: 14px;
+    }
+  }
+</style>

@@ -34,5 +34,12 @@
   "nobody": "Tidak ada yang ikut undian ini. Selamat Tahun Baru!",
   "code": "Kami akan mengirim kodemu lewat pesan langsung di Discord.",
   "safety": "Kami tidak akan pernah meminta kata sandi atau pembayaran.",
-  "legal": "Undian ini diselenggarakan oleh HanX Games. Tidak disponsori oleh atau terafiliasi dengan Discord, Google, atau Apple."
+  "legal": "Undian ini diselenggarakan oleh HanX Games. Tidak disponsori oleh atau terafiliasi dengan Discord, Google, atau Apple.",
+  "promo": {
+    "title": "Pro gratis untuk 10 pemain",
+    "text": "Undian Tahun Baru 30 Desember. Lihat cara ikutnya.",
+    "wonTitle": "Pemenang sudah diumumkan",
+    "wonText": "Lihat siapa yang mendapat Moba Manager Pro di undian Tahun Baru.",
+    "close": "Tutup"
+  }
 }

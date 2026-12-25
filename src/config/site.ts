@@ -115,7 +115,14 @@ export const MEDIA = {
 export const GIFT = {
   /** Discord channel that carries the announcement. */
   channel: 'moba-manager-news',
+  /**
+   * Invite made for that channel (never expires): members land on the announcement, others join first and land there.
+   * Check a new one with https://discord.com/api/v10/invites/<code>: channel id 1583162569298804935.
+   */
+  channelInvite: 'https://discord.gg/94tByybdny',
   drawAt: '2026-12-30T18:00:00Z',
+  /** The links to the page (floating chest, news box) disappear by themselves after this moment. */
+  promoUntil: '2027-01-04T18:00:00Z',
 } as const;
 
 /** Brand colours used outside CSS (manifest, theme-color). Keep in sync with src/styles/global.css. */

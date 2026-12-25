@@ -34,5 +34,12 @@
   "nobody": "Nobody joined this draw. Happy New Year!",
   "code": "We'll send your code by direct message on Discord.",
   "safety": "We will never ask for your password or a payment.",
-  "legal": "This draw is run by HanX Games. It is not sponsored by or affiliated with Discord, Google or Apple."
+  "legal": "This draw is run by HanX Games. It is not sponsored by or affiliated with Discord, Google or Apple.",
+  "promo": {
+    "title": "Free Pro for 10 players",
+    "text": "The New Year draw is on 30 December. See how to enter.",
+    "wonTitle": "The winners are in",
+    "wonText": "See who won Moba Manager Pro in the New Year draw.",
+    "close": "Close"
+  }
 }

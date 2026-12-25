@@ -34,5 +34,12 @@
   "nobody": "Bu kuraya katılan olmadı. İyi yıllar!",
   "code": "Kodunu Discord'dan özel mesajla göndereceğiz.",
   "safety": "Kod için senden asla şifre ya da ödeme istemeyiz.",
-  "legal": "Bu çekilişi HanX Games düzenler; Discord, Google ve Apple'ın sponsorluğu ya da ilgisi yoktur."
+  "legal": "Bu çekilişi HanX Games düzenler; Discord, Google ve Apple'ın sponsorluğu ya da ilgisi yoktur.",
+  "promo": {
+    "title": "10 oyuncuya ücretsiz Pro",
+    "text": "Yılbaşı kurası 30 Aralık'ta. Nasıl katılacağını gör.",
+    "wonTitle": "Kazananlar belli oldu",
+    "wonText": "Yılbaşı kurasında Moba Manager Pro kazananları gör.",
+    "close": "Kapat"
+  }
 }

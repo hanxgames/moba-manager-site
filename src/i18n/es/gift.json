@@ -34,5 +34,12 @@
   "nobody": "Nadie participó en este sorteo. ¡Feliz Año Nuevo!",
   "code": "Te enviaremos el código por mensaje directo en Discord.",
   "safety": "Nunca te pediremos tu contraseña ni un pago.",
-  "legal": "Sorteo organizado por HanX Games. Sin patrocinio ni relación con Discord, Google o Apple."
+  "legal": "Sorteo organizado por HanX Games. Sin patrocinio ni relación con Discord, Google o Apple.",
+  "promo": {
+    "title": "Pro gratis para 10 jugadores",
+    "text": "El sorteo de Año Nuevo es el 30 de diciembre. Mira cómo participar.",
+    "wonTitle": "Ya hay ganadores",
+    "wonText": "Mira quién ganó Moba Manager Pro en el sorteo de Año Nuevo.",
+    "close": "Cerrar"
+  }
 }

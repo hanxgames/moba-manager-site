@@ -34,5 +34,12 @@
   "nobody": "Personne n'a participé à ce tirage. Bonne année !",
   "code": "Nous t'enverrons ton code par message privé sur Discord.",
   "safety": "Nous ne te demanderons jamais ton mot de passe ni un paiement.",
-  "legal": "Tirage organisé par HanX Games. Sans parrainage ni lien avec Discord, Google ou Apple."
+  "legal": "Tirage organisé par HanX Games. Sans parrainage ni lien avec Discord, Google ou Apple.",
+  "promo": {
+    "title": "Pro gratuit pour 10 joueurs",
+    "text": "Le tirage du Nouvel An a lieu le 30 décembre. Découvre comment participer.",
+    "wonTitle": "Les gagnants sont connus",
+    "wonText": "Découvre qui a gagné Moba Manager Pro au tirage du Nouvel An.",
+    "close": "Fermer"
+  }
 }

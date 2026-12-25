@@ -6,6 +6,7 @@ import '~/styles/global.css';
 import Head from '~/components/seo/Head.astro';
 import Header from '~/components/layout/Header.astro';
 import Footer from '~/components/layout/Footer.astro';
+import GiftPromo from '~/components/ui/GiftPromo.astro';
 import DownloadBlock from '~/components/ui/DownloadBlock.astro';
 import { LANG_META, strings, type Lang } from '~/i18n';
 import type { PageKey, Params } from '~/i18n/routes';
@@ -54,6 +55,7 @@ const t = strings(lang, 'common');
     </main>
     {download && <DownloadBlock lang={lang} />}
     <Footer lang={lang} page={page} params={params} />
+    {page !== 'gift' && page !== 'news' && <GiftPromo lang={lang} variant="float" />}
     <script>
       import '~/scripts/site';
     </script>

@@ -34,5 +34,12 @@
   "nobody": "Không có ai tham gia lần bốc thăm này. Chúc mừng năm mới!",
   "code": "Chúng tôi sẽ gửi mã cho bạn qua tin nhắn riêng trên Discord.",
   "safety": "Chúng tôi không bao giờ hỏi mật khẩu hay yêu cầu thanh toán.",
-  "legal": "Chương trình do HanX Games tổ chức. Không được Discord, Google hay Apple tài trợ hoặc liên kết."
+  "legal": "Chương trình do HanX Games tổ chức. Không được Discord, Google hay Apple tài trợ hoặc liên kết.",
+  "promo": {
+    "title": "Tặng Pro cho 10 người chơi",
+    "text": "Bốc thăm Năm Mới ngày 30 tháng 12. Xem cách tham gia.",
+    "wonTitle": "Đã có người thắng",
+    "wonText": "Xem ai nhận được Moba Manager Pro trong lần bốc thăm Năm Mới.",
+    "close": "Đóng"
+  }
 }

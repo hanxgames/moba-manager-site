@@ -34,5 +34,12 @@
   "nobody": "Bei dieser Verlosung hat niemand mitgemacht. Guten Rutsch!",
   "code": "Wir schicken dir deinen Code per Direktnachricht auf Discord.",
   "safety": "Wir fragen dich nie nach deinem Passwort oder einer Zahlung.",
-  "legal": "Veranstaltet von HanX Games. Nicht gesponsert von Discord, Google oder Apple und nicht mit ihnen verbunden."
+  "legal": "Veranstaltet von HanX Games. Nicht gesponsert von Discord, Google oder Apple und nicht mit ihnen verbunden.",
+  "promo": {
+    "title": "Gratis Pro für 10 Spieler",
+    "text": "Die Neujahrsverlosung ist am 30. Dezember. So machst du mit.",
+    "wonTitle": "Die Gewinner stehen fest",
+    "wonText": "Sieh nach, wer bei der Neujahrsverlosung Moba Manager Pro gewonnen hat.",
+    "close": "Schließen"
+  }
 }
